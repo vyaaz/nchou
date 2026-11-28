@@ -4822,15 +4822,6 @@
   "workday:recar.wd108.myworkdayjobs.com": [],
   "greenhouse:drwfr": [],
   "workday:maersk.wd3.myworkdayjobs.com": [],
-  "greenhouse:haizelabs": [
-    {
-      "title": "Software Engineer Intern",
-      "company": "haizelabs",
-      "location": "NYC",
-      "url": "https://job-boards.greenhouse.io/haizelabs/jobs/4685944008",
-      "clearance": false
-    }
-  ],
   "workday:graco.wd501.myworkdayjobs.com": [
     {
       "title": "AI Intern",
@@ -7446,7 +7437,6 @@
     }
   ],
   "greenhouse:bitgowinter2027": [],
-  "workday:velco.wd12.myworkdayjobs.com": [],
   "ashby:logos-space": [],
   "workday:ovative.wd12.myworkdayjobs.com": [],
   "ashby:hubs.is": [],
