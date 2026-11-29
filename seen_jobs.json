@@ -32022,5 +32022,25 @@
   "https://jobs.smartrecruiters.com/redbull/744000164026999": {
     "title": "Internship AI Product",
     "url": "https://jobs.smartrecruiters.com/RedBull/744000164026999"
+  },
+  "pw::https://battlecode.org/::#3ee7f123e2971562": {
+    "title": "Page changed - check Competition: MIT Battlecode (January) (may mean applications opened)",
+    "url": "https://battlecode.org/"
+  },
+  "pw::https://www.csaw.io/::#ce24a433b28319f9": {
+    "title": "Page changed - check Competition: CSAW CTF (NYU) (may mean applications opened)",
+    "url": "https://www.csaw.io/"
+  },
+  "pw::https://www.treehacks.com/::#e84e7e059e1d8a34": {
+    "title": "Page changed - check Hackathon: TreeHacks (Stanford) (may mean applications opened)",
+    "url": "https://www.treehacks.com/"
+  },
+  "pw::https://mlh.io/seasons/2027/events::#2f90158e37445104": {
+    "title": "Page changed - check Hackathons: MLH 2027 season (may mean applications opened)",
+    "url": "https://mlh.io/seasons/2027/events"
+  },
+  "pw::https://www.computer.org/volunteering/awards/scholarships/merwin::#f229a29590ec535d": {
+    "title": "Page changed - check Scholarship: IEEE CS Merwin (may mean applications opened)",
+    "url": "https://www.computer.org/volunteering/awards/scholarships/merwin"
   }
 }
