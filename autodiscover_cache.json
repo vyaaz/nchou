@@ -609,7 +609,7 @@
       "title": "Intern, FFBA Analytical Development",
       "company": "legendcareers",
       "location": "Somerset, New Jersey, United States",
-      "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4745128005",
+      "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4745147005",
       "clearance": false
     },
     {
@@ -1454,15 +1454,7 @@
   "ashby:sauna.ai": [],
   "lever:atomcomputing": [],
   "greenhouse:smartsheet": [],
-  "workday:dukeenergy.wd1.myworkdayjobs.com": [
-    {
-      "title": "UX Design Internship – Summer 2027",
-      "company": "dukeenergy",
-      "location": "Charlotte, NC",
-      "url": "https://dukeenergy.wd1.myworkdayjobs.com/en-US/search/job/Charlotte-NC/UX-Design-Internship---Summer-2027_R41850",
-      "clearance": false
-    }
-  ],
+  "workday:dukeenergy.wd1.myworkdayjobs.com": [],
   "smartrecruiters:netcompany1": [],
   "workday:ace.wd5.myworkdayjobs.com": [],
   "workday:northwest.wd1.myworkdayjobs.com": [],
@@ -1629,7 +1621,6 @@
   "workday:jlp.wd3.myworkdayjobs.com": [],
   "ashby:blitzy": [],
   "workday:restauranttechnologies.wd5.myworkdayjobs.com": [],
-  "ashby:dittoai": [],
   "workday:fccfac.wd3.myworkdayjobs.com": [],
   "workday:academy.wd1.myworkdayjobs.com": [],
   "workday:denverhealth.wd1.myworkdayjobs.com": [],
@@ -2668,6 +2659,13 @@
       "location": "Okemos, MI",
       "url": "https://rhsc.wd5.myworkdayjobs.com/en-US/delta_dental_of_michigan/job/Okemos-MI/Internship---Application-Development_JR101510",
       "clearance": false
+    },
+    {
+      "title": "Internship- Application Development",
+      "company": "rhsc",
+      "location": "Okemos, MI",
+      "url": "https://rhsc.wd5.myworkdayjobs.com/en-US/delta_dental_of_michigan/job/Okemos-MI/Internship--Application-Development_JR101534",
+      "clearance": false
     }
   ],
   "lever:algorex": [],
@@ -3681,7 +3679,6 @@
   "greenhouse:fosphamarketing": [],
   "workable:arch-aerial-llc": [],
   "workday:laticrete.wd1.myworkdayjobs.com": [],
-  "smartrecruiters:canadianbanknotecompany": [],
   "smartrecruiters:alphanexusgroup": [],
   "workable:bestex-research": [],
   "greenhouse:arevonenergyimpltest": [],
@@ -5207,7 +5204,6 @@
   "workday:toppan.wd108.myworkdayjobs.com": [],
   "smartrecruiters:steeleye": [],
   "greenhouse:groma": [],
-  "workday:antares.wd5.myworkdayjobs.com": [],
   "smartrecruiters:nextcenturycorporation": [],
   "smartrecruiters:amnetservicesinc": [],
   "workday:awac.wd108.myworkdayjobs.com": [],
@@ -6468,7 +6464,6 @@
   ],
   "greenhouse:greenworkssunriseglobalmarketing": [],
   "workday:cw.wd1.myworkdayjobs.com": [],
-  "workday:orthoclinical.wd1.myworkdayjobs.com": [],
   "ashby:9fin": [],
   "greenhouse:omadahealth": [],
   "lever:pigment": [],
@@ -7864,7 +7859,6 @@
   ],
   "workday:snapfinance.wd1.myworkdayjobs.com": [],
   "ashby:super.com": [],
-  "lever:greenlight": [],
   "lever:bloomon": [],
   "lever:genbio": [],
   "workable:avalore": [],
@@ -8846,5 +8840,22 @@
   "ashby:zeit-ai": [],
   "ashby:speechmatics": [],
   "greenhouse:wheely": [],
-  "ashby:strava": []
+  "ashby:strava": [],
+  "greenhouse:commerceiq": [],
+  "lever:loftorbital": [
+    {
+      "title": "AI/ML Engineering Intern: System 1 Models for Reactive Space Operations",
+      "company": "loftorbital",
+      "location": "Toulouse, Occitanie",
+      "url": "https://jobs.lever.co/loftorbital/7e9d723a-6afa-495c-a3ac-4f89ef5400b5",
+      "clearance": false
+    },
+    {
+      "title": "Image Processing Intern: AI-Assisted Tools for CalVal",
+      "company": "loftorbital",
+      "location": "Toulouse, Occitanie",
+      "url": "https://jobs.lever.co/loftorbital/fc7d15c8-5055-48d7-8569-fd7668ed8ee2",
+      "clearance": false
+    }
+  ]
 }
