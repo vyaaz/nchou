@@ -3107,6 +3107,13 @@
   "workday:madixinc.wd12.myworkdayjobs.com": [],
   "smartrecruiters:redbull": [
     {
+      "title": "Internship AI Product",
+      "company": "RedBull",
+      "location": "Elsbethen, Salzburg, at",
+      "url": "https://jobs.smartrecruiters.com/RedBull/744000164026999",
+      "clearance": false
+    },
+    {
       "title": "Internship Motorsport Network - Media Channels",
       "company": "RedBull",
       "location": "Elsbethen, Salzburg, at",
@@ -5402,6 +5409,13 @@
       "company": "alphafmcrolesearlycareers",
       "location": "Geneva",
       "url": "https://job-boards.greenhouse.io/alphafmcrolesearlycareers/jobs/8963622002",
+      "clearance": false
+    },
+    {
+      "title": "Intern Consultant - Zurich",
+      "company": "alphafmcrolesearlycareers",
+      "location": "Geneva",
+      "url": "https://job-boards.greenhouse.io/alphafmcrolesearlycareers/jobs/8964115002",
       "clearance": false
     }
   ],
@@ -8857,5 +8871,18 @@
       "url": "https://jobs.lever.co/loftorbital/fc7d15c8-5055-48d7-8569-fd7668ed8ee2",
       "clearance": false
     }
-  ]
+  ],
+  "ashby:coderabbit": [],
+  "ashby:heliux": [
+    {
+      "title": "Software Engineer (Internship, Summer 2027)",
+      "company": "heliux",
+      "location": "San Francisco, CA (HQ)",
+      "url": "https://jobs.ashbyhq.com/heliux/ff2b6f4b-00d0-4afe-b4f5-2dbf443409ef",
+      "clearance": true
+    }
+  ],
+  "workday:centier.wd501.myworkdayjobs.com": [],
+  "workable:phoenix-software": [],
+  "greenhouse:rivasolutionsinc": []
 }
