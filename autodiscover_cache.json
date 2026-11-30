@@ -521,7 +521,6 @@
   "greenhouse:carefeed": [],
   "lever:espace": [],
   "workday:choicehotels.wd5.myworkdayjobs.com": [],
-  "greenhouse:avepoint": [],
   "workday:theaccessgroup.wd103.myworkdayjobs.com": [],
   "workday:copeland.wd5.myworkdayjobs.com": [],
   "workday:ovintiv.wd3.myworkdayjobs.com": [],
@@ -722,7 +721,6 @@
   "workday:dollartree.wd5.myworkdayjobs.com": [],
   "workday:hyvee.wd1.myworkdayjobs.com": [],
   "greenhouse:altaresourcetechnologiesinc": [],
-  "greenhouse:aperiatechnologies": [],
   "lever:brightmachines": [],
   "ashby:hawkeyeinnovations": [],
   "greenhouse:tebra": [],
@@ -1405,15 +1403,6 @@
       "clearance": false
     }
   ],
-  "lever:energyvault": [
-    {
-      "title": "Intern, Power Electronics Engineering – Power Systems",
-      "company": "EnergyVault",
-      "location": "United States",
-      "url": "https://jobs.lever.co/EnergyVault/cc3ec6ea-b462-448a-96a7-819a308c290c",
-      "clearance": false
-    }
-  ],
   "workday:omers.wd3.myworkdayjobs.com": [],
   "lever:aprio": [],
   "workday:northwesternmutual.wd5.myworkdayjobs.com": [],
@@ -2009,7 +1998,6 @@
   ],
   "workday:thyssenkruppmaterialsna.wd12.myworkdayjobs.com": [],
   "workday:chaucergroup.wd3.myworkdayjobs.com": [],
-  "greenhouse:8451university": [],
   "workday:darktrace.wd3.myworkdayjobs.com": [],
   "ashby:niantic-spatial": [],
   "workday:henryschein.wd1.myworkdayjobs.com": [],
@@ -3928,7 +3916,6 @@
   "workday:geha.wd5.myworkdayjobs.com": [],
   "workable:sigmadefense": [],
   "workable:slip-robotics": [],
-  "lever:jamcity": [],
   "greenhouse:clearstreet": [],
   "workday:icon.wd3.myworkdayjobs.com": [],
   "workday:lsu.wd1.myworkdayjobs.com": [],
@@ -6424,7 +6411,6 @@
   ],
   "ashby:unitxlabs": [],
   "workday:ummc.wd5.myworkdayjobs.com": [],
-  "ashby:tonal": [],
   "smartrecruiters:jobsforhumanity": [],
   "workday:gia.wd1.myworkdayjobs.com": [],
   "greenhouse:clarityinnovates": [
@@ -7289,7 +7275,6 @@
   "greenhouse:darkwolfsolutions": [],
   "workday:ia.wd3.myworkdayjobs.com": [],
   "ashby:handshake": [],
-  "workday:goosehead.wd503.myworkdayjobs.com": [],
   "workday:uva.wd1.myworkdayjobs.com": [],
   "lever:hottopic": [],
   "workday:exclusivenetworks.wd103.myworkdayjobs.com": [],
@@ -8415,7 +8400,6 @@
   "smartrecruiters:cityofcampbellriver": [],
   "greenhouse:sofitechsolutions": [],
   "workable:eqltech": [],
-  "ashby:tank-payments": [],
   "greenhouse:lucidsoftware": [],
   "workable:ecliptic-enterprises-corporation": [],
   "greenhouse:familyoffice": [],
