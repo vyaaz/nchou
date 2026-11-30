@@ -63,15 +63,7 @@
   "ashby:eragon": [],
   "workday:whitecap.wd1.myworkdayjobs.com": [],
   "ashby:wealthsimple": [],
-  "ashby:interplay": [
-    {
-      "title": "AI Labs Intern",
-      "company": "interplay",
-      "location": "New York",
-      "url": "https://jobs.ashbyhq.com/interplay/bdf67758-1f20-4a01-8bb3-ccebfa79e9ac",
-      "clearance": false
-    }
-  ],
+  "ashby:interplay": [],
   "ashby:lance": [],
   "lever:nobullproject": [],
   "workday:mrisoftware.wd501.myworkdayjobs.com": [],
@@ -408,7 +400,15 @@
   "greenhouse:ujet": [],
   "workday:cenhud.wd5.myworkdayjobs.com": [],
   "greenhouse:figure": [],
-  "workday:wilburellis.wd12.myworkdayjobs.com": [],
+  "workday:wilburellis.wd12.myworkdayjobs.com": [
+    {
+      "title": "Product Management Intern (CA, CO, MI, OR, TX, WA)",
+      "company": "wilburellis",
+      "location": "6 Locations",
+      "url": "https://wilburellis.wd12.myworkdayjobs.com/en-US/wilbur-ellis/job/Home-Office-California-United-States/Branded-Products-Intern--CA--CO--MI--OR--TX--WA-_R1884",
+      "clearance": false
+    }
+  ],
   "greenhouse:woolpert": [],
   "smartrecruiters:tenergy": [],
   "workday:global.wd1.myworkdayjobs.com": [],
@@ -608,7 +608,7 @@
       "title": "Intern, FFBA Analytical Development",
       "company": "legendcareers",
       "location": "Somerset, New Jersey, United States",
-      "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4745147005",
+      "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4745128005",
       "clearance": false
     },
     {
@@ -1418,15 +1418,7 @@
   "ashby:tryroam": [],
   "workday:alteryx.wd108.myworkdayjobs.com": [],
   "ashby:alljoined": [],
-  "smartrecruiters:experian": [
-    {
-      "title": "Software Engineering Intern",
-      "company": "Experian",
-      "location": "Cyberjaya, Selangor, my",
-      "url": "https://jobs.smartrecruiters.com/Experian/744000161988609",
-      "clearance": false
-    }
-  ],
+  "smartrecruiters:experian": [],
   "workday:bcbsri.wd1.myworkdayjobs.com": [
     {
       "title": "Intern - Business Systems Analyst",
@@ -2156,6 +2148,13 @@
       "company": "tri",
       "location": "Cambridge, MA",
       "url": "https://jobs.lever.co/tri/11da7518-14d4-4960-a3aa-57dc010f3642",
+      "clearance": false
+    },
+    {
+      "title": "Robotics Intern, Mobile Manipulation",
+      "company": "tri",
+      "location": "Los Altos, CA",
+      "url": "https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72",
       "clearance": false
     },
     {
@@ -8786,13 +8785,6 @@
       "location": "Boston, Massachusetts, United States",
       "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230763",
       "clearance": false
-    },
-    {
-      "title": "Technical Product Management Intern",
-      "company": "ecjobb",
-      "location": "Boston, Massachusetts, United States",
-      "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230690",
-      "clearance": false
     }
   ],
   "greenhouse:appodeal": [],
@@ -8863,5 +8855,78 @@
   ],
   "workday:centier.wd501.myworkdayjobs.com": [],
   "workable:phoenix-software": [],
-  "greenhouse:rivasolutionsinc": []
+  "greenhouse:rivasolutionsinc": [],
+  "workday:walmart.wd504.myworkdayjobs.com": [
+    {
+      "title": "Summer 2027 MBA Intern: Finance Leadership Development Program (FLDP)",
+      "company": "walmart",
+      "location": "(USA) Purpose Building AR Bentonville Home Office",
+      "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Purpose-Building-AR-Bentonville-Home-Office/Summer-2027-MBA-Intern--Finance-Leadership-Development-Program--FLDP-_R-2618233",
+      "clearance": false
+    },
+    {
+      "title": "Summer 2027 Intern: Intern: Sr Data Science",
+      "company": "walmart",
+      "location": "(USA) ISD Office - DGTC AR BENTONVILLE Home Office",
+      "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern--Intern--Sr-Data-Science_R-2630032",
+      "clearance": false
+    },
+    {
+      "title": "Summer 2027 Intern:: Data Science III",
+      "company": "walmart",
+      "location": "(USA) ISD Office - DGTC AR BENTONVILLE Home Office",
+      "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern---Data-Science-III_R-2630030",
+      "clearance": false
+    },
+    {
+      "title": "R-2690831 Summer 2027 Corporate Intern:  Portfolio and Development Intern",
+      "company": "walmart",
+      "location": "(USA) Always AR Bentonville Home Office",
+      "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Always-AR-Bentonville-Home-Office/R-2690831-Summer-2027-Corporate-Intern---Portfolio-and-Development-Intern_R-2690831",
+      "clearance": false
+    },
+    {
+      "title": "(USA) 2027 Summer Corporate Intern:  Portfolio and Development Intern",
+      "company": "walmart",
+      "location": "(USA) Always AR Bentonville Home Office",
+      "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Always-AR-Bentonville-Home-Office/XMLNAME--USA--2027-Summer-Corporate-Intern---Portfolio-and-Development-Intern_R-2690819",
+      "clearance": false
+    },
+    {
+      "title": "(USA) Summer 2027 Corporate Intern:  Development and Design Project Integration Intern",
+      "company": "walmart",
+      "location": "(USA) Always AR Bentonville Home Office",
+      "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Always-AR-Bentonville-Home-Office/XMLNAME--USA--Summer-2027-Corporate-Intern---Development-and-Design-Project-Integration-Intern_R-2690416",
+      "clearance": false
+    },
+    {
+      "title": "Summer 2027 Corporate Intern: Data Science & Data Analytics – Last Mile Delivery",
+      "company": "walmart",
+      "location": "Bentonville, AR",
+      "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Bentonville-AR/Summer-2027-Corporate-Intern--Data-Science---Data-Analytics---Last-Mile-Delivery_R-2690193",
+      "clearance": false
+    },
+    {
+      "title": "Summer 2027 Corporate Intern: Last Mile Delivery Data Science Intern",
+      "company": "walmart",
+      "location": "(USA) Together Building AR Bentonville Home Office",
+      "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--Last-Mile-Delivery-Data-Science-Intern_R-2686435",
+      "clearance": false
+    },
+    {
+      "title": "Summer 2027 Corporate Intern: Platform Stability & Defect Prevention – Last Mile Delivery",
+      "company": "walmart",
+      "location": "(USA) Together Building AR Bentonville Home Office",
+      "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--Platform-Stability---Defect-Prevention---Last-Mile-Delivery_R-2705761",
+      "clearance": false
+    },
+    {
+      "title": "Summer 2027 MBA Intern: APD Product Manager - MBA",
+      "company": "walmart",
+      "location": "(USA) Together Building AR Bentonville Home Office",
+      "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-MBA-Intern--APD-Product-Manager---MBA_R-2630166",
+      "clearance": false
+    }
+  ],
+  "greenhouse:dymonasiacapitalsingaporepteltd": []
 }
