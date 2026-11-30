@@ -11932,8 +11932,8 @@
     "url": "https://go.vansh.nyc/DO"
   },
   "https://go.vansh.nyc/dp": {
-    "title": "Software Development Engineer Intern",
-    "url": "https://go.vansh.nyc/dP"
+    "title": "Software Engineer Intern",
+    "url": "https://go.vansh.nyc/DP"
   },
   "https://go.vansh.nyc/dq": {
     "title": "Software Engineering Intern",
@@ -19096,12 +19096,12 @@
     "url": "https://go.vansh.nyc/1mz"
   },
   "https://go.vansh.nyc/1ma": {
-    "title": "Software Engineering Intern",
-    "url": "https://go.vansh.nyc/1mA"
+    "title": "Product Development AI Intern",
+    "url": "https://go.vansh.nyc/1Ma"
   },
   "https://go.vansh.nyc/1mc": {
     "title": "Software Engineer Intern",
-    "url": "https://go.vansh.nyc/1mC"
+    "url": "https://go.vansh.nyc/1Mc"
   },
   "https://go.vansh.nyc/1md": {
     "title": "Business Analyst/Data Analyst Intern",
@@ -32054,5 +32054,17 @@
   "https://ibqbjb.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/job/155558": {
     "title": "Software Engineer & Computer Science - Summer 2027 Intern",
     "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155558"
+  },
+  "https://jobs.smartrecruiters.com/boschgroup/744000164239489": {
+    "title": "Extracurricular Internship: Embedded Firmware Support & GUI Developer (f/m/div.) ",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164239489"
+  },
+  "https://www.amazon.jobs/en/jobs/10615252/security-loss-prevention-intern": {
+    "title": "Security & Loss Prevention Intern",
+    "url": "https://www.amazon.jobs/en/jobs/10615252/security-loss-prevention-intern"
+  },
+  "https://www.amazon.jobs/en/jobs/10615251/security-loss-prevention-intern": {
+    "title": "Security & Loss Prevention Intern",
+    "url": "https://www.amazon.jobs/en/jobs/10615251/security-loss-prevention-intern"
   }
 }
