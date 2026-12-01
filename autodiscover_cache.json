@@ -3098,13 +3098,6 @@
       "location": "Elsbethen, Salzburg, at",
       "url": "https://jobs.smartrecruiters.com/RedBull/744000164026999",
       "clearance": false
-    },
-    {
-      "title": "Internship Motorsport Network - Media Channels",
-      "company": "RedBull",
-      "location": "Elsbethen, Salzburg, at",
-      "url": "https://jobs.smartrecruiters.com/RedBull/744000163648069",
-      "clearance": false
     }
   ],
   "workday:alkegen.wd5.myworkdayjobs.com": [],
@@ -3239,7 +3232,15 @@
   "greenhouse:momentenergy": [],
   "workable:double-eleven": [],
   "workday:empower.wd12.myworkdayjobs.com": [],
-  "ashby:standinsurance": [],
+  "ashby:standinsurance": [
+    {
+      "title": "Applied Science Software Engineering Intern, Summer 2027",
+      "company": "standinsurance",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/StandInsurance/3b895f53-9bb3-4b0f-a6da-6745a7736f58",
+      "clearance": false
+    }
+  ],
   "workday:worldpay.wd5.myworkdayjobs.com": [],
   "ashby:astronomer": [],
   "greenhouse:inflectionai": [],
@@ -3781,31 +3782,10 @@
   "workable:raydar": [],
   "greenhouse:drivewealth": [
     {
-      "title": "AI Consulting Associate Program (AI CAP) Brokerage Intern, Summer 2027",
-      "company": "drivewealth",
-      "location": "Office - Chicago",
-      "url": "https://boards.greenhouse.io/drivewealth/jobs/8039368003?gh_jid=8039368003",
-      "clearance": false
-    },
-    {
-      "title": "AI Consulting Associate Program (AI CAP) Engineering Intern, Summer 2027",
-      "company": "drivewealth",
-      "location": "Office - Chicago; Office - NYC",
-      "url": "https://boards.greenhouse.io/drivewealth/jobs/8039350003?gh_jid=8039350003",
-      "clearance": false
-    },
-    {
       "title": "AI Consulting Associate Program (AI CAP) People Analytics Intern, Summer 2027",
       "company": "drivewealth",
       "location": "Office - Chicago; Office - NYC",
       "url": "https://boards.greenhouse.io/drivewealth/jobs/8200548003?gh_jid=8200548003",
-      "clearance": false
-    },
-    {
-      "title": "AI Consulting Associate Program (AI CAP) Product Owner Intern, Summer 2027",
-      "company": "drivewealth",
-      "location": "Office - Chicago; Office - NYC",
-      "url": "https://boards.greenhouse.io/drivewealth/jobs/8038087003?gh_jid=8038087003",
       "clearance": false
     }
   ],
@@ -4124,24 +4104,10 @@
       "clearance": false
     },
     {
-      "title": "Technical Product Management Intern",
-      "company": "illumio",
-      "location": "Sunnyvale, California - HQ",
-      "url": "https://jobs.ashbyhq.com/illumio/37c87203-d74b-40f9-8ce6-30559f1594af",
-      "clearance": false
-    },
-    {
       "title": "Technical Program Manager Intern",
       "company": "illumio",
       "location": "Sunnyvale, California - HQ",
       "url": "https://jobs.ashbyhq.com/illumio/c7efc869-b5da-48ca-a6ce-defc15525a34",
-      "clearance": false
-    },
-    {
-      "title": "Product Design Intern",
-      "company": "illumio",
-      "location": "Sunnyvale, California - HQ",
-      "url": "https://jobs.ashbyhq.com/illumio/a047eb49-ac58-46f7-9043-b226f74a5605",
       "clearance": false
     },
     {
@@ -4448,7 +4414,15 @@
   "greenhouse:charterup": [],
   "workday:plastipak.wd1.myworkdayjobs.com": [],
   "ashby:medraai": [],
-  "greenhouse:snorkelai": [],
+  "greenhouse:snorkelai": [
+    {
+      "title": "Research Internship — Human AI Systems",
+      "company": "snorkelai",
+      "location": "San Francisco, CA (Hybrid)",
+      "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275141004",
+      "clearance": false
+    }
+  ],
   "ashby:sciforium": [],
   "smartrecruiters:skyward1": [],
   "ashby:julius": [
@@ -5370,7 +5344,36 @@
   "greenhouse:9thwayinsignia": [],
   "smartrecruiters:cityofphiladelphia": [],
   "greenhouse:assuredguaranty": [],
-  "greenhouse:robinhood": [],
+  "greenhouse:robinhood": [
+    {
+      "title": "Corporate Systems Intern (Summer 2027)",
+      "company": "robinhood",
+      "location": "Menlo Park, CA",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411",
+      "clearance": false
+    },
+    {
+      "title": "Enterprise Security Intern (Summer 2027)",
+      "company": "robinhood",
+      "location": "Menlo Park, CA",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312",
+      "clearance": false
+    },
+    {
+      "title": "Product Design Intern (Summer 2027)",
+      "company": "robinhood",
+      "location": "New York, NY",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644",
+      "clearance": false
+    },
+    {
+      "title": "Software Engineering Intern, iOS (Summer 2027)",
+      "company": "robinhood",
+      "location": "Menlo Park, CA",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
+      "clearance": false
+    }
+  ],
   "workable:trycaddi": [],
   "greenhouse:eudia": [],
   "greenhouse:compeerfinancial": [],
@@ -5646,13 +5649,6 @@
       "clearance": false
     },
     {
-      "title": "2027 Summer Intern - Software Test Automation - 5796",
-      "company": "shield",
-      "location": "Dallas, TX, US",
-      "url": "https://jobs.ashbyhq.com/shield/2d4c1eef-2569-46e1-9924-23588d5c5e86",
-      "clearance": false
-    },
-    {
       "title": "June 2027 Co-op - Mission Systems Engineering - 5813",
       "company": "shield",
       "location": "Dallas, TX, US",
@@ -5660,15 +5656,7 @@
       "clearance": false
     }
   ],
-  "ashby:formulary": [
-    {
-      "title": "Software Engineering Intern",
-      "company": "formulary",
-      "location": "New York City (4 days on-site)",
-      "url": "https://jobs.ashbyhq.com/formulary/bbc4fef5-3cff-4879-89bc-65aba1214b04",
-      "clearance": false
-    }
-  ],
+  "ashby:formulary": [],
   "greenhouse:eunetworks": [],
   "greenhouse:ddome": [],
   "greenhouse:cc": [],
@@ -8479,7 +8467,15 @@
     }
   ],
   "workday:collegeboard.wd1.myworkdayjobs.com": [],
-  "workday:invitationhomes.wd503.myworkdayjobs.com": [],
+  "workday:invitationhomes.wd503.myworkdayjobs.com": [
+    {
+      "title": "Intern. Software Engineering",
+      "company": "invitationhomes",
+      "location": "Dallas, TX- HQ",
+      "url": "https://invitationhomes.wd503.myworkdayjobs.com/en-US/INVH/job/Dallas-TX--HQ/Intern-Software-Engineering_R5984",
+      "clearance": false
+    }
+  ],
   "workable:legatics": [],
   "lever:viget": [],
   "greenhouse:gusto": [],
@@ -8928,5 +8924,62 @@
       "clearance": false
     }
   ],
-  "greenhouse:dymonasiacapitalsingaporepteltd": []
+  "greenhouse:dymonasiacapitalsingaporepteltd": [],
+  "greenhouse:southernpovertylawcenter": [
+    {
+      "title": "Intern, Program Management - Civil Rights Memorial Center (Summer 2027)",
+      "company": "southernpovertylawcenter",
+      "location": "Montgomery, AL",
+      "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8930204002",
+      "clearance": false
+    }
+  ],
+  "greenhouse:earlycareers-px": [
+    {
+      "title": "Simulation Engineer Intern - Casting Specialist - Summer 2027",
+      "company": "earlycareers-px",
+      "location": "New York, United States",
+      "url": "https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5044387101",
+      "clearance": false
+    },
+    {
+      "title": "Simulation Engineer Intern – CFD - Summer 2027",
+      "company": "earlycareers-px",
+      "location": "New York, United States",
+      "url": "https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5043646101",
+      "clearance": false
+    },
+    {
+      "title": "Simulation Engineer Intern – Explicit FEA - Summer 2027",
+      "company": "earlycareers-px",
+      "location": "New York, United States",
+      "url": "https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5044995101",
+      "clearance": false
+    },
+    {
+      "title": "Simulation Engineer Intern – FEA - Summer 2027",
+      "company": "earlycareers-px",
+      "location": "New York, United States",
+      "url": "https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5043709101",
+      "clearance": false
+    },
+    {
+      "title": "Simulation Engineer Intern - Materials & Surface Chemistry - Summer 2027",
+      "company": "earlycareers-px",
+      "location": "New York, United States",
+      "url": "https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5045096101",
+      "clearance": false
+    }
+  ],
+  "greenhouse:appen": [],
+  "greenhouse:soundexchangeinc": [],
+  "greenhouse:zyngaearlycareers": [
+    {
+      "title": "AI Production Intern",
+      "company": "zyngaearlycareers",
+      "location": "Austin, TX; New York, NY",
+      "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6255473004",
+      "clearance": false
+    }
+  ]
 }
