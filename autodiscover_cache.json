@@ -877,22 +877,6 @@
   "greenhouse:cmt": [],
   "lever:sophos": [],
   "ashby:normalcomputing": [],
-  "workday:dairynet.wd1.myworkdayjobs.com": [
-    {
-      "title": "Business Analyst Intern",
-      "company": "dairynet",
-      "location": "La Crosse, Wisconsin",
-      "url": "https://dairynet.wd1.myworkdayjobs.com/en-US/DPCcareers/job/La-Crosse-Wisconsin/Business-Analyst-Intern_JR101065",
-      "clearance": false
-    },
-    {
-      "title": "Intern, Leadership & Organizational Development (On-Site - La Crosse, WI)",
-      "company": "dairynet",
-      "location": "La Crosse, Wisconsin",
-      "url": "https://dairynet.wd1.myworkdayjobs.com/en-US/DPCcareers/job/La-Crosse-Wisconsin/Intern--Leadership---Organizational-Development--On-Site---La-Crosse--WI-_JR101072",
-      "clearance": false
-    }
-  ],
   "workday:bnl.wd1.myworkdayjobs.com": [],
   "ashby:plsn": [],
   "greenhouse:charlesriverassociates": [],
@@ -1522,7 +1506,6 @@
   "workday:verdantas.wd108.myworkdayjobs.com": [],
   "workday:nationalindemnity.wd5.myworkdayjobs.com": [],
   "ashby:wealth-com": [],
-  "workday:intactfc.wd3.myworkdayjobs.com": [],
   "workday:hastingsdirect.wd3.myworkdayjobs.com": [],
   "workday:guidehouse.wd1.myworkdayjobs.com": [
     {
@@ -1540,7 +1523,6 @@
   "workday:boydgroup.wd1.myworkdayjobs.com": [],
   "greenhouse:duettoresearch": [],
   "workday:trellix.wd1.myworkdayjobs.com": [],
-  "workday:ecu.wd12.myworkdayjobs.com": [],
   "workday:franklintempleton.wd5.myworkdayjobs.com": [],
   "workday:swa.wd1.myworkdayjobs.com": [],
   "ashby:solace": [],
@@ -2552,29 +2534,6 @@
   "workday:altera.wd1.myworkdayjobs.com": [],
   "workday:thecsp.wd5.myworkdayjobs.com": [],
   "greenhouse:morph": [],
-  "workday:qtsdatacenters.wd5.myworkdayjobs.com": [
-    {
-      "title": "Summer 2027 Internship: Construction Development Project Engineer Intern",
-      "company": "qtsdatacenters",
-      "location": "York, SC",
-      "url": "https://qtsdatacenters.wd5.myworkdayjobs.com/en-US/qts/job/York-SC/Summer-2027-Internship--Construction-Development-Project-Engineer-Intern_R2026-1886",
-      "clearance": false
-    },
-    {
-      "title": "Summer 2027 Internship: Internal Data Center Infrastructure Projects",
-      "company": "qtsdatacenters",
-      "location": "Irving, TX",
-      "url": "https://qtsdatacenters.wd5.myworkdayjobs.com/en-US/qts/job/Irving-TX/Summer-2027-Internship--Internal-Data-Center-Infrastructure-Projects_R2026-1906",
-      "clearance": false
-    },
-    {
-      "title": "Summer 2027 Internship: Construction Project Development Engineer",
-      "company": "qtsdatacenters",
-      "location": "US AZ Phoenix 2 DC2",
-      "url": "https://qtsdatacenters.wd5.myworkdayjobs.com/en-US/qts/job/US-AZ-Phoenix-2-DC2/Summer-2027-Internship--Construction-Project-Development-Engineer_R2026-2266",
-      "clearance": false
-    }
-  ],
   "workday:nvent.wd5.myworkdayjobs.com": [
     {
       "title": "Electrical/Controls Engineering Co-Op (June - December 2027)",
@@ -3177,7 +3136,6 @@
   "workday:avnet.wd1.myworkdayjobs.com": [],
   "greenhouse:ispottv": [],
   "smartrecruiters:presidencysolutions1": [],
-  "lever:nationaljournal": [],
   "ashby:lumos": [],
   "greenhouse:fourkites": [],
   "workday:aamc.wd5.myworkdayjobs.com": [],
@@ -3232,21 +3190,11 @@
   "greenhouse:momentenergy": [],
   "workable:double-eleven": [],
   "workday:empower.wd12.myworkdayjobs.com": [],
-  "ashby:standinsurance": [
-    {
-      "title": "Applied Science Software Engineering Intern, Summer 2027",
-      "company": "standinsurance",
-      "location": "San Francisco",
-      "url": "https://jobs.ashbyhq.com/StandInsurance/3b895f53-9bb3-4b0f-a6da-6745a7736f58",
-      "clearance": false
-    }
-  ],
   "workday:worldpay.wd5.myworkdayjobs.com": [],
   "ashby:astronomer": [],
   "greenhouse:inflectionai": [],
   "greenhouse:arenaclub": [],
   "ashby:felicity": [],
-  "workday:simonsfoundation.wd1.myworkdayjobs.com": [],
   "workday:wellington.wd5.myworkdayjobs.com": [],
   "ashby:lunon": [],
   "greenhouse:rtwinvestments": [],
@@ -4468,7 +4416,6 @@
   "greenhouse:customcomputerspecialists": [],
   "workday:spinmaster.wd3.myworkdayjobs.com": [],
   "workday:circlek.wd3.myworkdayjobs.com": [],
-  "workday:gnw.wd1.myworkdayjobs.com": [],
   "ashby:flint": [],
   "workday:aderant.wd5.myworkdayjobs.com": [],
   "ashby:hiya": [],
@@ -5170,7 +5117,6 @@
   "greenhouse:groma": [],
   "smartrecruiters:nextcenturycorporation": [],
   "smartrecruiters:amnetservicesinc": [],
-  "workday:awac.wd108.myworkdayjobs.com": [],
   "greenhouse:baringa": [],
   "workday:flutterbe.wd3.myworkdayjobs.com": [],
   "workday:igsenergy.wd1.myworkdayjobs.com": [],
@@ -5344,36 +5290,6 @@
   "greenhouse:9thwayinsignia": [],
   "smartrecruiters:cityofphiladelphia": [],
   "greenhouse:assuredguaranty": [],
-  "greenhouse:robinhood": [
-    {
-      "title": "Corporate Systems Intern (Summer 2027)",
-      "company": "robinhood",
-      "location": "Menlo Park, CA",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411",
-      "clearance": false
-    },
-    {
-      "title": "Enterprise Security Intern (Summer 2027)",
-      "company": "robinhood",
-      "location": "Menlo Park, CA",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312",
-      "clearance": false
-    },
-    {
-      "title": "Product Design Intern (Summer 2027)",
-      "company": "robinhood",
-      "location": "New York, NY",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644",
-      "clearance": false
-    },
-    {
-      "title": "Software Engineering Intern, iOS (Summer 2027)",
-      "company": "robinhood",
-      "location": "Menlo Park, CA",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
-      "clearance": false
-    }
-  ],
   "workable:trycaddi": [],
   "greenhouse:eudia": [],
   "greenhouse:compeerfinancial": [],
@@ -5556,7 +5472,6 @@
     }
   ],
   "workday:colpipe.wd1.myworkdayjobs.com": [],
-  "workday:proofpoint.wd5.myworkdayjobs.com": [],
   "lever:aquabyte": [],
   "ashby:espa": [],
   "smartrecruiters:accorcorpo": [
@@ -5694,7 +5609,6 @@
   "greenhouse:racapitalmanagementllc": [],
   "workday:megger.wd3.myworkdayjobs.com": [],
   "smartrecruiters:pureintegration": [],
-  "workday:arkbluecross.wd1.myworkdayjobs.com": [],
   "ashby:xero": [],
   "ashby:longitudelabs": [],
   "ashby:georgian": [],
@@ -5713,10 +5627,17 @@
   "workday:fhlbtopeka.wd1.myworkdayjobs.com": [],
   "smartrecruiters:solidigm": [
     {
-      "title": "NAND Development Business Operations Intern",
+      "title": "Global Intern Program Manager",
       "company": "Solidigm",
       "location": "Rancho Cordova, CA, us",
-      "url": "https://jobs.smartrecruiters.com/Solidigm/744000161579529",
+      "url": "https://jobs.smartrecruiters.com/Solidigm/744000164604549",
+      "clearance": false
+    },
+    {
+      "title": "AI Software Engineer Intern",
+      "company": "Solidigm",
+      "location": "San Jose, CA, us",
+      "url": "https://jobs.smartrecruiters.com/Solidigm/744000164417609",
       "clearance": false
     }
   ],
@@ -5982,15 +5903,7 @@
   "workday:bankatfirst.wd1.myworkdayjobs.com": [],
   "workday:wk.wd3.myworkdayjobs.com": [],
   "workable:accora": [],
-  "greenhouse:covar": [
-    {
-      "title": "Machine Learning Internship Summer 2027",
-      "company": "covar",
-      "location": "Durham, NC",
-      "url": "https://job-boards.greenhouse.io/covar/jobs/5240360007",
-      "clearance": false
-    }
-  ],
+  "greenhouse:covar": [],
   "ashby:cogent-security": [],
   "workday:aep.wd1.myworkdayjobs.com": [
     {
@@ -6172,10 +6085,10 @@
   "greenhouse:divergent": [],
   "smartrecruiters:egisgroup": [
     {
-      "title": "Internship / AI & Automation Engineer – Innovation",
+      "title": "Internship / AI & Automation Engineer – Innovation F/M",
       "company": "EgisGroup",
       "location": "Guyancourt, IDF, fr",
-      "url": "https://jobs.smartrecruiters.com/EgisGroup/744000164075150",
+      "url": "https://jobs.smartrecruiters.com/EgisGroup/744000164501230",
       "clearance": false
     }
   ],
@@ -6223,7 +6136,6 @@
   "workday:firstam.wd1.myworkdayjobs.com": [],
   "greenhouse:blueskyinnovators": [],
   "workday:calix.wd1.myworkdayjobs.com": [],
-  "workday:mckesson.wd3.myworkdayjobs.com": [],
   "greenhouse:murj": [],
   "ashby:integrate": [
     {
@@ -6605,7 +6517,6 @@
       "clearance": false
     }
   ],
-  "ashby:within.ai": [],
   "workday:exelixis.wd1.myworkdayjobs.com": [],
   "lever:endpointclinical": [],
   "workday:bestbuycanada.wd3.myworkdayjobs.com": [],
@@ -6827,6 +6738,13 @@
   "workday:wgl.wd5.myworkdayjobs.com": [],
   "greenhouse:lucidmotors": [
     {
+      "title": "Intern, IT Infrastructure, Summer 2027",
+      "company": "lucidmotors",
+      "location": "Newark, CA",
+      "url": "https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007",
+      "clearance": false
+    },
+    {
       "title": "Intern, Simulation & Virtualization Engineer, Summer 2027",
       "company": "lucidmotors",
       "location": "Newark, CA",
@@ -6873,22 +6791,7 @@
   "workday:venerable.wd5.myworkdayjobs.com": [],
   "workday:moffitt.wd108.myworkdayjobs.com": [],
   "workday:fanniemae.wd1.myworkdayjobs.com": [],
-  "greenhouse:eqtcorporation": [
-    {
-      "title": "AI Intern",
-      "company": "eqtcorporation",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/eqtcorporation/jobs/5462562008",
-      "clearance": false
-    },
-    {
-      "title": "Water Infrastructure Engineering Intern",
-      "company": "eqtcorporation",
-      "location": "Canonsburg, PA",
-      "url": "https://job-boards.greenhouse.io/eqtcorporation/jobs/5424757008",
-      "clearance": false
-    }
-  ],
+  "greenhouse:eqtcorporation": [],
   "workday:coloradomesa.wd501.myworkdayjobs.com": [],
   "ashby:inductive-automation-llc": [],
   "workday:ameresco.wd5.myworkdayjobs.com": [],
@@ -7449,7 +7352,6 @@
   "workday:psecu.wd12.myworkdayjobs.com": [],
   "workday:harman.wd3.myworkdayjobs.com": [],
   "ashby:unify": [],
-  "workday:racetrac.wd5.myworkdayjobs.com": [],
   "workday:kemper.wd5.myworkdayjobs.com": [],
   "workable:prosync": [],
   "smartrecruiters:northwesternmedicine": [],
@@ -7465,7 +7367,15 @@
   "workday:idexcorp.wd5.myworkdayjobs.com": [],
   "greenhouse:insurify": [],
   "workable:avk-seg-uk-ltd": [],
-  "greenhouse:samsungresearchamericainternship": [],
+  "greenhouse:samsungresearchamericainternship": [
+    {
+      "title": "2027 Summer Intern, AI Algorithm Design for 6G Wireless Communication",
+      "company": "samsungresearchamericainternship",
+      "location": "6105 Tennyson Pkwy, Suite 300, Plano TX 75024",
+      "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8962812002",
+      "clearance": false
+    }
+  ],
   "greenhouse:ohio": [],
   "ashby:gumloop": [],
   "workday:insitu.wd1.myworkdayjobs.com": [],
@@ -7940,31 +7850,10 @@
   ],
   "ashby:drivewealth": [
     {
-      "title": "AI Consulting Associate Program (AI CAP) Product Owner Intern, Summer 2027",
-      "company": "drivewealth",
-      "location": "Chicago, IL",
-      "url": "https://jobs.ashbyhq.com/drivewealth/ec17ef99-dea9-4150-b935-5f74750d7b87",
-      "clearance": false
-    },
-    {
       "title": "AI Consulting Associate Program (AI CAP) People Analytics Intern, Summer 2027",
       "company": "drivewealth",
       "location": "Chicago, IL",
       "url": "https://jobs.ashbyhq.com/drivewealth/85147395-3dfa-4c16-880f-8c7522a538ec",
-      "clearance": false
-    },
-    {
-      "title": "AI Consulting Associate Program (AI CAP) Engineering Intern, Summer 2027",
-      "company": "drivewealth",
-      "location": "Chicago, IL",
-      "url": "https://jobs.ashbyhq.com/drivewealth/a214dd6c-e3ac-481e-8308-bf74c2032b8a",
-      "clearance": false
-    },
-    {
-      "title": "AI Consulting Associate Program (AI CAP) Brokerage Intern, Summer 2027",
-      "company": "drivewealth",
-      "location": "Chicago, IL",
-      "url": "https://jobs.ashbyhq.com/drivewealth/b11409e6-a86d-4504-b4da-36636f888c16",
       "clearance": false
     }
   ],
@@ -8107,7 +7996,6 @@
       "clearance": false
     }
   ],
-  "workday:wexinc.wd5.myworkdayjobs.com": [],
   "workable:thebeautytechgroup": [],
   "smartrecruiters:paconsulting": [
     {
@@ -8467,18 +8355,8 @@
     }
   ],
   "workday:collegeboard.wd1.myworkdayjobs.com": [],
-  "workday:invitationhomes.wd503.myworkdayjobs.com": [
-    {
-      "title": "Intern. Software Engineering",
-      "company": "invitationhomes",
-      "location": "Dallas, TX- HQ",
-      "url": "https://invitationhomes.wd503.myworkdayjobs.com/en-US/INVH/job/Dallas-TX--HQ/Intern-Software-Engineering_R5984",
-      "clearance": false
-    }
-  ],
   "workable:legatics": [],
   "lever:viget": [],
-  "greenhouse:gusto": [],
   "workable:dsn": [],
   "ashby:keplar": [],
   "ashby:litmushiring": [],
@@ -8697,13 +8575,6 @@
       "clearance": false
     },
     {
-      "title": "Product Design Internship",
-      "company": "studentprogram",
-      "location": "Redlands, CA",
-      "url": "https://job-boards.greenhouse.io/studentprogram/jobs/5286433007",
-      "clearance": false
-    },
-    {
       "title": "Professional Services and Consulting Internship",
       "company": "studentprogram",
       "location": "Redlands, CA",
@@ -8787,7 +8658,6 @@
   "greenhouse:5364856uhdfnvbkldfnbhrpkdfgbdvtyhro": [],
   "ashby:parallel": [],
   "greenhouse:hyannisportresearch": [],
-  "workable:enfos-inc": [],
   "lever:reachpower": [],
   "greenhouse:fervoenergy": [],
   "workable:serko-ltd": [],
@@ -8852,78 +8722,6 @@
   "workday:centier.wd501.myworkdayjobs.com": [],
   "workable:phoenix-software": [],
   "greenhouse:rivasolutionsinc": [],
-  "workday:walmart.wd504.myworkdayjobs.com": [
-    {
-      "title": "Summer 2027 MBA Intern: Finance Leadership Development Program (FLDP)",
-      "company": "walmart",
-      "location": "(USA) Purpose Building AR Bentonville Home Office",
-      "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Purpose-Building-AR-Bentonville-Home-Office/Summer-2027-MBA-Intern--Finance-Leadership-Development-Program--FLDP-_R-2618233",
-      "clearance": false
-    },
-    {
-      "title": "Summer 2027 Intern: Intern: Sr Data Science",
-      "company": "walmart",
-      "location": "(USA) ISD Office - DGTC AR BENTONVILLE Home Office",
-      "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern--Intern--Sr-Data-Science_R-2630032",
-      "clearance": false
-    },
-    {
-      "title": "Summer 2027 Intern:: Data Science III",
-      "company": "walmart",
-      "location": "(USA) ISD Office - DGTC AR BENTONVILLE Home Office",
-      "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern---Data-Science-III_R-2630030",
-      "clearance": false
-    },
-    {
-      "title": "R-2690831 Summer 2027 Corporate Intern:  Portfolio and Development Intern",
-      "company": "walmart",
-      "location": "(USA) Always AR Bentonville Home Office",
-      "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Always-AR-Bentonville-Home-Office/R-2690831-Summer-2027-Corporate-Intern---Portfolio-and-Development-Intern_R-2690831",
-      "clearance": false
-    },
-    {
-      "title": "(USA) 2027 Summer Corporate Intern:  Portfolio and Development Intern",
-      "company": "walmart",
-      "location": "(USA) Always AR Bentonville Home Office",
-      "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Always-AR-Bentonville-Home-Office/XMLNAME--USA--2027-Summer-Corporate-Intern---Portfolio-and-Development-Intern_R-2690819",
-      "clearance": false
-    },
-    {
-      "title": "(USA) Summer 2027 Corporate Intern:  Development and Design Project Integration Intern",
-      "company": "walmart",
-      "location": "(USA) Always AR Bentonville Home Office",
-      "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Always-AR-Bentonville-Home-Office/XMLNAME--USA--Summer-2027-Corporate-Intern---Development-and-Design-Project-Integration-Intern_R-2690416",
-      "clearance": false
-    },
-    {
-      "title": "Summer 2027 Corporate Intern: Data Science & Data Analytics – Last Mile Delivery",
-      "company": "walmart",
-      "location": "Bentonville, AR",
-      "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Bentonville-AR/Summer-2027-Corporate-Intern--Data-Science---Data-Analytics---Last-Mile-Delivery_R-2690193",
-      "clearance": false
-    },
-    {
-      "title": "Summer 2027 Corporate Intern: Last Mile Delivery Data Science Intern",
-      "company": "walmart",
-      "location": "(USA) Together Building AR Bentonville Home Office",
-      "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--Last-Mile-Delivery-Data-Science-Intern_R-2686435",
-      "clearance": false
-    },
-    {
-      "title": "Summer 2027 Corporate Intern: Platform Stability & Defect Prevention – Last Mile Delivery",
-      "company": "walmart",
-      "location": "(USA) Together Building AR Bentonville Home Office",
-      "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--Platform-Stability---Defect-Prevention---Last-Mile-Delivery_R-2705761",
-      "clearance": false
-    },
-    {
-      "title": "Summer 2027 MBA Intern: APD Product Manager - MBA",
-      "company": "walmart",
-      "location": "(USA) Together Building AR Bentonville Home Office",
-      "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-MBA-Intern--APD-Product-Manager---MBA_R-2630166",
-      "clearance": false
-    }
-  ],
   "greenhouse:dymonasiacapitalsingaporepteltd": [],
   "greenhouse:southernpovertylawcenter": [
     {
@@ -8972,7 +8770,6 @@
     }
   ],
   "greenhouse:appen": [],
-  "greenhouse:soundexchangeinc": [],
   "greenhouse:zyngaearlycareers": [
     {
       "title": "AI Production Intern",
@@ -8981,5 +8778,9 @@
       "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6255473004",
       "clearance": false
     }
-  ]
+  ],
+  "ashby:ai-bio": [],
+  "greenhouse:graphcore": [],
+  "greenhouse:nerostechnologies": [],
+  "greenhouse:thirdbridge": []
 }
