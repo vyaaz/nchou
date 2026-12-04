@@ -344,15 +344,7 @@
   "greenhouse:nationalpublicradioinc": [],
   "greenhouse:arizeai": [],
   "ashby:junior": [],
-  "workday:albemarle.wd5.myworkdayjobs.com": [
-    {
-      "title": "Ketjen Summer 2027 Data Science Internship",
-      "company": "albemarle",
-      "location": "Houston, Texas, United States of America",
-      "url": "https://albemarle.wd5.myworkdayjobs.com/en-US/ketjenexternal/job/Houston-Texas-United-States-of-America/Ketjen-Summer-2027-Data-Science-Internship_REQ-31411",
-      "clearance": false
-    }
-  ],
+  "workday:albemarle.wd5.myworkdayjobs.com": [],
   "ashby:sela": [],
   "workday:coorstek.wd1.myworkdayjobs.com": [],
   "workday:iatinsurancegroup.wd1.myworkdayjobs.com": [
@@ -598,7 +590,7 @@
       "title": "Intern, FFBA Analytical Development",
       "company": "legendcareers",
       "location": "Somerset, New Jersey, United States",
-      "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4745128005",
+      "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4745147005",
       "clearance": false
     },
     {
@@ -1343,7 +1335,22 @@
   "ashby:logiqal": [],
   "ashby:dmodel": [],
   "ashby:clasp": [],
-  "smartrecruiters:abbvie": [],
+  "smartrecruiters:abbvie": [
+    {
+      "title": "2027 Biologics Analytical Research & Development Intern",
+      "company": "AbbVie",
+      "location": "North Chicago, IL, us",
+      "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017250267",
+      "clearance": false
+    },
+    {
+      "title": "2027 mRNA Process Development Intern",
+      "company": "AbbVie",
+      "location": "North Chicago, IL, us",
+      "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017248506",
+      "clearance": false
+    }
+  ],
   "ashby:simile": [],
   "greenhouse:fartherfinance": [],
   "ashby:kayak": [],
@@ -1982,15 +1989,7 @@
     }
   ],
   "workday:lumeris.wd1.myworkdayjobs.com": [],
-  "workday:mastercard.wd1.myworkdayjobs.com": [
-    {
-      "title": "Platform Engineering Intern, Summer 2027 – St. Louis, MO, US",
-      "company": "mastercard",
-      "location": "O'Fallon, Missouri",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/Campus/job/OFallon-Missouri/Platform-Engineering-Intern--Summer-2027---St-Louis--MO--US_R-284880",
-      "clearance": false
-    }
-  ],
+  "workday:mastercard.wd1.myworkdayjobs.com": [],
   "greenhouse:industrialelectricmanufacturing": [],
   "smartrecruiters:culinagroup1": [],
   "lever:tri": [
@@ -2311,17 +2310,17 @@
   "workday:pru.wd5.myworkdayjobs.com": [],
   "workday:trustage.wd1.myworkdayjobs.com": [
     {
+      "title": "Information Technology - Application Development Internship (hybrid)",
+      "company": "trustage",
+      "location": "Madison, WI",
+      "url": "https://trustage.wd1.myworkdayjobs.com/en-US/TruStage/job/Madison-WI/Enterprise-Information---Technology-Internship--Hybrid-_R-012155",
+      "clearance": false
+    },
+    {
       "title": "IT - Innovation & AI Technology Internship (Hybrid)",
       "company": "trustage",
       "location": "Madison, WI",
       "url": "https://trustage.wd1.myworkdayjobs.com/en-US/TruStage/job/Madison-WI/IT---Innovation---AI-Technology-Internship--Hybrid-_R-012293",
-      "clearance": false
-    },
-    {
-      "title": "Information Technology - Development and Infrastructure Internship (hybrid)",
-      "company": "trustage",
-      "location": "Wisconsin - Remote",
-      "url": "https://trustage.wd1.myworkdayjobs.com/en-US/TruStage/job/Wisconsin---Remote/Enterprise-Information---Technology-Internship--Hybrid-_R-012155",
       "clearance": false
     }
   ],
@@ -2695,7 +2694,6 @@
   "workday:r1rcm.wd1.myworkdayjobs.com": [],
   "workable:lovey": [],
   "workday:theclaremontcolleges.wd1.myworkdayjobs.com": [],
-  "lever:go-cloudforce": [],
   "workday:saintlukes.wd1.myworkdayjobs.com": [],
   "workable:amax-1": [],
   "workday:nabancard.wd1.myworkdayjobs.com": [],
@@ -8823,5 +8821,42 @@
       "clearance": false
     }
   ],
-  "greenhouse:bracebridgecapital": []
+  "greenhouse:bracebridgecapital": [],
+  "workday:trinzic.wd115.myworkdayjobs.com": [
+    {
+      "title": "Image Processing Software Engineer Intern",
+      "company": "trinzic",
+      "location": "Sioux Falls, South Dakota",
+      "url": "https://trinzic.wd115.myworkdayjobs.com/en-US/Trinzic_Careers/job/Sioux-Falls-South-Dakota/Image-Processing-Software-Engineer-Intern_R2130067",
+      "clearance": false
+    },
+    {
+      "title": "Data Processing Systems Engineer Intern",
+      "company": "trinzic",
+      "location": "Sioux Falls, South Dakota",
+      "url": "https://trinzic.wd115.myworkdayjobs.com/en-US/Trinzic_Careers/job/Sioux-Falls-South-Dakota/Data-Processing-Systems-Engineer-Intern_R2130060",
+      "clearance": false
+    },
+    {
+      "title": "Defense & Intel (D&I) - Systems Engineering Internship",
+      "company": "trinzic",
+      "location": "11 Locations",
+      "url": "https://trinzic.wd115.myworkdayjobs.com/en-US/Trinzic_Careers/job/Chantilly-Virginia/Defense---Intel--D-I----Systems-Engineering-Internship_R3001236",
+      "clearance": false
+    },
+    {
+      "title": "Defense & Intel (D&I) - Software Engineering Internship",
+      "company": "trinzic",
+      "location": "11 Locations",
+      "url": "https://trinzic.wd115.myworkdayjobs.com/en-US/Trinzic_Careers/job/Chantilly-Virginia/Defense---Intel--D-I----Software-Engineering-Internship_R3001235",
+      "clearance": false
+    },
+    {
+      "title": "Defense & Intel (D&I) - Electrical or Computer Engineering Internship",
+      "company": "trinzic",
+      "location": "11 Locations",
+      "url": "https://trinzic.wd115.myworkdayjobs.com/en-US/Trinzic_Careers/job/Chantilly-Virginia/Defense---Intel--D-I----Electrical-or-Computer-Engineering-Internship_R3001233",
+      "clearance": false
+    }
+  ]
 }
