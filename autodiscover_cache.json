@@ -416,15 +416,7 @@
   "workday:mjhlifesciences.wd1.myworkdayjobs.com": [],
   "greenhouse:incidentiq": [],
   "lever:olo": [],
-  "smartrecruiters:winsupply1": [
-    {
-      "title": "Training and Development Intern ",
-      "company": "Winsupply1",
-      "location": "Moraine, OH, us",
-      "url": "https://jobs.smartrecruiters.com/Winsupply1/3743990015269336",
-      "clearance": false
-    }
-  ],
+  "smartrecruiters:winsupply1": [],
   "smartrecruiters:rrdonnelley": [],
   "workday:ingrammicro.wd5.myworkdayjobs.com": [],
   "workday:ourhrconnect.wd501.myworkdayjobs.com": [],
@@ -913,7 +905,15 @@
   ],
   "ashby:valinor": [],
   "greenhouse:adswerveinc": [],
-  "smartrecruiters:resultant": [],
+  "smartrecruiters:resultant": [
+    {
+      "title": "M&A Consulting Intern - (Hybrid in Chicago)",
+      "company": "Resultant",
+      "location": "Chicago, IL, us",
+      "url": "https://jobs.smartrecruiters.com/Resultant/744000164854304",
+      "clearance": false
+    }
+  ],
   "ashby:gen-digital": [],
   "workday:revantage.wd1.myworkdayjobs.com": [
     {
@@ -1004,15 +1004,7 @@
   ],
   "smartrecruiters:stefanini1": [],
   "ashby:fellowai": [],
-  "lever:filevine": [
-    {
-      "title": "Security Specialist, Intern",
-      "company": "filevine",
-      "location": "Salt Lake City, Utah",
-      "url": "https://jobs.lever.co/filevine/47d66dab-ae72-4256-90d3-8d9e82904370",
-      "clearance": false
-    }
-  ],
+  "lever:filevine": [],
   "workday:ohiohealth.wd5.myworkdayjobs.com": [],
   "workday:rbs.wd3.myworkdayjobs.com": [],
   "smartrecruiters:intelerad": [],
@@ -1777,15 +1769,7 @@
   "smartrecruiters:averydennison": [],
   "workday:turo.wd12.myworkdayjobs.com": [],
   "workday:aba.wd1.myworkdayjobs.com": [],
-  "greenhouse:aevexaerospace": [
-    {
-      "title": "Robotics Engineering Co-op",
-      "company": "aevexaerospace",
-      "location": "Tampa, Florida, United States",
-      "url": "https://job-boards.greenhouse.io/aevexaerospace/jobs/5415815008",
-      "clearance": true
-    }
-  ],
+  "greenhouse:aevexaerospace": [],
   "greenhouse:vikingglobalinvestors": [],
   "lever:zushealth": [],
   "ashby:fluency": [],
@@ -1814,7 +1798,22 @@
     }
   ],
   "workday:pierrefabre.wd3.myworkdayjobs.com": [],
-  "greenhouse:newsbreak": [],
+  "greenhouse:newsbreak": [
+    {
+      "title": "Nearby AI Internship Program - Engineering Track",
+      "company": "newsbreak",
+      "location": "Mountain View, California, United States",
+      "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4712896006",
+      "clearance": false
+    },
+    {
+      "title": "New Market Launch Intern (MBA), Nearby AI",
+      "company": "newsbreak",
+      "location": "Bellevue, Washington, United States; Mountain View, California, United States; New York, New York, United States; Remote",
+      "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4711146006",
+      "clearance": false
+    }
+  ],
   "workday:snhu.wd503.myworkdayjobs.com": [],
   "workday:tti.wd1.myworkdayjobs.com": [],
   "workday:sterlingmets.wd5.myworkdayjobs.com": [
@@ -2013,7 +2012,7 @@
       "title": "Automated Driving Advanced Development Intern, Machine Learning Research",
       "company": "tri",
       "location": "Los Altos, CA",
-      "url": "https://jobs.lever.co/tri/9c48b236-e6ad-4b97-9380-c675e5432415",
+      "url": "https://jobs.lever.co/tri/da4b4832-36e7-4703-9841-c319efd6d495",
       "clearance": false
     },
     {
@@ -2028,6 +2027,20 @@
       "company": "tri",
       "location": "Los Altos, CA",
       "url": "https://jobs.lever.co/tri/e7cc38d2-2b08-4349-b322-4d56cac9fb1b",
+      "clearance": false
+    },
+    {
+      "title": "Automated Driving Advanced Development Intern, ML Research",
+      "company": "tri",
+      "location": "Los Altos, CA",
+      "url": "https://jobs.lever.co/tri/9c48b236-e6ad-4b97-9380-c675e5432415",
+      "clearance": false
+    },
+    {
+      "title": "Automated Driving Advanced Development Intern, Pre-training and Interpretability",
+      "company": "tri",
+      "location": "Los Altos, CA",
+      "url": "https://jobs.lever.co/tri/435ea809-bafe-4fa8-99ae-f8b9668f3374",
       "clearance": false
     },
     {
@@ -2080,24 +2093,17 @@
       "clearance": false
     },
     {
-      "title": "Research Intern, Continual Adaptation for Robotics",
-      "company": "tri",
-      "location": "Cambridge, MA",
-      "url": "https://jobs.lever.co/tri/6c9002a1-6ed1-42b7-829c-5ba6661446ac",
-      "clearance": false
-    },
-    {
-      "title": "Research Intern, Spatial Intelligence for Robotics",
-      "company": "tri",
-      "location": "Cambridge, MA",
-      "url": "https://jobs.lever.co/tri/2d65fd58-00bb-49bc-b4db-e381df1ebd1e",
-      "clearance": false
-    },
-    {
       "title": "Robotics Intern, Agentic Robotics",
       "company": "tri",
       "location": "Cambridge, MA",
       "url": "https://jobs.lever.co/tri/7f676d3c-6a86-4b00-a9fd-c1009035fe49",
+      "clearance": false
+    },
+    {
+      "title": "Robotics Intern, Continual Adaptation for Robotics",
+      "company": "tri",
+      "location": "Cambridge, MA",
+      "url": "https://jobs.lever.co/tri/6c9002a1-6ed1-42b7-829c-5ba6661446ac",
       "clearance": false
     },
     {
@@ -2129,6 +2135,13 @@
       "clearance": false
     },
     {
+      "title": "Robotics Intern, Manipulation",
+      "company": "tri",
+      "location": "Los Altos, CA",
+      "url": "https://jobs.lever.co/tri/17acdd1f-f234-4a30-a313-34be94a1adcd",
+      "clearance": false
+    },
+    {
       "title": "Robotics Intern, Mobile Manipulation",
       "company": "tri",
       "location": "Los Altos, CA",
@@ -2154,6 +2167,27 @@
       "company": "tri",
       "location": "Cambridge, MA",
       "url": "https://jobs.lever.co/tri/b2bed6be-16bd-48ee-ba71-215307fa2ab8",
+      "clearance": false
+    },
+    {
+      "title": "Robotics Intern, Research Transfer and Operations",
+      "company": "tri",
+      "location": "Los Altos, CA",
+      "url": "https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3",
+      "clearance": false
+    },
+    {
+      "title": "Robotics Intern, Spatial Intelligence for Robotics",
+      "company": "tri",
+      "location": "Cambridge, MA",
+      "url": "https://jobs.lever.co/tri/2d65fd58-00bb-49bc-b4db-e381df1ebd1e",
+      "clearance": false
+    },
+    {
+      "title": "Robotics Intern, Tactile Sensing",
+      "company": "tri",
+      "location": "Cambridge, MA",
+      "url": "https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149",
       "clearance": false
     },
     {
@@ -2197,13 +2231,6 @@
       "location": "Cambridge, MA",
       "url": "https://jobs.lever.co/tri/c6569529-4b6b-4229-b2c9-f97467c26cd3",
       "clearance": false
-    },
-    {
-      "title": "Robotics Research Intern, Manipulation",
-      "company": "tri",
-      "location": "Los Altos, CA",
-      "url": "https://jobs.lever.co/tri/17acdd1f-f234-4a30-a313-34be94a1adcd",
-      "clearance": false
     }
   ],
   "lever:dga": [],
@@ -2232,7 +2259,6 @@
   "workday:earlywarning.wd5.myworkdayjobs.com": [],
   "workday:commercebank.wd1.myworkdayjobs.com": [],
   "workday:alegeus.wd1.myworkdayjobs.com": [],
-  "greenhouse:speechmatics": [],
   "ashby:tessera-labs": [],
   "workday:eisneramper.wd1.myworkdayjobs.com": [],
   "greenhouse:attentive": [],
@@ -2259,22 +2285,7 @@
   "ashby:highlightta": [],
   "lever:gynger": [],
   "greenhouse:onapsis": [],
-  "workday:abglobal.wd1.myworkdayjobs.com": [
-    {
-      "title": "Infrastructure Engineering Summer Intern",
-      "company": "abglobal",
-      "location": "Nashville, Tennessee",
-      "url": "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Infrastructure-Engineering-Summer-Intern_R0019749",
-      "clearance": false
-    },
-    {
-      "title": "Portfolio Implementation Intern",
-      "company": "abglobal",
-      "location": "Nashville, Tennessee",
-      "url": "https://abglobal.wd1.myworkdayjobs.com/en-US/abcampuscareers/job/Nashville-Tennessee/Portfolio-Implementation-Intern_R0019738",
-      "clearance": false
-    }
-  ],
+  "workday:abglobal.wd1.myworkdayjobs.com": [],
   "ashby:kineticsystems": [],
   "greenhouse:stratolaunch": [
     {
@@ -2403,15 +2414,7 @@
   ],
   "ashby:surge-ai": [],
   "ashby:rubie": [],
-  "lever:diversified-automation": [
-    {
-      "title": "Controls Engineering Co-Op",
-      "company": "diversified-automation",
-      "location": "Louisville, KY",
-      "url": "https://jobs.lever.co/diversified-automation/9506c50b-2859-4a78-a6b2-229b1366611d",
-      "clearance": false
-    }
-  ],
+  "lever:diversified-automation": [],
   "ashby:envoy": [],
   "ashby:moab": [],
   "greenhouse:workato": [],
@@ -2638,7 +2641,6 @@
   ],
   "lever:promiserobotics": [],
   "ashby:hinge-health": [],
-  "workday:ymcaatlanta.wd1.myworkdayjobs.com": [],
   "workday:dmainc.wd5.myworkdayjobs.com": [],
   "workday:athenahealth.wd1.myworkdayjobs.com": [],
   "workday:oldrepublic.wd1.myworkdayjobs.com": [],
@@ -2772,27 +2774,6 @@
   "workable:navionsl": [],
   "workable:zego": [],
   "lever:cfsenergy": [
-    {
-      "title": "Intern - Controls Engineer - Summer 2027",
-      "company": "cfsenergy",
-      "location": "Milpitas, CA",
-      "url": "https://jobs.lever.co/cfsenergy/e3408817-347e-45bc-8627-305b75b6b978",
-      "clearance": false
-    },
-    {
-      "title": "Intern - Fusion Fuel Systems - Spring or Summer 2027",
-      "company": "cfsenergy",
-      "location": "Devens, MA",
-      "url": "https://jobs.lever.co/cfsenergy/b464985c-bfc2-4efb-91db-7dd1a92f8f4b",
-      "clearance": false
-    },
-    {
-      "title": "Intern - I&C and Network Engineer - Spring or Summer 2027",
-      "company": "cfsenergy",
-      "location": "Devens, MA",
-      "url": "https://jobs.lever.co/cfsenergy/cbf90690-2518-4c81-ace4-530e3b158545",
-      "clearance": false
-    },
     {
       "title": "Intern - R&D Multiphysics Simulation Intern  - Spring or Summer 2027",
       "company": "cfsenergy",
@@ -3783,7 +3764,6 @@
   "ashby:foxglove": [],
   "workday:usventure.wd1.myworkdayjobs.com": [],
   "greenhouse:armada": [],
-  "greenhouse:dv01": [],
   "workday:jackson.wd1.myworkdayjobs.com": [],
   "lever:ekimetrics": [
     {
@@ -5269,7 +5249,6 @@
   "workday:bupa.wd3.myworkdayjobs.com": [],
   "lever:prizeout": [],
   "workday:bdx.wd1.myworkdayjobs.com": [],
-  "lever:artera": [],
   "greenhouse:kodiak": [],
   "lever:project-healthy-minds": [],
   "greenhouse:trinityparktalent": [],
@@ -6187,7 +6166,6 @@
   "workday:cox.wd1.myworkdayjobs.com": [],
   "workday:bbinsurance.wd1.myworkdayjobs.com": [],
   "ashby:castle": [],
-  "lever:actian": [],
   "greenhouse:coherehealth": [],
   "workday:patientfirst.wd5.myworkdayjobs.com": [],
   "workday:pjtpartners.wd1.myworkdayjobs.com": [],
@@ -6503,7 +6481,6 @@
   "ashby:graymatter-robotics": [],
   "greenhouse:athinkingape": [],
   "smartrecruiters:turnertownsend": [],
-  "workday:bigcommerce.wd12.myworkdayjobs.com": [],
   "workday:namsa.wd5.myworkdayjobs.com": [],
   "ashby:northslope-technologies": [],
   "smartrecruiters:ubisoft2": [
@@ -7986,7 +7963,15 @@
   "ashby:stratos": [],
   "workday:sidley.wd501.myworkdayjobs.com": [],
   "workday:plusgrade.wd10.myworkdayjobs.com": [],
-  "greenhouse:cariadinc": [],
+  "greenhouse:cariadinc": [
+    {
+      "title": "Contract - Intern Engineer, I VLA Triage &  Infrastructure Optimization / ​No Relocation Assistance, Must Be Able To Start Right Away",
+      "company": "cariadinc",
+      "location": "Mountain View, CA",
+      "url": "https://job-boards.greenhouse.io/cariadinc/jobs/5500796008",
+      "clearance": false
+    }
+  ],
   "workable:raveaerospace": [],
   "lever:verisinsights": [],
   "workday:mobility.wd503.myworkdayjobs.com": [],
@@ -8107,15 +8092,7 @@
   "workday:tidalwaveautospa.wd1.myworkdayjobs.com": [],
   "workday:jdpa.wd501.myworkdayjobs.com": [],
   "workday:sailpoint.wd1.myworkdayjobs.com": [],
-  "smartrecruiters:carlisle": [
-    {
-      "title": "AI & Data Science Intern",
-      "company": "Carlisle",
-      "location": "Carlisle, Pennsylvania, us",
-      "url": "https://jobs.smartrecruiters.com/Carlisle/3743990016774046",
-      "clearance": false
-    }
-  ],
+  "smartrecruiters:carlisle": [],
   "workable:senseye": [],
   "workday:chevron.wd5.myworkdayjobs.com": [
     {
@@ -8438,13 +8415,6 @@
       "clearance": true
     },
     {
-      "title": "Lidar Systems Intern",
-      "company": "aurora-operations-inc",
-      "location": "Mountain View, CA",
-      "url": "https://jobs.ashbyhq.com/aurora-operations-inc/ce5ad079-0588-402a-aa0e-b5efe0ba28f1",
-      "clearance": true
-    },
-    {
       "title": "Lidar R&D and Architecture Intern",
       "company": "aurora-operations-inc",
       "location": "Bozeman, MT",
@@ -8671,6 +8641,13 @@
       "location": "Toulouse, Occitanie",
       "url": "https://jobs.lever.co/loftorbital/fc7d15c8-5055-48d7-8569-fd7668ed8ee2",
       "clearance": false
+    },
+    {
+      "title": "Satellite Program Management Intern: Ways of Working & Program Execution",
+      "company": "loftorbital",
+      "location": "Toulouse, Occitanie",
+      "url": "https://jobs.lever.co/loftorbital/db34d1e1-bcdd-4f4e-8126-33b4869f01c7",
+      "clearance": false
     }
   ],
   "ashby:coderabbit": [],
@@ -8754,5 +8731,97 @@
   ],
   "greenhouse:nerostechnologies": [],
   "greenhouse:thirdbridge": [],
-  "workable:euromonitor": []
+  "workable:euromonitor": [],
+  "greenhouse:cellsignalingtechnology79": [],
+  "workday:tt.wd503.myworkdayjobs.com": [
+    {
+      "title": "Electronic Security Intern",
+      "company": "tt",
+      "location": "Washington DC, USA",
+      "url": "https://tt.wd503.myworkdayjobs.com/en-US/thorntontomasetti/job/Washington-DC-USA/Electronic-Security-Intern_R7378",
+      "clearance": false
+    },
+    {
+      "title": "AI & Computer Vision Intern",
+      "company": "tt",
+      "location": "New York, NY, USA",
+      "url": "https://tt.wd503.myworkdayjobs.com/en-US/thorntontomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675",
+      "clearance": false
+    }
+  ],
+  "greenhouse:tensordyne": [],
+  "workable:syntiant": [],
+  "ashby:wayve": [],
+  "ashby:cocodelivery": [
+    {
+      "title": "ML Engineer Internship",
+      "company": "cocodelivery",
+      "location": "LA",
+      "url": "https://jobs.ashbyhq.com/cocodelivery/16c75d81-08af-4d95-8dfe-15fc0516b57a",
+      "clearance": false
+    }
+  ],
+  "ashby:sentry": [],
+  "ashby:sygaldry-technologies": [
+    {
+      "title": "Internship/Research Engineer",
+      "company": "sygaldry-technologies",
+      "location": "Ann Arbor",
+      "url": "https://jobs.ashbyhq.com/sygaldry-technologies/97918981-2ef3-4f17-96e1-1ad379f7dab1",
+      "clearance": false
+    }
+  ],
+  "smartrecruiters:klick1": [],
+  "greenhouse:spacex": [
+    {
+      "title": "Summer 2027 Software Engineering Internship/Co-op",
+      "company": "spacex",
+      "location": "Flexible - Any SpaceX Site",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8621757002?gh_jid=8621757002",
+      "clearance": true
+    }
+  ],
+  "ashby:fullstory": [],
+  "greenhouse:air": [],
+  "workable:monarch-quantum": [],
+  "ashby:mubit": [],
+  "greenhouse:amca": [],
+  "greenhouse:chicagotradingcampus": [
+    {
+      "title": "Software Engineering Internship - Summer 2027",
+      "company": "chicagotradingcampus",
+      "location": "Chicago, Illinois, United States",
+      "url": "https://job-boards.greenhouse.io/chicagotradingcampus/jobs/4716932005",
+      "clearance": false
+    }
+  ],
+  "ashby:mercor": [
+    {
+      "title": "Research Engineer Intern - Environments, Data and Post-Training",
+      "company": "mercor",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/mercor/049bd532-6fb7-4ae6-85a1-788dd31a14ca",
+      "clearance": false
+    },
+    {
+      "title": "Research Engineer, Intern – Benchmarking",
+      "company": "mercor",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/mercor/2b1a4fd9-300d-4ae9-b5c8-eacba99bf4ae",
+      "clearance": true
+    }
+  ],
+  "ashby:kin": [],
+  "greenhouse:spacexglobal": [],
+  "greenhouse:successacademycharterschool": [],
+  "greenhouse:langanengineeringandenvironmentalservicesllc": [
+    {
+      "title": "Intern/Co-op - Cyber Security (Spring & Summer 2027)",
+      "company": "langanengineeringandenvironmentalservicesllc",
+      "location": "Parsippany, NJ",
+      "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4451342009",
+      "clearance": false
+    }
+  ],
+  "greenhouse:bracebridgecapital": []
 }
