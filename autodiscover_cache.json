@@ -1335,6 +1335,13 @@
   "ashby:clasp": [],
   "smartrecruiters:abbvie": [
     {
+      "title": "2027 BioCMC (Chemistry, Manufacturing, and Control) Developability Intern",
+      "company": "AbbVie",
+      "location": "North Chicago, IL, us",
+      "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017253486",
+      "clearance": false
+    },
+    {
       "title": "2027 Biologics Analytical Research & Development Intern",
       "company": "AbbVie",
       "location": "North Chicago, IL, us",
@@ -1461,6 +1468,13 @@
   ],
   "smartrecruiters:socotec": [],
   "workday:amainc.wd12.myworkdayjobs.com": [
+    {
+      "title": "Systems Safety Engineering Intern",
+      "company": "amainc",
+      "location": "Edwards, CA",
+      "url": "https://amainc.wd12.myworkdayjobs.com/en-US/ama_careers/job/Edwards-CA/Systems-Safety-Engineering-Intern_R-100871",
+      "clearance": false
+    },
     {
       "title": "NASA Goddard Intern Career and Networking Fair",
       "company": "amainc",
@@ -1710,7 +1724,6 @@
   "greenhouse:engine": [],
   "workday:mbda.wd3.myworkdayjobs.com": [],
   "lever:purvis": [],
-  "greenhouse:momentus": [],
   "workday:blackline.wd108.myworkdayjobs.com": [],
   "greenhouse:world4822stri986des": [],
   "workday:trwd.wd1.myworkdayjobs.com": [
@@ -1887,7 +1900,15 @@
     }
   ],
   "workday:xylem.wd5.myworkdayjobs.com": [],
-  "greenhouse:gelbergroup": [],
+  "greenhouse:gelbergroup": [
+    {
+      "title": "Infrastructure Internship (Part-Time School Year / 2027 Graduation)",
+      "company": "gelbergroup",
+      "location": "Chicago, IL",
+      "url": "https://job-boards.greenhouse.io/gelbergroup/jobs/4734092006",
+      "clearance": false
+    }
+  ],
   "ashby:glia": [],
   "workday:nb.wd1.myworkdayjobs.com": [],
   "workday:dfwairport.wd5.myworkdayjobs.com": [],
@@ -2364,22 +2385,7 @@
     }
   ],
   "ashby:klue": [],
-  "workday:imh.wd108.myworkdayjobs.com": [
-    {
-      "title": "AI/ML Engineer Intern",
-      "company": "imh",
-      "location": "Key Bank Tower",
-      "url": "https://imh.wd108.myworkdayjobs.com/en-US/IntermountainCareers/job/Key-Bank-Tower/AI-ML-Engineer-Intern_R188835",
-      "clearance": false
-    },
-    {
-      "title": "Machine Learning Operations (MLOps) Intern",
-      "company": "imh",
-      "location": "Key Bank Tower",
-      "url": "https://imh.wd108.myworkdayjobs.com/en-US/IntermountainCareers/job/Key-Bank-Tower/Machine-Learning-Operations--MLOps--Intern_R188318",
-      "clearance": false
-    }
-  ],
+  "workday:imh.wd108.myworkdayjobs.com": [],
   "workday:agilonhealth.wd1.myworkdayjobs.com": [],
   "greenhouse:katalyst": [],
   "workday:situsamc.wd1.myworkdayjobs.com": [
@@ -2581,15 +2587,7 @@
   "workday:finning.wd3.myworkdayjobs.com": [],
   "ashby:lambda": [],
   "workday:bpinternational.wd3.myworkdayjobs.com": [],
-  "workday:ceritypartners.wd12.myworkdayjobs.com": [
-    {
-      "title": "Partner Development Internship",
-      "company": "ceritypartners",
-      "location": "Chicago, IL",
-      "url": "https://ceritypartners.wd12.myworkdayjobs.com/en-US/ceritypartnerscareers/job/Chicago-IL/Partner-Development-Internship_R1041",
-      "clearance": false
-    }
-  ],
+  "workday:ceritypartners.wd12.myworkdayjobs.com": [],
   "ashby:brainco": [],
   "greenhouse:patientpoint": [],
   "workday:rhsc.wd5.myworkdayjobs.com": [
@@ -4811,7 +4809,6 @@
   ],
   "workday:myhrabc.wd5.myworkdayjobs.com": [],
   "greenhouse:perryellisinternational": [],
-  "workday:circle.wd1.myworkdayjobs.com": [],
   "workday:daveandbusters.wd1.myworkdayjobs.com": [],
   "workday:procore.wd12.myworkdayjobs.com": [],
   "greenhouse:wurljobs": [
@@ -7874,7 +7871,7 @@
   "workday:plusgrade.wd10.myworkdayjobs.com": [],
   "greenhouse:cariadinc": [
     {
-      "title": "Contract - Intern Engineer, I VLA Triage &  Infrastructure Optimization / ​No Relocation Assistance, Must Be Able To Start Right Away",
+      "title": "Contract - Intern Engineer I, VLA Triage &  Infrastructure Optimization / ​No Relocation Assistance, Must Be Able To Start Right Away",
       "company": "cariadinc",
       "location": "Mountain View, CA",
       "url": "https://job-boards.greenhouse.io/cariadinc/jobs/5500796008",
@@ -8864,6 +8861,114 @@
       "location": "United States - Remote",
       "url": "https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007",
       "clearance": true
+    }
+  ],
+  "greenhouse:paretocaptiveservicesllc": [],
+  "greenhouse:rocketlab": [
+    {
+      "title": "Ground Systems Engineering Intern Summer 2027",
+      "company": "rocketlab",
+      "location": "Middle River, MD",
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8042092003",
+      "clearance": false
+    },
+    {
+      "title": "Ground Systems Engineering Intern Summer 2027",
+      "company": "rocketlab",
+      "location": "Stennis Space Center, MS",
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8007202003",
+      "clearance": false
+    },
+    {
+      "title": "Security Analyst Intern Summer 2027",
+      "company": "rocketlab",
+      "location": "Albuquerque, NM",
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7986874003",
+      "clearance": true
+    },
+    {
+      "title": "Systems Engineering Intern Summer 2027",
+      "company": "rocketlab",
+      "location": "Tucson, AZ",
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
+      "clearance": false
+    },
+    {
+      "title": "Systems Engineering Intern Summer 2027",
+      "company": "rocketlab",
+      "location": "Pasadena, CA",
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990138003",
+      "clearance": false
+    },
+    {
+      "title": "Systems Engineering Intern Summer 2027",
+      "company": "rocketlab",
+      "location": "Chantilly, VA",
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
+      "clearance": false
+    }
+  ],
+  "greenhouse:xometry": [
+    {
+      "title": "Corporate Development Intern",
+      "company": "xometry",
+      "location": "North Bethesda, MD",
+      "url": "https://job-boards.greenhouse.io/xometry/jobs/5317293007",
+      "clearance": false
+    },
+    {
+      "title": "SEC Reporting & Technical Accounting Intern",
+      "company": "xometry",
+      "location": "North Bethesda, MD",
+      "url": "https://job-boards.greenhouse.io/xometry/jobs/5317427007",
+      "clearance": false
+    }
+  ],
+  "workday:withum.wd108.myworkdayjobs.com": [
+    {
+      "title": "Valuation Consulting Summer Internship 2027",
+      "company": "withum",
+      "location": "Boston",
+      "url": "https://withum.wd108.myworkdayjobs.com/en-US/CR_Career_Site/job/Boston/Valuation-Consulting-Summer-Internship-2027_JR-100529",
+      "clearance": false
+    }
+  ],
+  "workday:mdtkangaroo.wd108.myworkdayjobs.com": [],
+  "workable:dbhh": [],
+  "ashby:agzen": [],
+  "ashby:stradahq": [],
+  "greenhouse:evio": [],
+  "ashby:genesis-molecular-ai": [],
+  "workday:valeris.wd108.myworkdayjobs.com": [],
+  "workday:clemson.wd12.myworkdayjobs.com": [],
+  "greenhouse:lightmatter": [
+    {
+      "title": "Data & AI Platform, Intern - Summer 2027",
+      "company": "lightmatter",
+      "location": "Boston, MA",
+      "url": "https://boards.greenhouse.io/lightmatter/jobs/5474807008?gh_jid=5474807008",
+      "clearance": false
+    },
+    {
+      "title": "IT and Security Intern – Summer 2027",
+      "company": "lightmatter",
+      "location": "Boston, MA",
+      "url": "https://boards.greenhouse.io/lightmatter/jobs/5473539008?gh_jid=5473539008",
+      "clearance": false
+    },
+    {
+      "title": "Photonics Circuit Simulation Intern – Summer 2027",
+      "company": "lightmatter",
+      "location": "Mountain View, CA",
+      "url": "https://boards.greenhouse.io/lightmatter/jobs/5479849008?gh_jid=5479849008",
+      "clearance": false
+    },
+    {
+      "title": "Systems Engineering, Intern Summer 2027",
+      "company": "lightmatter",
+      "location": "Mountain View, CA",
+      "url": "https://boards.greenhouse.io/lightmatter/jobs/5473822008?gh_jid=5473822008",
+      "clearance": false
     }
   ]
 }
