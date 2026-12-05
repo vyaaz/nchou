@@ -1180,7 +1180,6 @@
       "clearance": false
     }
   ],
-  "greenhouse:ninjatrader": [],
   "workday:hyperiongrp.wd3.myworkdayjobs.com": [
     {
       "title": "Underwriting Intern, Cyber",
@@ -1278,7 +1277,6 @@
   ],
   "greenhouse:flexport": [],
   "greenhouse:pendartechnologies": [],
-  "lever:hhaexchange": [],
   "lever:foth": [
     {
       "title": "Mechanical Packaging Systems Engineering Intern (Summer 2027)",
@@ -3135,7 +3133,6 @@
       "clearance": false
     }
   ],
-  "greenhouse:gofundme": [],
   "workable:texas-sports-academy-main": [],
   "workable:getbits": [],
   "workday:shawinc.wd1.myworkdayjobs.com": [],
@@ -3572,7 +3569,6 @@
   "workday:cognex.wd1.myworkdayjobs.com": [],
   "workday:countryfinancial.wd5.myworkdayjobs.com": [],
   "workday:stevens.wd5.myworkdayjobs.com": [],
-  "greenhouse:m3": [],
   "greenhouse:ridgeline": [],
   "greenhouse:drweng": [],
   "workday:bankeasy.wd5.myworkdayjobs.com": [
@@ -3636,30 +3632,6 @@
   "workday:firstquantum.wd3.myworkdayjobs.com": [],
   "greenhouse:krollbondratingagency": [],
   "workable:theshipyard": [],
-  "workday:modernatx.wd1.myworkdayjobs.com": [
-    {
-      "title": "Intern, CMC Development (Summer 2027)",
-      "company": "modernatx",
-      "location": "",
-      "url": "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Norwood-Massachusetts/Intern--CMC-Development--Summer-2027-_R19683",
-      "clearance": false
-    },
-    {
-      "title": "Co-Op, Research Engineering and AI Integration",
-      "company": "modernatx",
-      "location": "",
-      "url": "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/Co-Op--Research-Engineering-and-AI-Integration_R19893",
-      "clearance": false
-    },
-    {
-      "title": "Co-Op, Platform Biology Integration",
-      "company": "modernatx",
-      "location": "",
-      "url": "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/Co-Op--Platform-Biology-Integration_R19890",
-      "clearance": false
-    }
-  ],
-  "lever:ketch": [],
   "workday:mydpr.wd5.myworkdayjobs.com": [],
   "greenhouse:impact": [],
   "greenhouse:internshiplist2000": [],
@@ -4175,7 +4147,6 @@
     }
   ],
   "lever:galatea-associates": [],
-  "workday:baincapital.wd1.myworkdayjobs.com": [],
   "ashby:sycamore": [],
   "workable:sei": [],
   "workable:skygig": [],
@@ -5004,7 +4975,6 @@
       "clearance": false
     }
   ],
-  "greenhouse:locusrobotics": [],
   "smartrecruiters:harvarduniversity": [],
   "workday:sifive.wd1.myworkdayjobs.com": [
     {
@@ -5071,7 +5041,6 @@
       "clearance": false
     }
   ],
-  "greenhouse:echodynecorp": [],
   "greenhouse:clear": [],
   "workday:usaa.wd1.myworkdayjobs.com": [],
   "greenhouse:jobsatphamily": [],
@@ -5207,7 +5176,6 @@
   "workday:cityofvancouver.wd5.myworkdayjobs.com": [],
   "greenhouse:otrcapital1": [],
   "workday:conning.wd503.myworkdayjobs.com": [],
-  "lever:bellwetheram-2": [],
   "ashby:remarcable-inc": [],
   "ashby:webfx": [
     {
@@ -5229,7 +5197,6 @@
   "ashby:persona": [],
   "workday:regalrexnord.wd1.myworkdayjobs.com": [],
   "greenhouse:oscar": [],
-  "workday:zendesk.wd1.myworkdayjobs.com": [],
   "workday:agilitas.wd503.myworkdayjobs.com": [],
   "workable:elevation-autism-center": [],
   "lever:margo-group": [],
@@ -5603,6 +5570,13 @@
   "workday:fhlbtopeka.wd1.myworkdayjobs.com": [],
   "smartrecruiters:solidigm": [
     {
+      "title": "AI Software Engineer Intern",
+      "company": "Solidigm",
+      "location": "Longmont, us",
+      "url": "https://jobs.smartrecruiters.com/Solidigm/744000165085689",
+      "clearance": false
+    },
+    {
       "title": "Global Intern Program Manager",
       "company": "Solidigm",
       "location": "Rancho Cordova, CA, us",
@@ -5906,7 +5880,6 @@
   "lever:gr0": [],
   "workday:umd.wd1.myworkdayjobs.com": [],
   "lever:valkyrietrading": [],
-  "ashby:zettabyte-space": [],
   "workday:uasys.wd5.myworkdayjobs.com": [],
   "greenhouse:bluestaq": [],
   "workday:group1001wd.wd5.myworkdayjobs.com": [],
@@ -5927,20 +5900,10 @@
     }
   ],
   "workday:ryansg.wd5.myworkdayjobs.com": [],
-  "lever:simulmedia": [],
   "workday:sandvik.wd3.myworkdayjobs.com": [],
   "ashby:liveview-technologies": [],
   "workday:rit.wd12.myworkdayjobs.com": [],
   "workday:pattersoncompanies.wd501.myworkdayjobs.com": [],
-  "workday:fortrea.wd1.myworkdayjobs.com": [
-    {
-      "title": "AIML Rapid Development Studio Internship",
-      "company": "fortrea",
-      "location": "Durham",
-      "url": "https://fortrea.wd1.myworkdayjobs.com/en-US/Fortrea/job/Durham/AIML-Rapid-Development-Studio-Internship_266655",
-      "clearance": false
-    }
-  ],
   "greenhouse:hellbenderinc": [],
   "workday:american.wd1.myworkdayjobs.com": [],
   "greenhouse:stackav": [],
@@ -6066,15 +6029,7 @@
   "workable:nuovophotography": [],
   "smartrecruiters:pq": [],
   "greenhouse:divergent": [],
-  "smartrecruiters:egisgroup": [
-    {
-      "title": "Internship / AI & Automation Engineer – Innovation F/M",
-      "company": "EgisGroup",
-      "location": "Guyancourt, IDF, fr",
-      "url": "https://jobs.smartrecruiters.com/EgisGroup/744000164501230",
-      "clearance": false
-    }
-  ],
+  "smartrecruiters:egisgroup": [],
   "ashby:chalk": [],
   "workable:disa-technologies": [],
   "smartrecruiters:sosi1": [],
@@ -6171,29 +6126,7 @@
   "lever:leantaas": [],
   "lever:traackr": [],
   "lever:lumaril-corporation": [],
-  "greenhouse:olsson": [
-    {
-      "title": "Engineering Internship - Building Automation Systems",
-      "company": "olsson",
-      "location": "Omaha, NE",
-      "url": "https://job-boards.greenhouse.io/olsson/jobs/5399497008",
-      "clearance": true
-    },
-    {
-      "title": "Structural Engineering Internship - Federal Infrastructure",
-      "company": "olsson",
-      "location": "Overland Park, KS",
-      "url": "https://job-boards.greenhouse.io/olsson/jobs/5396073008",
-      "clearance": true
-    },
-    {
-      "title": "Student Internship - Network and Server Infrastructure",
-      "company": "olsson",
-      "location": "Lincoln, NE",
-      "url": "https://job-boards.greenhouse.io/olsson/jobs/5462183008",
-      "clearance": true
-    }
-  ],
+  "greenhouse:olsson": [],
   "workday:hilbgroup.wd5.myworkdayjobs.com": [],
   "smartrecruiters:diesellaptops": [],
   "greenhouse:3redpartners": [],
@@ -6481,22 +6414,7 @@
   "smartrecruiters:turnertownsend": [],
   "workday:namsa.wd5.myworkdayjobs.com": [],
   "ashby:northslope-technologies": [],
-  "smartrecruiters:ubisoft2": [
-    {
-      "title": "R&D Assistant - Neural Compositing for Real-Time Graphics - INTERNSHIP (F/M/NB)",
-      "company": "Ubisoft2",
-      "location": "Bordeaux, Nouvelle-Aquitaine, fr",
-      "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000161854669",
-      "clearance": false
-    },
-    {
-      "title": "R&D Assistant - Neural Appearance for Real-Time Graphics - INTERNSHIP (F/M/NB)",
-      "company": "Ubisoft2",
-      "location": "Bordeaux, Nouvelle-Aquitaine, fr",
-      "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000161854529",
-      "clearance": false
-    }
-  ],
+  "smartrecruiters:ubisoft2": [],
   "workday:exelixis.wd1.myworkdayjobs.com": [],
   "lever:endpointclinical": [],
   "workday:bestbuycanada.wd3.myworkdayjobs.com": [],
@@ -7674,13 +7592,6 @@
       "location": "Fairport, NY, us",
       "url": "https://jobs.smartrecruiters.com/Keenfinity/744000151396749",
       "clearance": false
-    },
-    {
-      "title": "Software Test Automation Co-Op",
-      "company": "Keenfinity",
-      "location": "Fairport, NY, us",
-      "url": "https://jobs.smartrecruiters.com/Keenfinity/744000151395769",
-      "clearance": false
     }
   ],
   "ashby:overviewenergy": [],
@@ -8030,7 +7941,6 @@
   "workday:varsitybrands.wd503.myworkdayjobs.com": [],
   "workday:osc.wd3.myworkdayjobs.com": [],
   "greenhouse:betatechnologiesinc": [],
-  "workday:lifetime.wd1.myworkdayjobs.com": [],
   "workday:bonterra.wd1.myworkdayjobs.com": [],
   "workday:wmeimg.wd1.myworkdayjobs.com": [],
   "workday:kissusa.wd12.myworkdayjobs.com": [],
@@ -8610,15 +8520,6 @@
   "greenhouse:workstream": [],
   "smartrecruiters:veoliaenvironnementsa": [],
   "greenhouse:artefact": [],
-  "workday:zebra.wd501.myworkdayjobs.com": [
-    {
-      "title": "2027 Summer Internship (US) - Product Management",
-      "company": "zebra",
-      "location": "Lincolnshire, Illinois",
-      "url": "https://zebra.wd501.myworkdayjobs.com/en-US/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Product-Management_JR103660",
-      "clearance": false
-    }
-  ],
   "workable:hirehawk": [],
   "ashby:zeit-ai": [],
   "ashby:speechmatics": [],
@@ -8857,6 +8758,112 @@
       "location": "11 Locations",
       "url": "https://trinzic.wd115.myworkdayjobs.com/en-US/Trinzic_Careers/job/Chantilly-Virginia/Defense---Intel--D-I----Electrical-or-Computer-Engineering-Internship_R3001233",
       "clearance": false
+    }
+  ],
+  "greenhouse:tactilemedical": [
+    {
+      "title": "Product Engineer Intern",
+      "company": "tactilemedical",
+      "location": "New Brighton, Minnesota",
+      "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4520765009",
+      "clearance": false
+    },
+    {
+      "title": "Quality Systems Intern",
+      "company": "tactilemedical",
+      "location": "New Brighton, Minnesota",
+      "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4520756009",
+      "clearance": false
+    }
+  ],
+  "workday:andersonsinc.wd1.myworkdayjobs.com": [
+    {
+      "title": "Infrastructure Intern - Information Services (Summer 2027)",
+      "company": "andersonsinc",
+      "location": "Maumee, OH",
+      "url": "https://andersonsinc.wd1.myworkdayjobs.com/en-US/TheAndersonsCareers/job/Maumee-OH/Infrastructure-Intern---Information-Services--Summer-2027-_R12475",
+      "clearance": false
+    },
+    {
+      "title": "AI Development Intern - Information Services (Summer 2027)",
+      "company": "andersonsinc",
+      "location": "Maumee, OH",
+      "url": "https://andersonsinc.wd1.myworkdayjobs.com/en-US/TheAndersonsCareers/job/Maumee-OH/AI-Development-Intern---Information-Services--Summer-2027-_R12472",
+      "clearance": false
+    },
+    {
+      "title": "Application Development Intern - Information Services (Summer 2027)",
+      "company": "andersonsinc",
+      "location": "Maumee, OH",
+      "url": "https://andersonsinc.wd1.myworkdayjobs.com/en-US/TheAndersonsCareers/job/Maumee-OH/Application-Development-Intern---Information-Services--Summer-2027-_R12469",
+      "clearance": false
+    },
+    {
+      "title": "Security Intern - Information Services (Summer 2027)",
+      "company": "andersonsinc",
+      "location": "Maumee, OH",
+      "url": "https://andersonsinc.wd1.myworkdayjobs.com/en-US/TheAndersonsCareers/job/Maumee-OH/Security-Intern---Information-Services--Summer-2027-_R12468",
+      "clearance": false
+    }
+  ],
+  "workday:cityutilities.wd5.myworkdayjobs.com": [
+    {
+      "title": "IT Database Admin Intern",
+      "company": "cityutilities",
+      "location": "Springfield, MO",
+      "url": "https://cityutilities.wd5.myworkdayjobs.com/en-US/Careers/job/Springfield-MO/IT-Database-Admin-Intern_R26_480",
+      "clearance": false
+    },
+    {
+      "title": "Electrical Engineer Intern - Electric Systems",
+      "company": "cityutilities",
+      "location": "Springfield, MO",
+      "url": "https://cityutilities.wd5.myworkdayjobs.com/en-US/Careers/job/Springfield-MO/Electrical-Engineer-Intern---Electric-Systems_R26_463",
+      "clearance": false
+    }
+  ],
+  "greenhouse:scoutspace": [
+    {
+      "title": "GNC and Astrodynamics Engineering Intern (Summer 2027)",
+      "company": "scoutspace",
+      "location": "Reston, VA - Remote",
+      "url": "https://job-boards.greenhouse.io/scoutspace/jobs/5489233008",
+      "clearance": false
+    }
+  ],
+  "workday:guidestone.wd1.myworkdayjobs.com": [],
+  "lever:kepler": [],
+  "workable:costello-medical": [],
+  "ashby:starfish-space-inc": [
+    {
+      "title": "Software Engineering Intern",
+      "company": "starfish-space-inc",
+      "location": "Tukwila, Washington",
+      "url": "https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e",
+      "clearance": true
+    },
+    {
+      "title": "Satellite Systems Engineering Intern",
+      "company": "starfish-space-inc",
+      "location": "Tukwila, Washington",
+      "url": "https://jobs.ashbyhq.com/starfish-space-inc/d91ac652-3fc0-4aa2-8ea2-0b92b7ef1a8d",
+      "clearance": false
+    },
+    {
+      "title": "Guidance, Navigation and Control (GNC) Engineering Intern",
+      "company": "starfish-space-inc",
+      "location": "Tukwila, Washington",
+      "url": "https://jobs.ashbyhq.com/starfish-space-inc/0ec96f1b-710f-4109-b08a-028defb755fe",
+      "clearance": false
+    }
+  ],
+  "greenhouse:dlhcorporation": [
+    {
+      "title": "AI & Technology Support Intern (Job 1552)",
+      "company": "dlhcorporation",
+      "location": "United States - Remote",
+      "url": "https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007",
+      "clearance": true
     }
   ]
 }
