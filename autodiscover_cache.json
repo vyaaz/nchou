@@ -1689,7 +1689,6 @@
   "ashby:prelim": [],
   "greenhouse:constantcontact": [],
   "ashby:quantcast": [],
-  "greenhouse:forbes": [],
   "lever:eliyan": [],
   "workday:nexstar.wd5.myworkdayjobs.com": [
     {
@@ -3028,10 +3027,17 @@
   "workday:madixinc.wd12.myworkdayjobs.com": [],
   "smartrecruiters:redbull": [
     {
-      "title": "Internship AI Product",
+      "title": "Internship Master Data & Process Development",
       "company": "RedBull",
       "location": "Elsbethen, Salzburg, at",
-      "url": "https://jobs.smartrecruiters.com/RedBull/744000164026999",
+      "url": "https://jobs.smartrecruiters.com/RedBull/744000164986525",
+      "clearance": false
+    },
+    {
+      "title": "Internship Transactional Data & Process Development",
+      "company": "RedBull",
+      "location": "Elsbethen, Salzburg, at",
+      "url": "https://jobs.smartrecruiters.com/RedBull/744000164750379",
       "clearance": false
     }
   ],
@@ -3588,7 +3594,6 @@
   "ashby:melius": [],
   "ashby:maigrate": [],
   "lever:h1": [],
-  "workday:thoughtspot.wd5.myworkdayjobs.com": [],
   "ashby:replit": [],
   "workday:hysteryale.wd1.myworkdayjobs.com": [],
   "greenhouse:fosphamarketing": [],
@@ -3826,13 +3831,6 @@
   "workday:firstnational.wd12.myworkdayjobs.com": [],
   "lever:pattern": [
     {
-      "title": "Data Science Internship",
-      "company": "pattern",
-      "location": "Lehi, UT, US",
-      "url": "https://jobs.lever.co/pattern/ad978732-7171-473d-9400-0a6fc9e23cf7",
-      "clearance": false
-    },
-    {
       "title": "UX Design Intern - Summer 2027",
       "company": "pattern",
       "location": "Lehi, UT, US",
@@ -3964,7 +3962,15 @@
   ],
   "ashby:anysignal": [],
   "greenhouse:brevium": [],
-  "workday:rjet.wd108.myworkdayjobs.com": [],
+  "workday:rjet.wd108.myworkdayjobs.com": [
+    {
+      "title": "Learning and Development Intern - Summer 2027",
+      "company": "rjet",
+      "location": "Carmel Headquarters",
+      "url": "https://rjet.wd108.myworkdayjobs.com/en-US/External_Career_Site/job/Carmel-Headquarters/Learning-and-Development-Intern---Summer-2027_JR-007956",
+      "clearance": false
+    }
+  ],
   "workday:mars.wd3.myworkdayjobs.com": [],
   "greenhouse:captivation": [],
   "workable:cornerstone-research-group-inc": [],
@@ -4001,6 +4007,13 @@
       "company": "illumio",
       "location": "Sunnyvale, California - HQ",
       "url": "https://jobs.ashbyhq.com/illumio/c7efc869-b5da-48ca-a6ce-defc15525a34",
+      "clearance": false
+    },
+    {
+      "title": "Product Design Intern",
+      "company": "illumio",
+      "location": "Sunnyvale, California - HQ",
+      "url": "https://jobs.ashbyhq.com/illumio/a047eb49-ac58-46f7-9043-b226f74a5605",
       "clearance": false
     },
     {
@@ -4140,15 +4153,7 @@
       "clearance": false
     }
   ],
-  "smartrecruiters:mirantis": [
-    {
-      "title": "Intern — Support Specialist / Business Analyst",
-      "company": "Mirantis",
-      "location": "Almaty, Almaty Region, kz",
-      "url": "https://jobs.smartrecruiters.com/Mirantis/744000162251735",
-      "clearance": false
-    }
-  ],
+  "smartrecruiters:mirantis": [],
   "lever:galatea-associates": [],
   "ashby:sycamore": [],
   "workable:sei": [],
@@ -4372,13 +4377,6 @@
     }
   ],
   "greenhouse:nationallifeinsurancecompany": [
-    {
-      "title": "Digital & AI Experience Intern – Summer 2027",
-      "company": "nationallifeinsurancecompany",
-      "location": "Addison, TX; Montpelier, VT",
-      "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403876009",
-      "clearance": false
-    },
     {
       "title": "Web Production Intern – Summer 2027",
       "company": "nationallifeinsurancecompany",
@@ -4957,15 +4955,7 @@
     }
   ],
   "greenhouse:liberis": [],
-  "workday:trinitylifesciences.wd108.myworkdayjobs.com": [
-    {
-      "title": "Data Science Intern",
-      "company": "trinitylifesciences",
-      "location": "2 Locations",
-      "url": "https://trinitylifesciences.wd108.myworkdayjobs.com/en-US/Trinity/job/Waltham-MA---Headquarters/Data-Science-Intern_JR100881",
-      "clearance": false
-    }
-  ],
+  "workday:trinitylifesciences.wd108.myworkdayjobs.com": [],
   "workday:polaris.wd5.myworkdayjobs.com": [
     {
       "title": "Digital Product Design Intern",
@@ -5246,13 +5236,6 @@
       "location": "Geneva",
       "url": "https://job-boards.greenhouse.io/alphafmcrolesearlycareers/jobs/8963622002",
       "clearance": false
-    },
-    {
-      "title": "Intern Consultant - Zurich",
-      "company": "alphafmcrolesearlycareers",
-      "location": "Geneva",
-      "url": "https://job-boards.greenhouse.io/alphafmcrolesearlycareers/jobs/8964115002",
-      "clearance": false
     }
   ],
   "workday:albanymed.wd5.myworkdayjobs.com": [],
@@ -5378,7 +5361,15 @@
     }
   ],
   "smartrecruiters:fortunebrands": [],
-  "greenhouse:labelbox": [],
+  "greenhouse:labelbox": [
+    {
+      "title": "Cyber Security Intern (contract) ",
+      "company": "labelbox",
+      "location": "Remote, United States",
+      "url": "https://job-boards.greenhouse.io/labelbox/jobs/5177341007",
+      "clearance": false
+    }
+  ],
   "workable:responsiveads-inc": [],
   "workday:sci.wd5.myworkdayjobs.com": [],
   "smartrecruiters:springventuregroup1": [],
@@ -5501,6 +5492,13 @@
       "location": "Dallas, TX, US",
       "url": "https://jobs.ashbyhq.com/shield/7378153f-32ca-426c-a157-8069d5b284c8",
       "clearance": false
+    },
+    {
+      "title": "2027 Summer Intern - Hardware Test, Software Engineering #6342",
+      "company": "shield",
+      "location": "Seattle, WA, US",
+      "url": "https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29",
+      "clearance": true
     }
   ],
   "ashby:formulary": [],
@@ -8285,6 +8283,13 @@
   "greenhouse:artefactnoram": [],
   "workday:greenheckgroup.wd504.myworkdayjobs.com": [
     {
+      "title": "Controls Engineer Co-op",
+      "company": "greenheckgroup",
+      "location": "Schofield Facility 19 - MDC",
+      "url": "https://greenheckgroup.wd504.myworkdayjobs.com/en-US/external/job/Schofield-Facility-19---MDC/Controls-Engineer-Co-op_JR104678",
+      "clearance": false
+    },
+    {
       "title": "Product Development Engineer Co-Op",
       "company": "greenheckgroup",
       "location": "Marion, NC",
@@ -8896,5 +8901,81 @@
       "url": "https://boards.greenhouse.io/lightmatter/jobs/5473822008?gh_jid=5473822008",
       "clearance": false
     }
-  ]
+  ],
+  "greenhouse:ambiqmicroinc": [],
+  "workday:groundswell.wd12.myworkdayjobs.com": [],
+  "ashby:code-metal": [],
+  "workday:nutrabolt.wd108.myworkdayjobs.com": [],
+  "lever:bestegg": [],
+  "greenhouse:arcesiumllc": [
+    {
+      "title": "AI Transformation Intern",
+      "company": "arcesiumllc",
+      "location": "New York",
+      "url": "https://job-boards.greenhouse.io/arcesiumllc/jobs/5257251007",
+      "clearance": false
+    },
+    {
+      "title": "Infrastructure Engineer Intern",
+      "company": "arcesiumllc",
+      "location": "New York",
+      "url": "https://job-boards.greenhouse.io/arcesiumllc/jobs/5257199007",
+      "clearance": false
+    },
+    {
+      "title": "Product Management Intern",
+      "company": "arcesiumllc",
+      "location": "New York",
+      "url": "https://job-boards.greenhouse.io/arcesiumllc/jobs/5257266007",
+      "clearance": false
+    }
+  ],
+  "workday:genpact.wd108.myworkdayjobs.com": [],
+  "ashby:twin-so": [
+    {
+      "title": "Research Engineering Internship",
+      "company": "twin-so",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/twin-so/84c83c66-3683-4afd-abd5-afb12ec232c4",
+      "clearance": false
+    }
+  ],
+  "smartrecruiters:sikaag": [],
+  "workable:informed-solutions": [],
+  "ashby:ollama": [],
+  "greenhouse:testnisc": [],
+  "workable:digital-control": [],
+  "smartrecruiters:servicenow": [],
+  "ashby:beamery": [],
+  "ashby:finni-health": [],
+  "smartrecruiters:gdmsi": [],
+  "ashby:eyebot": [],
+  "greenhouse:relaypro": [
+    {
+      "title": "Solutions Engineer Intern (Summer 2027 Opportunity)",
+      "company": "relaypro",
+      "location": "Raleigh, NC",
+      "url": "https://job-boards.greenhouse.io/relaypro/jobs/8214334",
+      "clearance": false
+    }
+  ],
+  "greenhouse:profluent": [],
+  "workday:veradigm.wd12.myworkdayjobs.com": [
+    {
+      "title": "Product Management Intern - Payerpath",
+      "company": "veradigm",
+      "location": "Raleigh, NC",
+      "url": "https://veradigm.wd12.myworkdayjobs.com/en-US/VR/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252",
+      "clearance": false
+    },
+    {
+      "title": "Business Analyst Intern",
+      "company": "veradigm",
+      "location": "Raleigh, NC",
+      "url": "https://veradigm.wd12.myworkdayjobs.com/en-US/VR/job/Raleigh-NC/Business-Analyst-Intern_JR11269",
+      "clearance": false
+    }
+  ],
+  "workday:thgrp.wd12.myworkdayjobs.com": [],
+  "workday:rch.wd108.myworkdayjobs.com": []
 }
