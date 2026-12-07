@@ -719,7 +719,6 @@
       "clearance": false
     }
   ],
-  "lever:girlswhocode": [],
   "lever:auw": [],
   "workday:roguefitness.wd1.myworkdayjobs.com": [
     {
@@ -1392,7 +1391,6 @@
   "lever:aprio": [],
   "workday:northwesternmutual.wd5.myworkdayjobs.com": [],
   "ashby:odysseyml": [],
-  "greenhouse:2u": [],
   "greenhouse:furtherearlycareer": [],
   "workday:pimacounty.wd5.myworkdayjobs.com": [],
   "workday:directv.wd1.myworkdayjobs.com": [],
@@ -1743,7 +1741,6 @@
   "greenhouse:grassrootsanalytics": [],
   "workday:biamp.wd12.myworkdayjobs.com": [],
   "ashby:prosper-ai": [],
-  "greenhouse:jencapinc": [],
   "ashby:zefr": [],
   "greenhouse:skillzinc": [],
   "ashby:pointone": [],
@@ -4274,7 +4271,6 @@
   "workday:sekologistics.wd503.myworkdayjobs.com": [],
   "lever:tandh": [],
   "workable:brady-martz": [],
-  "lever:aeratechnology": [],
   "greenhouse:think-cell": [],
   "smartrecruiters:somfygroup": [],
   "workday:sharpservices.wd3.myworkdayjobs.com": [],
@@ -4856,7 +4852,6 @@
   "ashby:hedra": [],
   "workday:issgovernance.wd1.myworkdayjobs.com": [],
   "ashby:lightspark": [],
-  "smartrecruiters:westgateresorts": [],
   "workday:evergreenix.wd1.myworkdayjobs.com": [],
   "ashby:valency": [],
   "workday:snyk.wd103.myworkdayjobs.com": [],
@@ -6045,7 +6040,6 @@
   "lever:infraservices": [],
   "workday:ncnu.wd1.myworkdayjobs.com": [],
   "smartrecruiters:eversana1": [],
-  "workday:ritehite.wd12.myworkdayjobs.com": [],
   "smartrecruiters:wabashvalleypoweralliance": [],
   "greenhouse:hankooktireamericacorp": [],
   "workday:martin.wd1.myworkdayjobs.com": [],
@@ -6609,7 +6603,15 @@
   "workday:iberdrola.wd3.myworkdayjobs.com": [],
   "workday:msiexpress.wd5.myworkdayjobs.com": [],
   "workday:knitwellgroup.wd1.myworkdayjobs.com": [],
-  "workday:marmon.wd501.myworkdayjobs.com": [],
+  "workday:marmon.wd501.myworkdayjobs.com": [
+    {
+      "title": "Finance Systems & Accounts Payable Automation Intern",
+      "company": "marmon",
+      "location": "Saddle Brook, NJ",
+      "url": "https://marmon.wd501.myworkdayjobs.com/en-US/Marmon_Careers/job/Saddle-Brook-NJ/Finance-Systems---Accounts-Payable-Automation-Intern_JR0000047372",
+      "clearance": false
+    }
+  ],
   "workday:envista.wd1.myworkdayjobs.com": [
     {
       "title": "Research and Development Intern",
@@ -6956,7 +6958,15 @@
   "ashby:generate": [],
   "workable:cogna": [],
   "workday:allina.wd5.myworkdayjobs.com": [],
-  "ashby:clera": [],
+  "ashby:clera": [
+    {
+      "title": "Product Engineer Intern, Mobile",
+      "company": "clera",
+      "location": "United States",
+      "url": "https://jobs.ashbyhq.com/Clera/ddc1ed01-e5b9-4952-9823-8a1d5cb6aacc",
+      "clearance": false
+    }
+  ],
   "lever:evr": [
     {
       "title": "January 2027 Mining and Geology Systems Co-op",
@@ -7775,15 +7785,7 @@
     }
   ],
   "greenhouse:clinicalarchitecture": [],
-  "workday:jbtm.wd108.myworkdayjobs.com": [
-    {
-      "title": "Internship AI Tool for Tender Management System",
-      "company": "jbtm",
-      "location": "NL - Boxmeer JP",
-      "url": "https://jbtm.wd108.myworkdayjobs.com/en-US/jbt_marel_career_site/job/NL---Boxmeer-JP/Internship-AI-Tool-for-Tender-Management-System_24165-1",
-      "clearance": false
-    }
-  ],
+  "workday:jbtm.wd108.myworkdayjobs.com": [],
   "ashby:liquid-ai": [],
   "workday:intelogix.wd108.myworkdayjobs.com": [],
   "workday:orionsteel.wd5.myworkdayjobs.com": [],
@@ -8977,5 +8979,23 @@
     }
   ],
   "workday:thgrp.wd12.myworkdayjobs.com": [],
-  "workday:rch.wd108.myworkdayjobs.com": []
+  "workday:rch.wd108.myworkdayjobs.com": [],
+  "ashby:spade": [],
+  "ashby:cognition": [],
+  "workday:csusystem.wd12.myworkdayjobs.com": [],
+  "workday:mcgough.wd504.myworkdayjobs.com": [
+    {
+      "title": "Internship - Data Science Intern",
+      "company": "mcgough",
+      "location": "NC Raleigh",
+      "url": "https://mcgough.wd504.myworkdayjobs.com/en-US/mcgoughglobalcareers/job/NC-Raleigh/Intern_JR132",
+      "clearance": false
+    }
+  ],
+  "ashby:leantechniques": [],
+  "ashby:abaka.ai": [],
+  "greenhouse:thenuclearcompany": [],
+  "workday:tempurpedic.wd108.myworkdayjobs.com": [],
+  "ashby:runna": [],
+  "smartrecruiters:nbcuniversal3": []
 }
