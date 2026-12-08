@@ -4680,7 +4680,6 @@
   ],
   "smartrecruiters:thoughtforge": [],
   "workday:td.wd3.myworkdayjobs.com": [],
-  "workday:bakertilly.wd5.myworkdayjobs.com": [],
   "smartrecruiters:freshworks": [],
   "workable:ecareers": [],
   "workday:tera.wd3.myworkdayjobs.com": [],
@@ -5629,6 +5628,13 @@
   "workable:onyx-capital-group": [],
   "greenhouse:heartflowinc": [
     {
+      "title": "Information Security Analyst Intern (Summer 2027)",
+      "company": "heartflowinc",
+      "location": "San Francisco, California",
+      "url": "https://job-boards.greenhouse.io/heartflowinc/jobs/6279609004",
+      "clearance": false
+    },
+    {
       "title": "Platform Engineering Intern (Summer 2027)",
       "company": "heartflowinc",
       "location": "San Francisco, California",
@@ -5693,7 +5699,7 @@
     {
       "title": "Data Science Co-Op | January 2027",
       "company": "analyticpartners",
-      "location": "Miami, Florida, United States",
+      "location": "New York, New York, United States",
       "url": "https://jobs.lever.co/analyticpartners/006928a3-9a6d-49a3-be4f-46d77f0bb302",
       "clearance": false
     }
@@ -5731,43 +5737,7 @@
       "clearance": false
     }
   ],
-  "ashby:applied": [
-    {
-      "title": "Research Intern - Reinforcement Learning, Self-Driving",
-      "company": "applied",
-      "location": "Sunnyvale",
-      "url": "https://jobs.ashbyhq.com/applied/ce58d9fd-f22b-4336-80b5-ba1e8d764526",
-      "clearance": true
-    },
-    {
-      "title": "Research Intern - 3D Vision and Generation, Self-Driving",
-      "company": "applied",
-      "location": "Sunnyvale",
-      "url": "https://jobs.ashbyhq.com/applied/91e0686e-272a-4780-b33d-d7860b94a7b4",
-      "clearance": true
-    },
-    {
-      "title": "Research Intern - Robotic Hardware, Simulation and Data",
-      "company": "applied",
-      "location": "Sunnyvale",
-      "url": "https://jobs.ashbyhq.com/applied/5bb0567a-8d07-4cc4-be7c-c06b31361883",
-      "clearance": true
-    },
-    {
-      "title": "Research Intern - Reinforcement Learning, Robotics",
-      "company": "applied",
-      "location": "Sunnyvale",
-      "url": "https://jobs.ashbyhq.com/applied/bb953f29-0059-4a40-aa9e-3a8c88733902",
-      "clearance": true
-    },
-    {
-      "title": "Research Intern - World-Action Foundation Model, Robotics",
-      "company": "applied",
-      "location": "Sunnyvale",
-      "url": "https://jobs.ashbyhq.com/applied/edc2528d-6e6c-4a67-b871-bfe7d9c890b4",
-      "clearance": true
-    }
-  ],
+  "ashby:applied": [],
   "workable:node": [],
   "greenhouse:attentionarc": [],
   "greenhouse:ncinoearlytalent": [],
@@ -5929,7 +5899,6 @@
   "greenhouse:optoinvest": [],
   "ashby:sciemo": [],
   "ashby:treeswift": [],
-  "greenhouse:mwinternshipprogram": [],
   "workday:datasite.wd1.myworkdayjobs.com": [],
   "smartrecruiters:eataly": [],
   "smartrecruiters:adgagroupconsultantsinc1": [],
@@ -6095,7 +6064,15 @@
   "greenhouse:coherehealth": [],
   "workday:patientfirst.wd5.myworkdayjobs.com": [],
   "workday:pjtpartners.wd1.myworkdayjobs.com": [],
-  "lever:nexuse-group": [],
+  "lever:nexuse-group": [
+    {
+      "title": "Instrumentation & Controls Engineer Intern or Co-Op (Summer 2027)",
+      "company": "nexuse-group",
+      "location": "Maumee, OH",
+      "url": "https://jobs.lever.co/nexuse-group/b2fc5b75-f77e-4001-afcb-82369aebde6d",
+      "clearance": false
+    }
+  ],
   "lever:leantaas": [],
   "lever:traackr": [],
   "lever:lumaril-corporation": [],
@@ -6196,15 +6173,7 @@
   "workday:ummc.wd5.myworkdayjobs.com": [],
   "smartrecruiters:jobsforhumanity": [],
   "workday:gia.wd1.myworkdayjobs.com": [],
-  "greenhouse:clarityinnovates": [
-    {
-      "title": "Junior Software Engineer Internship",
-      "company": "clarityinnovates",
-      "location": "Herndon, VA",
-      "url": "https://job-boards.greenhouse.io/clarityinnovates/jobs/5155449007",
-      "clearance": true
-    }
-  ],
+  "greenhouse:clarityinnovates": [],
   "workday:starfish.wd501.myworkdayjobs.com": [],
   "ashby:anterior": [],
   "lever:voltus": [],
@@ -6583,7 +6552,15 @@
       "clearance": false
     }
   ],
-  "smartrecruiters:pilotcompany": [],
+  "smartrecruiters:pilotcompany": [
+    {
+      "title": "Program Intern, Leadership Development",
+      "company": "PilotCompany",
+      "location": "Knoxville, TN, us",
+      "url": "https://jobs.smartrecruiters.com/PilotCompany/744000165790216",
+      "clearance": false
+    }
+  ],
   "workable:teguar-corporation": [],
   "workday:iberdrola.wd3.myworkdayjobs.com": [],
   "workday:msiexpress.wd5.myworkdayjobs.com": [],
@@ -7193,7 +7170,15 @@
   "greenhouse:momentumcompany3": [],
   "workday:creationtech.wd1.myworkdayjobs.com": [],
   "workday:newperkinelmer.wd1.myworkdayjobs.com": [],
-  "greenhouse:icapitalnetwork": [],
+  "greenhouse:icapitalnetwork": [
+    {
+      "title": "Platform Infrastructure - Summer 2027 Intern",
+      "company": "icapitalnetwork",
+      "location": "New York, New York, United States",
+      "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958678002",
+      "clearance": false
+    }
+  ],
   "workable:resource-innovations": [],
   "workday:energynorthwest.wd1.myworkdayjobs.com": [],
   "ashby:miovision": [],
@@ -7727,7 +7712,15 @@
   "workday:koppers.wd5.myworkdayjobs.com": [],
   "greenhouse:scotch": [],
   "workday:pennant.wd1.myworkdayjobs.com": [],
-  "ashby:g2": [],
+  "ashby:g2": [
+    {
+      "title": "AI Engineering Intern",
+      "company": "G2",
+      "location": "Chicago, IL",
+      "url": "https://jobs.ashbyhq.com/G2/95a9509c-ef18-4386-af96-f9ba88eb8537",
+      "clearance": false
+    }
+  ],
   "greenhouse:bti36021": [],
   "workday:ultra.wd3.myworkdayjobs.com": [],
   "greenhouse:lumosfiber": [],
@@ -9052,6 +9045,33 @@
       "company": "walmart",
       "location": "(USA) Together Building AR Bentonville Home Office",
       "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-MBA-Intern--APD-Product-Manager---MBA_R-2630166",
+      "clearance": false
+    }
+  ],
+  "workday:kpf.wd5.myworkdayjobs.com": [
+    {
+      "title": "Environmental Performance Intern (Embodied Carbon Focus)",
+      "company": "kpf",
+      "location": "New York",
+      "url": "https://kpf.wd5.myworkdayjobs.com/en-US/kpf_careers/job/New-York/Environmental-Performance-Intern--Embodied-Carbon-Focus-_JR202600123",
+      "clearance": false
+    },
+    {
+      "title": "Environmental Performance Intern (Computation & AI Development Focus)",
+      "company": "kpf",
+      "location": "New York",
+      "url": "https://kpf.wd5.myworkdayjobs.com/en-US/kpf_careers/job/New-York/Environmental-Performance-Intern--Computation---AI-Development-Focus-_JR202600124",
+      "clearance": false
+    }
+  ],
+  "greenhouse:smartsheetur": [],
+  "greenhouse:dsa-coop": [],
+  "workday:plains.wd1.myworkdayjobs.com": [
+    {
+      "title": "Intern, Operations Management System, Digital & AI Innovation",
+      "company": "plains",
+      "location": "Houston, TX",
+      "url": "https://plains.wd1.myworkdayjobs.com/en-US/plains/job/Houston-TX/Intern--Operations-Management-System--Digital---AI-Innovation_R0015266-1",
       "clearance": false
     }
   ]
