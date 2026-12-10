@@ -389,15 +389,7 @@
   "greenhouse:60decibelsinc": [],
   "greenhouse:ujet": [],
   "workday:cenhud.wd5.myworkdayjobs.com": [],
-  "workday:wilburellis.wd12.myworkdayjobs.com": [
-    {
-      "title": "Product Management Intern (CA, CO, MI, OR, TX, WA)",
-      "company": "wilburellis",
-      "location": "6 Locations",
-      "url": "https://wilburellis.wd12.myworkdayjobs.com/en-US/wilbur-ellis/job/Home-Office-California-United-States/Branded-Products-Intern--CA--CO--MI--OR--TX--WA-_R1884",
-      "clearance": false
-    }
-  ],
+  "workday:wilburellis.wd12.myworkdayjobs.com": [],
   "greenhouse:woolpert": [],
   "smartrecruiters:tenergy": [],
   "workday:global.wd1.myworkdayjobs.com": [],
@@ -467,15 +459,7 @@
   "workday:broadridge.wd5.myworkdayjobs.com": [],
   "smartrecruiters:crowninnovationsinc": [],
   "lever:nextech": [],
-  "smartrecruiters:m3usa": [
-    {
-      "title": "AI Engineering Intern (Remote)",
-      "company": "M3USA",
-      "location": "Fort Washington, PA, us",
-      "url": "https://jobs.smartrecruiters.com/M3USA/744000148244649",
-      "clearance": false
-    }
-  ],
+  "smartrecruiters:m3usa": [],
   "greenhouse:nozominetworks": [],
   "greenhouse:riotgamesup": [],
   "ashby:relationrx": [],
@@ -569,10 +553,17 @@
   ],
   "greenhouse:legendcareers": [
     {
+      "title": "Data Science, Omics Intern",
+      "company": "legendcareers",
+      "location": "Somerset, New Jersey, United States",
+      "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4762567005",
+      "clearance": false
+    },
+    {
       "title": "Intern, FFBA Analytical Development",
       "company": "legendcareers",
       "location": "Somerset, New Jersey, United States",
-      "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4745128005",
+      "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4745147005",
       "clearance": false
     },
     {
@@ -580,6 +571,27 @@
       "company": "legendcareers",
       "location": "Somerset, New Jersey, United States",
       "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4755562005",
+      "clearance": false
+    },
+    {
+      "title": "SAP Validation Intern",
+      "company": "legendcareers",
+      "location": "Bridgewater, New Jersey, United States",
+      "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4762635005",
+      "clearance": false
+    },
+    {
+      "title": "Security Operations Center (SOC) Intern",
+      "company": "legendcareers",
+      "location": "Somerset, New Jersey, United States",
+      "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4762587005",
+      "clearance": false
+    },
+    {
+      "title": "Translational Data Science Intern",
+      "company": "legendcareers",
+      "location": "Somerset, New Jersey, United States",
+      "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4762580005",
       "clearance": false
     }
   ],
@@ -623,15 +635,7 @@
   "greenhouse:trovebrands": [],
   "workday:tamus.wd1.myworkdayjobs.com": [],
   "workday:enbridge.wd3.myworkdayjobs.com": [],
-  "greenhouse:solidpower": [
-    {
-      "title": "Product Development Intern",
-      "company": "solidpower",
-      "location": "486 S. Pierce Ave, Suite E",
-      "url": "https://job-boards.greenhouse.io/solidpower/jobs/6223433004",
-      "clearance": false
-    }
-  ],
+  "greenhouse:solidpower": [],
   "ashby:riveron": [],
   "workday:capgroup.wd1.myworkdayjobs.com": [],
   "ashby:relay": [],
@@ -729,7 +733,15 @@
       "clearance": false
     }
   ],
-  "smartrecruiters:renesaselectronics": [],
+  "smartrecruiters:renesaselectronics": [
+    {
+      "title": "Intern, Product Engineering",
+      "company": "RenesasElectronics",
+      "location": "Lviv, ua",
+      "url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000165924760",
+      "clearance": false
+    }
+  ],
   "lever:finquery": [],
   "workday:associatedbank.wd1.myworkdayjobs.com": [],
   "greenhouse:davinciderivatives": [],
@@ -821,6 +833,13 @@
       "company": "xpengmotors",
       "location": "Santa Clara, CA",
       "url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8819001002",
+      "clearance": false
+    },
+    {
+      "title": "Research Scientist Intern — Foundation Models, World Models, and Closed-Loop RL",
+      "company": "xpengmotors",
+      "location": "Santa Clara, CA",
+      "url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002",
       "clearance": false
     }
   ],
@@ -1024,7 +1043,6 @@
   ],
   "workday:thisisglobal.wd3.myworkdayjobs.com": [],
   "workday:williammary.wd12.myworkdayjobs.com": [],
-  "workday:mgic.wd5.myworkdayjobs.com": [],
   "greenhouse:homesolutions": [],
   "ashby:avoca": [],
   "greenhouse:khanacademy": [],
@@ -1313,29 +1331,7 @@
   "ashby:logiqal": [],
   "ashby:dmodel": [],
   "ashby:clasp": [],
-  "smartrecruiters:abbvie": [
-    {
-      "title": "2027 BioCMC (Chemistry, Manufacturing, and Control) Developability Intern",
-      "company": "AbbVie",
-      "location": "North Chicago, IL, us",
-      "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017253486",
-      "clearance": false
-    },
-    {
-      "title": "2027 Biologics Analytical Research & Development Intern",
-      "company": "AbbVie",
-      "location": "North Chicago, IL, us",
-      "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017250267",
-      "clearance": false
-    },
-    {
-      "title": "2027 mRNA Process Development Intern",
-      "company": "AbbVie",
-      "location": "North Chicago, IL, us",
-      "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017248506",
-      "clearance": false
-    }
-  ],
+  "smartrecruiters:abbvie": [],
   "ashby:simile": [],
   "greenhouse:fartherfinance": [],
   "ashby:kayak": [],
@@ -1366,6 +1362,13 @@
       "location": "Sunnyvale, CA",
       "url": "https://jobs.ashbyhq.com/scout-ai/3b639e39-abd7-4a0c-9bea-e1cd0a72db99",
       "clearance": false
+    },
+    {
+      "title": "Embedded Software Engineer Intern (Summer 2027)",
+      "company": "scout-ai",
+      "location": "Sunnyvale, CA",
+      "url": "https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292",
+      "clearance": true
     }
   ],
   "workday:omers.wd3.myworkdayjobs.com": [],
@@ -1737,21 +1740,29 @@
   "ashby:trulioo": [],
   "workday:saks.wd1.myworkdayjobs.com": [],
   "ashby:orbitalindustries": [],
-  "ashby:zus-health": [
+  "ashby:zus-health": [],
+  "workday:tjx.wd1.myworkdayjobs.com": [],
+  "workday:denver.wd1.myworkdayjobs.com": [],
+  "greenhouse:planetlabs": [
     {
-      "title": "Data Acquisition Software Engineering Co-op",
-      "company": "zus-health",
-      "location": "Boston, MA",
-      "url": "https://jobs.ashbyhq.com/zus-health/985c43c5-3c2a-4174-831d-b53ef0d6308c",
+      "title": "Intern, Spacecraft Systems Engineering",
+      "company": "planetlabs",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458229",
+      "clearance": true
+    }
+  ],
+  "greenhouse:arcanaanalytics": [],
+  "workday:repligen.wd108.myworkdayjobs.com": [],
+  "smartrecruiters:averydennison": [
+    {
+      "title": "Data Science Internship - 6 months (H/F)",
+      "company": "AveryDennison",
+      "location": "CHAMP SUR DRAC, fr",
+      "url": "https://jobs.smartrecruiters.com/AveryDennison/744000166468509",
       "clearance": false
     }
   ],
-  "workday:tjx.wd1.myworkdayjobs.com": [],
-  "workday:denver.wd1.myworkdayjobs.com": [],
-  "greenhouse:planetlabs": [],
-  "greenhouse:arcanaanalytics": [],
-  "workday:repligen.wd108.myworkdayjobs.com": [],
-  "smartrecruiters:averydennison": [],
   "workday:turo.wd12.myworkdayjobs.com": [],
   "workday:aba.wd1.myworkdayjobs.com": [],
   "greenhouse:aevexaerospace": [],
@@ -2000,13 +2011,6 @@
       "clearance": false
     },
     {
-      "title": "Automated Driving Advanced Development Intern, Machine Learning Research (Cambridge)",
-      "company": "tri",
-      "location": "Cambridge, MA",
-      "url": "https://jobs.lever.co/tri/3a7510ff-7cef-4d6e-8c32-0b6e6b8a2476",
-      "clearance": false
-    },
-    {
       "title": "Automated Driving Advanced Development Intern, Machine Learning Research (Explainable AI)",
       "company": "tri",
       "location": "Los Altos, CA",
@@ -2109,13 +2113,6 @@
       "company": "tri",
       "location": "Los Altos, CA",
       "url": "https://jobs.lever.co/tri/16336213-1880-482f-87d0-b15fa4141047",
-      "clearance": false
-    },
-    {
-      "title": "Robotics Intern, Human-Robot Interaction",
-      "company": "tri",
-      "location": "Cambridge, MA",
-      "url": "https://jobs.lever.co/tri/11da7518-14d4-4960-a3aa-57dc010f3642",
       "clearance": false
     },
     {
@@ -2379,15 +2376,7 @@
   ],
   "greenhouse:engineersgate": [],
   "greenhouse:prolificacademicltd": [],
-  "greenhouse:veeamsoftware": [
-    {
-      "title": "People & Culture AI Transformation Intern- Summer 2027",
-      "company": "veeamsoftware",
-      "location": "Remote, Georgia, USA",
-      "url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4971202101",
-      "clearance": false
-    }
-  ],
+  "greenhouse:veeamsoftware": [],
   "ashby:surge-ai": [],
   "ashby:rubie": [],
   "lever:diversified-automation": [],
@@ -5081,7 +5070,6 @@
   "workday:cincinnatichildrens.wd5.myworkdayjobs.com": [],
   "workday:gsk.wd5.myworkdayjobs.com": [],
   "lever:ekohealth": [],
-  "workday:fairstone.wd3.myworkdayjobs.com": [],
   "lever:telligen": [],
   "smartrecruiters:smithsgroup2": [],
   "greenhouse:heygen": [],
@@ -5123,7 +5111,6 @@
   "greenhouse:oscar": [],
   "workday:agilitas.wd503.myworkdayjobs.com": [],
   "workable:elevation-autism-center": [],
-  "lever:margo-group": [],
   "greenhouse:hearst": [
     {
       "title": "Software Engineering Intern",
@@ -5748,7 +5735,6 @@
       "clearance": false
     }
   ],
-  "lever:gr0": [],
   "workday:umd.wd1.myworkdayjobs.com": [],
   "lever:valkyrietrading": [],
   "workday:uasys.wd5.myworkdayjobs.com": [],
@@ -6057,7 +6043,6 @@
   "workday:yale.wd1.myworkdayjobs.com": [],
   "workday:spectris.wd3.myworkdayjobs.com": [],
   "smartrecruiters:mesotechinternationalinc": [],
-  "smartrecruiters:atpco1": [],
   "workable:scout-clean-energy": [
     {
       "title": "East Region Development Intern - Summer 2027",
@@ -6443,7 +6428,6 @@
   "lever:protolabs": [],
   "greenhouse:roadrunner": [],
   "workday:curtisswright.wd1.myworkdayjobs.com": [],
-  "workable:ascendis-pharma": [],
   "ashby:harvey": [],
   "workday:gladstone.wd503.myworkdayjobs.com": [],
   "workday:wgl.wd5.myworkdayjobs.com": [],
@@ -7695,15 +7679,7 @@
   "ashby:stratos": [],
   "workday:sidley.wd501.myworkdayjobs.com": [],
   "workday:plusgrade.wd10.myworkdayjobs.com": [],
-  "greenhouse:cariadinc": [
-    {
-      "title": "Contract - Intern Engineer I, VLA Triage &  Infrastructure Optimization / ​No Relocation Assistance, Must Be Able To Start Right Away",
-      "company": "cariadinc",
-      "location": "Mountain View, CA",
-      "url": "https://job-boards.greenhouse.io/cariadinc/jobs/5500796008",
-      "clearance": false
-    }
-  ],
+  "greenhouse:cariadinc": [],
   "lever:verisinsights": [],
   "workday:mobility.wd503.myworkdayjobs.com": [],
   "ashby:conveo": [],
@@ -7822,7 +7798,15 @@
   "workday:tidalwaveautospa.wd1.myworkdayjobs.com": [],
   "workday:jdpa.wd501.myworkdayjobs.com": [],
   "workday:sailpoint.wd1.myworkdayjobs.com": [],
-  "smartrecruiters:carlisle": [],
+  "smartrecruiters:carlisle": [
+    {
+      "title": "Building Energy Modeling and Building Science Intern",
+      "company": "Carlisle",
+      "location": "Carlisle, Pennsylvania, us",
+      "url": "https://jobs.smartrecruiters.com/Carlisle/3743990017352306",
+      "clearance": false
+    }
+  ],
   "workable:senseye": [],
   "workday:chevron.wd5.myworkdayjobs.com": [
     {
@@ -8061,13 +8045,6 @@
   "workday:fireflyspace.wd115.myworkdayjobs.com": [],
   "greenhouse:vertexservicepartners": [],
   "greenhouse:appian": [
-    {
-      "title": "Associate Consultant Intern ",
-      "company": "appian",
-      "location": "McLean, Virginia",
-      "url": "https://job-boards.greenhouse.io/appian/jobs/8088498",
-      "clearance": false
-    },
     {
       "title": "Information Security Engineer Intern",
       "company": "appian",
@@ -8363,13 +8340,6 @@
   "ashby:strava": [],
   "greenhouse:commerceiq": [],
   "lever:loftorbital": [
-    {
-      "title": "AI/ML Engineering Intern: System 1 Models for Reactive Space Operations",
-      "company": "loftorbital",
-      "location": "Toulouse, Occitanie",
-      "url": "https://jobs.lever.co/loftorbital/7e9d723a-6afa-495c-a3ac-4f89ef5400b5",
-      "clearance": false
-    },
     {
       "title": "Image Processing Intern: AI-Assisted Tools for CalVal",
       "company": "loftorbital",
@@ -8722,15 +8692,7 @@
       "clearance": false
     }
   ],
-  "workday:withum.wd108.myworkdayjobs.com": [
-    {
-      "title": "Valuation Consulting Summer Internship 2027",
-      "company": "withum",
-      "location": "Boston",
-      "url": "https://withum.wd108.myworkdayjobs.com/en-US/CR_Career_Site/job/Boston/Valuation-Consulting-Summer-Internship-2027_JR-100529",
-      "clearance": false
-    }
-  ],
+  "workday:withum.wd108.myworkdayjobs.com": [],
   "workable:dbhh": [],
   "ashby:agzen": [],
   "ashby:stradahq": [],
@@ -8751,6 +8713,13 @@
       "company": "lightmatter",
       "location": "Boston, MA",
       "url": "https://boards.greenhouse.io/lightmatter/jobs/5473539008?gh_jid=5473539008",
+      "clearance": false
+    },
+    {
+      "title": "Laser Development Intern – Summer 2027",
+      "company": "lightmatter",
+      "location": "Mountain View, CA",
+      "url": "https://boards.greenhouse.io/lightmatter/jobs/5506048008?gh_jid=5506048008",
       "clearance": false
     },
     {
@@ -8980,5 +8949,42 @@
   "workday:invitationhomes.wd503.myworkdayjobs.com": [],
   "workday:flybreeze.wd503.myworkdayjobs.com": [],
   "greenhouse:emergentlabsinc": [],
-  "greenhouse:viamrobotics": []
+  "greenhouse:viamrobotics": [],
+  "smartrecruiters:syncreonconsulting": [],
+  "lever:virginiagreen": [
+    {
+      "title": "Training and Development Intern",
+      "company": "virginiagreen",
+      "location": "Corporate- Richmond, VA",
+      "url": "https://jobs.lever.co/virginiagreen/35781f35-ecad-40e3-952c-e089ce020df3",
+      "clearance": false
+    }
+  ],
+  "workable:tecsys": [],
+  "ashby:agentdynamics": [],
+  "greenhouse:sigmacomputing": [
+    {
+      "title": "Product Design Graduate Intern (Summer 2027)",
+      "company": "sigmacomputing",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8208914003",
+      "clearance": false
+    }
+  ],
+  "workable:coldquanta": [],
+  "ashby:worldmechanics": [],
+  "workday:arlo.wd12.myworkdayjobs.com": [],
+  "smartrecruiters:veoliaenvironnementsa": [],
+  "ashby:spear-ai": [],
+  "ashby:superlinear": [],
+  "greenhouse:crypticvector": [
+    {
+      "title": "Cyber Engineering Intern",
+      "company": "crypticvector",
+      "location": "Boston, MA; Cincinnati, OH; Dayton, OH; Fredericksburg, VA",
+      "url": "https://job-boards.greenhouse.io/crypticvector/jobs/4529162009",
+      "clearance": true
+    }
+  ],
+  "ashby:spaice-tech": []
 }
