@@ -1888,7 +1888,6 @@
   "workday:evolito.wd3.myworkdayjobs.com": [],
   "workday:spe.wd1.myworkdayjobs.com": [],
   "lever:zeneducate": [],
-  "workday:tricentis.wd1.myworkdayjobs.com": [],
   "ashby:yotta": [
     {
       "title": "Research Engineer Intern - AI Systems",
@@ -3112,7 +3111,15 @@
   "lever:salesdemo-jr": [],
   "workday:vst.wd5.myworkdayjobs.com": [],
   "greenhouse:baltimoreorioles": [],
-  "greenhouse:redwoodmaterials": [],
+  "greenhouse:redwoodmaterials": [
+    {
+      "title": "Power Systems Intern",
+      "company": "redwoodmaterials",
+      "location": "San Francisco, California, United States",
+      "url": "https://boards.greenhouse.io/redwoodmaterials/jobs/6285969004?gh_jid=6285969004",
+      "clearance": false
+    }
+  ],
   "greenhouse:technergetics": [],
   "smartrecruiters:encephaloinvestments": [
     {
@@ -3281,13 +3288,6 @@
       "company": "asteraearlycareer2027",
       "location": "San Jose, California",
       "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4724492005",
-      "clearance": false
-    },
-    {
-      "title": "Platform Solutions Engineer Intern (CE)",
-      "company": "asteraearlycareer2027",
-      "location": "Cary, NC",
-      "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731587005",
       "clearance": false
     },
     {
@@ -3735,15 +3735,7 @@
   "workday:rfcuny.wd108.myworkdayjobs.com": [],
   "greenhouse:21shares": [],
   "workday:firstnational.wd12.myworkdayjobs.com": [],
-  "lever:pattern": [
-    {
-      "title": "UX Design Intern - Summer 2027",
-      "company": "pattern",
-      "location": "Lehi, UT, US",
-      "url": "https://jobs.lever.co/pattern/c125d285-71d1-4af5-9ed2-b1f8884f2a2d",
-      "clearance": false
-    }
-  ],
+  "lever:pattern": [],
   "greenhouse:datasystemsanalystsinc": [],
   "greenhouse:northspyre": [],
   "smartrecruiters:dataintellect": [],
@@ -4896,22 +4888,6 @@
       "clearance": false
     }
   ],
-  "workday:amfam.wd1.myworkdayjobs.com": [
-    {
-      "title": "Summer 2027 Intern - Application Billing Center Developer",
-      "company": "amfam",
-      "location": "WI Madison",
-      "url": "https://amfam.wd1.myworkdayjobs.com/en-US/AmFamGroupInternCareers/job/WI-Madison/Intern---Application-Billing-Center-Developer_R39407",
-      "clearance": false
-    },
-    {
-      "title": "Summer 2027 Intern - Cybersecurity",
-      "company": "amfam",
-      "location": "2 Locations",
-      "url": "https://amfam.wd1.myworkdayjobs.com/en-US/AmFamGroupInternCareers/job/WI-Madison/Cybersecurity-Intern_R39591",
-      "clearance": false
-    }
-  ],
   "workday:livenation.wd503.myworkdayjobs.com": [],
   "workday:guidewire.wd5.myworkdayjobs.com": [],
   "greenhouse:itslogisticsllc": [],
@@ -5104,17 +5080,17 @@
   "greenhouse:9thwayinsignia": [],
   "smartrecruiters:cityofphiladelphia": [
     {
+      "title": "H.O.M.E Optimization Intern",
+      "company": "CityofPhiladelphia",
+      "location": "Philadelphia, PA, us",
+      "url": "https://jobs.smartrecruiters.com/CityofPhiladelphia/744000166670988",
+      "clearance": false
+    },
+    {
       "title": "Planning and Development - Archival Intern",
       "company": "CityofPhiladelphia",
       "location": "Philadelphia, PA, us",
       "url": "https://jobs.smartrecruiters.com/CityofPhiladelphia/744000166496125",
-      "clearance": false
-    },
-    {
-      "title": "H.O.M.E Optimization Intern",
-      "company": "CityofPhiladelphia",
-      "location": "Philadelphia, PA, us",
-      "url": "https://jobs.smartrecruiters.com/CityofPhiladelphia/744000166232267",
       "clearance": false
     }
   ],
@@ -5745,7 +5721,6 @@
   "greenhouse:hellbenderinc": [],
   "workday:american.wd1.myworkdayjobs.com": [],
   "greenhouse:stackav": [],
-  "lever:lexeotx": [],
   "ashby:faculty": [],
   "workable:zaber": [],
   "greenhouse:uberfreight": [],
@@ -7214,7 +7189,6 @@
   "greenhouse:2k": [],
   "greenhouse:intercom": [],
   "ashby:ami": [],
-  "ashby:liquid": [],
   "ashby:authorium": [],
   "workday:sralab.wd1.myworkdayjobs.com": [],
   "workday:theirc.wd1.myworkdayjobs.com": [
@@ -8297,15 +8271,7 @@
   "workday:centier.wd501.myworkdayjobs.com": [],
   "workable:phoenix-software": [],
   "greenhouse:dymonasiacapitalsingaporepteltd": [],
-  "greenhouse:southernpovertylawcenter": [
-    {
-      "title": "Intern, Program Management - Civil Rights Memorial Center (Summer 2027)",
-      "company": "southernpovertylawcenter",
-      "location": "Montgomery, AL",
-      "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8930204002",
-      "clearance": false
-    }
-  ],
+  "greenhouse:southernpovertylawcenter": [],
   "greenhouse:earlycareers-px": [
     {
       "title": "Simulation Engineer Intern - Casting Specialist - Summer 2027",
@@ -8720,7 +8686,7 @@
       "title": "Solutions Engineer Intern (Summer 2027 Opportunity)",
       "company": "relaypro",
       "location": "Raleigh, NC",
-      "url": "https://job-boards.greenhouse.io/relaypro/jobs/8214334",
+      "url": "https://relaypro.com/careers/?gh_jid=8214334",
       "clearance": false
     }
   ],
@@ -8731,6 +8697,13 @@
       "company": "veradigm",
       "location": "Raleigh, NC",
       "url": "https://veradigm.wd12.myworkdayjobs.com/en-US/VR/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252",
+      "clearance": false
+    },
+    {
+      "title": "Software Development Intern",
+      "company": "veradigm",
+      "location": "Raleigh, NC",
+      "url": "https://veradigm.wd12.myworkdayjobs.com/en-US/VR/job/Raleigh-NC/Software-Development-Intern_JR11267",
       "clearance": false
     },
     {
@@ -8993,5 +8966,8 @@
   "ashby:absci": [],
   "ashby:npx": [],
   "greenhouse:gusto": [],
-  "greenhouse:quantumspacellc": []
+  "greenhouse:quantumspacellc": [],
+  "greenhouse:geniussports": [],
+  "ashby:composio": [],
+  "workday:resurgent.wd1.myworkdayjobs.com": []
 }
