@@ -670,7 +670,6 @@
   "ashby:healf": [],
   "smartrecruiters:huckadventures": [],
   "ashby:highbeam": [],
-  "ashby:newlantern": [],
   "lever:jupiterintel": [],
   "workday:cubic.wd1.myworkdayjobs.com": [
     {
@@ -1509,7 +1508,6 @@
   "ashby:runsybil-jobs": [],
   "lever:brillio-2": [],
   "ashby:watershed": [],
-  "workday:boydgroup.wd1.myworkdayjobs.com": [],
   "greenhouse:duettoresearch": [],
   "workday:trellix.wd1.myworkdayjobs.com": [],
   "workday:franklintempleton.wd5.myworkdayjobs.com": [],
@@ -2347,7 +2345,6 @@
   ],
   "ashby:klue": [],
   "workday:imh.wd108.myworkdayjobs.com": [],
-  "workday:agilonhealth.wd1.myworkdayjobs.com": [],
   "greenhouse:katalyst": [],
   "workday:situsamc.wd1.myworkdayjobs.com": [
     {
@@ -3550,7 +3547,6 @@
   "lever:bosonai": [],
   "lever:runlaminar": [],
   "smartrecruiters:analysysmason1": [],
-  "workday:firstquantum.wd3.myworkdayjobs.com": [],
   "greenhouse:krollbondratingagency": [],
   "workable:theshipyard": [],
   "workday:mydpr.wd5.myworkdayjobs.com": [],
@@ -3985,7 +3981,6 @@
   "workday:tranetechnologies.wd12.myworkdayjobs.com": [],
   "greenhouse:secretariatadvisorsllc": [],
   "workday:dalcourmaclaren.wd3.myworkdayjobs.com": [],
-  "workday:valmet.wd103.myworkdayjobs.com": [],
   "workday:elevancehealth.wd1.myworkdayjobs.com": [
     {
       "title": "Behavioral Health Product Management Intern- Summer 2027",
@@ -5401,6 +5396,13 @@
   "workday:okgov.wd1.myworkdayjobs.com": [],
   "greenhouse:castelioncorporation": [
     {
+      "title": "Development Test Engineering Intern",
+      "company": "castelioncorporation",
+      "location": "Torrance, CA",
+      "url": "https://job-boards.greenhouse.io/castelioncorporation/jobs/4545121009",
+      "clearance": false
+    },
+    {
       "title": "Embedded Software Engineering Intern - Spring/Summer 2027",
       "company": "castelioncorporation",
       "location": "Torrance, CA",
@@ -5456,7 +5458,7 @@
     {
       "title": "AI Software Engineer Intern",
       "company": "Solidigm",
-      "location": "Longmont, us",
+      "location": "Longmont, CO, us",
       "url": "https://jobs.smartrecruiters.com/Solidigm/744000165085689",
       "clearance": false
     },
@@ -5494,7 +5496,6 @@
   "greenhouse:gingerlabsinc": [],
   "ashby:sieve": [],
   "lever:mendix": [],
-  "workday:starrcompanies.wd1.myworkdayjobs.com": [],
   "greenhouse:cooksys": [],
   "workday:americancentury.wd5.myworkdayjobs.com": [],
   "greenhouse:sxinternships": [],
@@ -5877,6 +5878,13 @@
     {
       "title": "Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern",
       "company": "celonis",
+      "location": "New York, US, New York",
+      "url": "https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003",
+      "clearance": false
+    },
+    {
+      "title": "Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern",
+      "company": "celonis",
       "location": "Raleigh, US, North Carolina",
       "url": "https://job-boards.greenhouse.io/celonis/jobs/8198760003?gh_jid=8198760003",
       "clearance": false
@@ -5906,7 +5914,15 @@
   "workday:hargreaveslansdown.wd3.myworkdayjobs.com": [],
   "workday:fgcu.wd5.myworkdayjobs.com": [],
   "workday:firstam.wd1.myworkdayjobs.com": [],
-  "greenhouse:blueskyinnovators": [],
+  "greenhouse:blueskyinnovators": [
+    {
+      "title": "DevSecOps and Cybersecurity Intern CCI, Secret Clearance Eligible",
+      "company": "blueskyinnovators",
+      "location": "Reston, VA",
+      "url": "https://job-boards.greenhouse.io/blueskyinnovators/jobs/5509134008",
+      "clearance": true
+    }
+  ],
   "workday:calix.wd1.myworkdayjobs.com": [],
   "greenhouse:murj": [],
   "ashby:integrate": [
@@ -6217,7 +6233,15 @@
   "greenhouse:lunarenergy": [],
   "workday:calibercollision.wd1.myworkdayjobs.com": [],
   "ashby:trovy": [],
-  "ashby:goaly": [],
+  "ashby:goaly": [
+    {
+      "title": "Applied AI Engineer Intern — Summer 2027",
+      "company": "goaly",
+      "location": "Palo Alto, CA, USA",
+      "url": "https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db",
+      "clearance": false
+    }
+  ],
   "workday:stoneridge.wd5.myworkdayjobs.com": [],
   "ashby:lilt-production": [],
   "workday:thinkbrg.wd5.myworkdayjobs.com": [
@@ -6246,10 +6270,10 @@
   "workday:intuitive.wd1.myworkdayjobs.com": [],
   "greenhouse:atoms": [
     {
-      "title": "AI Research Intern  (BS/MS)",
+      "title": "AI Research Intern (BS/MS)",
       "company": "atoms",
       "location": "Mountain View, CA",
-      "url": "https://job-boards.greenhouse.io/atoms/jobs/8919596002",
+      "url": "https://job-boards.greenhouse.io/atoms/jobs/8980560002",
       "clearance": false
     },
     {
@@ -6315,22 +6339,7 @@
   "workday:jadeglobal.wd5.myworkdayjobs.com": [],
   "ashby:revel": [],
   "greenhouse:radixuniversity": [],
-  "ashby:human-computer-lab": [
-    {
-      "title": "Intern - Software/ML Engineer",
-      "company": "human-computer-lab",
-      "location": "San Francisco",
-      "url": "https://jobs.ashbyhq.com/human-computer-lab/7d13ae27-1f02-4d9b-8d39-e3d9d67df705",
-      "clearance": false
-    },
-    {
-      "title": "Intern - Controls Engineer",
-      "company": "human-computer-lab",
-      "location": "San Francisco",
-      "url": "https://jobs.ashbyhq.com/human-computer-lab/3ceb956a-f231-4238-bb2e-365515b930a7",
-      "clearance": false
-    }
-  ],
+  "ashby:human-computer-lab": [],
   "workday:goodwinprocter.wd5.myworkdayjobs.com": [],
   "workday:neiu.wd1.myworkdayjobs.com": [],
   "greenhouse:horizonindustrieslimited": [],
@@ -6409,6 +6418,20 @@
   "workday:wgl.wd5.myworkdayjobs.com": [],
   "greenhouse:lucidmotors": [
     {
+      "title": "Intern, AI Strategy and Governance, Summer 2027",
+      "company": "lucidmotors",
+      "location": "Newark, CA",
+      "url": "https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007",
+      "clearance": false
+    },
+    {
+      "title": "Intern, AI Strategy and Value Realization, Summer 2027",
+      "company": "lucidmotors",
+      "location": "Newark, CA",
+      "url": "https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007",
+      "clearance": false
+    },
+    {
       "title": "Intern, IT Infrastructure, Summer 2027",
       "company": "lucidmotors",
       "location": "Newark, CA",
@@ -6428,24 +6451,9 @@
       "location": "Newark, CA",
       "url": "https://lucidmotors.com/careers/search/5290899007?gh_jid=5290899007",
       "clearance": false
-    },
-    {
-      "title": "Product Security Engineering Intern, Summer 2027",
-      "company": "lucidmotors",
-      "location": "Newark, CA",
-      "url": "https://lucidmotors.com/careers/search/5290941007?gh_jid=5290941007",
-      "clearance": false
     }
   ],
-  "smartrecruiters:pilotcompany": [
-    {
-      "title": "Program Intern, Leadership Development",
-      "company": "PilotCompany",
-      "location": "Knoxville, TN, us",
-      "url": "https://jobs.smartrecruiters.com/PilotCompany/744000165790216",
-      "clearance": false
-    }
-  ],
+  "smartrecruiters:pilotcompany": [],
   "workable:teguar-corporation": [],
   "workday:iberdrola.wd3.myworkdayjobs.com": [],
   "workday:msiexpress.wd5.myworkdayjobs.com": [],
@@ -6531,14 +6539,14 @@
       "title": "AI Research Intern  (BS/MS)",
       "company": "cssmerge",
       "location": "Mountain View, CA",
-      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8919606002",
+      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8982023002",
       "clearance": false
     },
     {
       "title": "Robotics & Autonomous Systems Intern - AHS Operations & Diagnostics",
       "company": "cssmerge",
       "location": "Nova Lima, BRA",
-      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8952896002",
+      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8982040002",
       "clearance": false
     },
     {
@@ -6768,7 +6776,6 @@
   ],
   "workday:ibotta.wd1.myworkdayjobs.com": [],
   "ashby:humanoid": [],
-  "ashby:socure": [],
   "workday:imerys.wd3.myworkdayjobs.com": [],
   "lever:anchorage": [],
   "workable:saalex": [],
@@ -6776,16 +6783,15 @@
   "workday:clorox.wd1.myworkdayjobs.com": [],
   "ashby:foundationhealthcareers": [],
   "lever:upscale-ai": [],
-  "smartrecruiters:ifs1": [
-    {
-      "title": "Intern Data Engineering",
-      "company": "IFS1",
-      "location": "Colombo, Western Province, lk",
-      "url": "https://jobs.smartrecruiters.com/IFS1/744000163669690",
-      "clearance": false
-    }
-  ],
+  "smartrecruiters:ifs1": [],
   "greenhouse:queracomputinginc": [
+    {
+      "title": "Control Systems & Site Reliability Engineering Co-op",
+      "company": "queracomputinginc",
+      "location": "Boston, MA, USA",
+      "url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5493521008",
+      "clearance": false
+    },
     {
       "title": "Internship - Scientific Software and Compilation",
       "company": "queracomputinginc",
@@ -6809,7 +6815,7 @@
       "title": "Product Engineer Intern, Mobile",
       "company": "clera",
       "location": "United States",
-      "url": "https://jobs.ashbyhq.com/Clera/ddc1ed01-e5b9-4952-9823-8a1d5cb6aacc",
+      "url": "https://jobs.ashbyhq.com/Clera/29296ec4-3893-49b5-890f-1b774fa0b4b6",
       "clearance": false
     }
   ],
@@ -6978,13 +6984,6 @@
       "clearance": false
     },
     {
-      "title": "Product Design Intern",
-      "company": "ibotta",
-      "location": "Hybrid - Denver",
-      "url": "https://jobs.ashbyhq.com/ibotta/18bc055e-8958-4a09-9d5d-59894e6b9747",
-      "clearance": false
-    },
-    {
       "title": "Information Security Intern",
       "company": "ibotta",
       "location": "Hybrid - Denver",
@@ -7061,7 +7060,6 @@
   "workday:oxy.wd5.myworkdayjobs.com": [],
   "smartrecruiters:version1": [],
   "greenhouse:omnicomhealth": [],
-  "workday:solenis.wd1.myworkdayjobs.com": [],
   "ashby:sentra": [],
   "workday:austincc.wd1.myworkdayjobs.com": [],
   "workable:ace-it-careers-1": [],
@@ -7144,10 +7142,10 @@
       "clearance": false
     },
     {
-      "title": "TAMPA  - Land/Site Development, Internship",
+      "title": "WEST PALM BEACH, Land/Site Development, Internship",
       "company": "bgeinccampus",
-      "location": "5426 Bay Center Dr., Suite 100, Tampa, Florida 33609",
-      "url": "https://job-boards.greenhouse.io/bgeinccampus/jobs/5417914008",
+      "location": "4440 PGA Blvd, Ste 104, Palm Beach Gardens, Florida 33410",
+      "url": "https://job-boards.greenhouse.io/bgeinccampus/jobs/5505712008",
       "clearance": false
     }
   ],
@@ -7201,7 +7199,6 @@
   ],
   "smartrecruiters:stcu1": [],
   "smartrecruiters:schrder": [],
-  "workday:pluralsight.wd1.myworkdayjobs.com": [],
   "ashby:aureliussystems": [],
   "workday:autostore.wd3.myworkdayjobs.com": [],
   "ashby:orbital": [],
@@ -7422,15 +7419,7 @@
   "lever:modernintelligence": [],
   "workday:son.wd108.myworkdayjobs.com": [],
   "smartrecruiters:bet3651": [],
-  "ashby:voleon": [
-    {
-      "title": "Software Engineer Intern - (Summer 2027)",
-      "company": "voleon",
-      "location": "Berkeley, CA",
-      "url": "https://jobs.ashbyhq.com/voleon/57f1b666-2f4b-4bad-aac0-fa42a1c8fdf6",
-      "clearance": false
-    }
-  ],
+  "ashby:voleon": [],
   "ashby:withpace": [
     {
       "title": "Forward Deployed Engineer, Intern",
@@ -7483,15 +7472,7 @@
       "clearance": false
     }
   ],
-  "ashby:drivewealth": [
-    {
-      "title": "AI Consulting Associate Program (AI CAP) People Analytics Intern, Summer 2027",
-      "company": "drivewealth",
-      "location": "Chicago, IL",
-      "url": "https://jobs.ashbyhq.com/drivewealth/85147395-3dfa-4c16-880f-8c7522a538ec",
-      "clearance": false
-    }
-  ],
+  "ashby:drivewealth": [],
   "workday:chamberlain.wd1.myworkdayjobs.com": [],
   "workday:gfs.wd5.myworkdayjobs.com": [],
   "greenhouse:uvimco": [],
@@ -7614,7 +7595,15 @@
   "greenhouse:clinicalarchitecture": [],
   "ashby:liquid-ai": [],
   "workday:intelogix.wd108.myworkdayjobs.com": [],
-  "greenhouse:nasdaq": [],
+  "greenhouse:nasdaq": [
+    {
+      "title": "Business Analyst Intern - 2027 Summer Internship",
+      "company": "nasdaq",
+      "location": "Atlanta",
+      "url": "https://job-boards.greenhouse.io/nasdaq/jobs/4536640009",
+      "clearance": false
+    }
+  ],
   "ashby:walrusfi": [],
   "lever:hive": [],
   "workday:sonyglobal.wd1.myworkdayjobs.com": [
@@ -8128,24 +8117,10 @@
       "clearance": false
     },
     {
-      "title": "Student Internship - Cyber Adversary Defense Optimization",
-      "company": "studentinternships",
-      "location": "Holyoke, Massachusetts, United States",
-      "url": "https://job-boards.greenhouse.io/studentinternships/jobs/4455645009",
-      "clearance": false
-    },
-    {
       "title": "Student Internship - Dynamic Dashboard Development & Energy Market Analyst",
       "company": "studentinternships",
       "location": "Holyoke, Massachusetts, United States",
       "url": "https://job-boards.greenhouse.io/studentinternships/jobs/4453371009",
-      "clearance": false
-    },
-    {
-      "title": "Student Internship - Operations Process Automation Developer",
-      "company": "studentinternships",
-      "location": "Holyoke, Massachusetts, United States",
-      "url": "https://job-boards.greenhouse.io/studentinternships/jobs/4455610009",
       "clearance": false
     },
     {
@@ -8573,19 +8548,19 @@
       "clearance": false
     }
   ],
-  "greenhouse:scoutspace": [],
+  "greenhouse:scoutspace": [
+    {
+      "title": "GNC and Astrodynamics Engineering Intern (Summer 2027)",
+      "company": "scoutspace",
+      "location": "Reston, VA - Remote",
+      "url": "https://job-boards.greenhouse.io/scoutspace/jobs/5489233008",
+      "clearance": false
+    }
+  ],
   "workday:guidestone.wd1.myworkdayjobs.com": [],
   "lever:kepler": [],
   "workable:costello-medical": [],
-  "greenhouse:dlhcorporation": [
-    {
-      "title": "AI & Technology Support Intern (Job 1552)",
-      "company": "dlhcorporation",
-      "location": "United States - Remote",
-      "url": "https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007",
-      "clearance": true
-    }
-  ],
+  "greenhouse:dlhcorporation": [],
   "greenhouse:paretocaptiveservicesllc": [],
   "greenhouse:rocketlab": [
     {
@@ -8954,5 +8929,69 @@
   ],
   "lever:clearedge": [],
   "ashby:topline-pro": [],
-  "ashby:redlygames": []
+  "ashby:redlygames": [],
+  "lever:chirprobotics": [],
+  "workable:nology": [],
+  "greenhouse:gemini": [],
+  "workday:vantiva.wd103.myworkdayjobs.com": [],
+  "ashby:basecamp-research": [],
+  "ashby:patreon": [
+    {
+      "title": "Product Design Intern - Summer 2027",
+      "company": "patreon",
+      "location": "New York",
+      "url": "https://jobs.ashbyhq.com/patreon/b492a008-4218-4ec8-91dc-0fb512027849",
+      "clearance": false
+    }
+  ],
+  "greenhouse:ncinoinc": [],
+  "greenhouse:redapt": [],
+  "lever:emersoncollective": [
+    {
+      "title": "Summer Intern, Technology: CRM AI Enablement",
+      "company": "emersoncollective",
+      "location": "New York, NY",
+      "url": "https://jobs.lever.co/emersoncollective/1e5ff080-8cf0-44e8-99cc-5beffd70daa9",
+      "clearance": false
+    },
+    {
+      "title": "Summer Intern, Technology: Cyber Operations",
+      "company": "emersoncollective",
+      "location": "Washington, D.C.",
+      "url": "https://jobs.lever.co/emersoncollective/05b4d15a-6515-4600-8dbe-c20b4cce8d27",
+      "clearance": false
+    },
+    {
+      "title": "Summer Intern, Technology: Enterprise Platforms and Data",
+      "company": "emersoncollective",
+      "location": "New York, NY",
+      "url": "https://jobs.lever.co/emersoncollective/9fec917d-229f-4d2d-9148-3856840da8d2",
+      "clearance": false
+    },
+    {
+      "title": "Summer Intern, XQ Institute: Education Programming",
+      "company": "emersoncollective",
+      "location": "Oakland, CA",
+      "url": "https://jobs.lever.co/emersoncollective/0f25cff3-9909-4ed2-a01a-f4b49dd4c56e",
+      "clearance": false
+    }
+  ],
+  "workday:uniphore.wd503.myworkdayjobs.com": [],
+  "ashby:bayesianhealth": [
+    {
+      "title": "Data Science Intern",
+      "company": "bayesianhealth",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269",
+      "clearance": false
+    }
+  ],
+  "workable:stitch-consulting-services-inc": [],
+  "lever:exowatt": [],
+  "lever:momsmeals": [],
+  "ashby:dandy": [],
+  "ashby:absci": [],
+  "ashby:npx": [],
+  "greenhouse:gusto": [],
+  "greenhouse:quantumspacellc": []
 }
