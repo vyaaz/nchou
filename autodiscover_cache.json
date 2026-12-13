@@ -428,7 +428,6 @@
   "smartrecruiters:zen31": [],
   "workday:bannerhealth.wd108.myworkdayjobs.com": [],
   "lever:waabi": [],
-  "greenhouse:growthloop": [],
   "ashby:quantum": [],
   "greenhouse:medelitellc": [],
   "ashby:isembard": [],
@@ -821,20 +820,6 @@
   "greenhouse:vialogic": [],
   "greenhouse:xpengmotors": [
     {
-      "title": "AI Infra Onboard Performance Intern",
-      "company": "xpengmotors",
-      "location": "Santa Clara, CA",
-      "url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8581353002",
-      "clearance": false
-    },
-    {
-      "title": "AI Research Intern – Predictive World Model",
-      "company": "xpengmotors",
-      "location": "Santa Clara, CA",
-      "url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8819001002",
-      "clearance": false
-    },
-    {
       "title": "Research Scientist Intern — Foundation Models, World Models, and Closed-Loop RL",
       "company": "xpengmotors",
       "location": "Santa Clara, CA",
@@ -878,7 +863,6 @@
   "ashby:kustomer": [],
   "ashby:preference-model": [],
   "workday:nwis.wd12.myworkdayjobs.com": [],
-  "ashby:context": [],
   "smartrecruiters:redwingshoecompany": [],
   "lever:saviynt": [],
   "greenhouse:xebiausa": [],
@@ -1748,7 +1732,7 @@
       "title": "Data Science Internship - 6 months (H/F)",
       "company": "AveryDennison",
       "location": "CHAMP SUR DRAC, fr",
-      "url": "https://jobs.smartrecruiters.com/AveryDennison/744000166468509",
+      "url": "https://jobs.smartrecruiters.com/AveryDennison/744000166594709",
       "clearance": false
     }
   ],
@@ -1783,22 +1767,7 @@
     }
   ],
   "workday:pierrefabre.wd3.myworkdayjobs.com": [],
-  "greenhouse:newsbreak": [
-    {
-      "title": "Nearby AI Internship Program - Engineering Track",
-      "company": "newsbreak",
-      "location": "Mountain View, California, United States",
-      "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4712896006",
-      "clearance": false
-    },
-    {
-      "title": "New Market Launch Intern (MBA), Nearby AI",
-      "company": "newsbreak",
-      "location": "Bellevue, Washington, United States; Mountain View, California, United States; New York, New York, United States; Remote",
-      "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4711146006",
-      "clearance": false
-    }
-  ],
+  "greenhouse:newsbreak": [],
   "workday:snhu.wd503.myworkdayjobs.com": [],
   "workday:tti.wd1.myworkdayjobs.com": [],
   "workday:sterlingmets.wd5.myworkdayjobs.com": [
@@ -1845,15 +1814,7 @@
   "workday:arrow.wd1.myworkdayjobs.com": [],
   "ashby:hudson-pacific-properties": [],
   "workday:jcrew.wd1.myworkdayjobs.com": [],
-  "ashby:circleback": [
-    {
-      "title": "Software Engineering Intern (Summer 2027)",
-      "company": "circleback",
-      "location": "San Francisco",
-      "url": "https://jobs.ashbyhq.com/circleback/2bb6be67-d1a8-42f7-bb1b-64ee36bf613f",
-      "clearance": false
-    }
-  ],
+  "ashby:circleback": [],
   "workday:fei.wd5.myworkdayjobs.com": [],
   "ashby:gearset": [],
   "workday:apacheip.wd1.myworkdayjobs.com": [
@@ -1929,7 +1890,6 @@
       "clearance": false
     }
   ],
-  "ashby:ridealso": [],
   "workday:primerica.wd1.myworkdayjobs.com": [],
   "ashby:watney": [],
   "lever:ifm-us": [
@@ -2059,6 +2019,13 @@
       "company": "tri",
       "location": "Los Altos, CA",
       "url": "https://jobs.lever.co/tri/be41a03c-460e-4ff7-b817-f012aa1c4b37",
+      "clearance": false
+    },
+    {
+      "title": "Human-Centered AI Research Intern, Human Computer Interaction",
+      "company": "tri",
+      "location": "Los Altos, CA",
+      "url": "https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e",
       "clearance": false
     },
     {
@@ -2265,13 +2232,6 @@
   "workday:abglobal.wd1.myworkdayjobs.com": [],
   "ashby:kineticsystems": [],
   "greenhouse:stratolaunch": [
-    {
-      "title": "Business Intelligence & Systems Analyst Intern 2027",
-      "company": "stratolaunch",
-      "location": "Mojave, California, United States",
-      "url": "https://job-boards.greenhouse.io/stratolaunch/jobs/5480612008",
-      "clearance": false
-    },
     {
       "title": "Security Intern- Summer 2027",
       "company": "stratolaunch",
@@ -2902,7 +2862,6 @@
   ],
   "ashby:atominvest": [],
   "greenhouse:adyen": [],
-  "workday:equifax.wd5.myworkdayjobs.com": [],
   "greenhouse:jumio": [],
   "workday:remitly.wd5.myworkdayjobs.com": [],
   "workday:fourseasons.wd3.myworkdayjobs.com": [
@@ -3970,7 +3929,6 @@
   "greenhouse:stateaffairs": [],
   "ashby:category-labs": [],
   "workday:brown.wd5.myworkdayjobs.com": [],
-  "workday:tranetechnologies.wd12.myworkdayjobs.com": [],
   "greenhouse:secretariatadvisorsllc": [],
   "workday:dalcourmaclaren.wd3.myworkdayjobs.com": [],
   "workday:elevancehealth.wd1.myworkdayjobs.com": [
@@ -5213,7 +5171,6 @@
   "greenhouse:glencoreuk": [],
   "workday:tnsi.wd1.myworkdayjobs.com": [],
   "ashby:morningconsult": [],
-  "greenhouse:picoquantitativetrading": [],
   "ashby:openloophealth": [],
   "workday:isu.wd1.myworkdayjobs.com": [],
   "ashby:tonicai": [],
@@ -5898,7 +5855,6 @@
       "clearance": true
     }
   ],
-  "workday:calix.wd1.myworkdayjobs.com": [],
   "greenhouse:murj": [],
   "ashby:integrate": [
     {
@@ -6322,7 +6278,6 @@
   "ashby:siftstack": [],
   "greenhouse:peregrinetechnologies": [],
   "greenhouse:canonical": [],
-  "workday:carmax.wd1.myworkdayjobs.com": [],
   "workday:nidec.wd1.myworkdayjobs.com": [],
   "workday:pinerest.wd5.myworkdayjobs.com": [],
   "workable:alexander-dennis": [],
@@ -6504,7 +6459,6 @@
       "clearance": false
     }
   ],
-  "lever:verygoodsecurity": [],
   "greenhouse:taxrise": [],
   "greenhouse:applovin": [],
   "ashby:teya": [],
@@ -8018,7 +7972,6 @@
   ],
   "ashby:secureframe": [],
   "greenhouse:boomilp": [],
-  "workday:verily.wd1.myworkdayjobs.com": [],
   "greenhouse:biohub": [],
   "ashby:anthelioncap": [
     {
@@ -8058,7 +8011,6 @@
   "ashby:crusoe": [],
   "workday:greatamerica.wd12.myworkdayjobs.com": [],
   "smartrecruiters:qsl": [],
-  "workable:katmai": [],
   "workable:aegiq": [],
   "greenhouse:artefactnoram": [],
   "workday:greenheckgroup.wd504.myworkdayjobs.com": [
@@ -8225,7 +8177,6 @@
   "greenhouse:joblinks": [],
   "greenhouse:patientpointinviteonly": [],
   "ashby:ayosemi": [],
-  "greenhouse:abilitypath": [],
   "greenhouse:tenstorrent": [],
   "workable:nexvelsolutions": [],
   "greenhouse:energysolutionsinternships": [],
@@ -8528,50 +8479,6 @@
   "workable:costello-medical": [],
   "greenhouse:dlhcorporation": [],
   "greenhouse:paretocaptiveservicesllc": [],
-  "greenhouse:rocketlab": [
-    {
-      "title": "Ground Systems Engineering Intern Summer 2027",
-      "company": "rocketlab",
-      "location": "Middle River, MD",
-      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8042092003",
-      "clearance": false
-    },
-    {
-      "title": "Ground Systems Engineering Intern Summer 2027",
-      "company": "rocketlab",
-      "location": "Stennis Space Center, MS",
-      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8007202003",
-      "clearance": false
-    },
-    {
-      "title": "Security Analyst Intern Summer 2027",
-      "company": "rocketlab",
-      "location": "Albuquerque, NM",
-      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7986874003",
-      "clearance": true
-    },
-    {
-      "title": "Systems Engineering Intern Summer 2027",
-      "company": "rocketlab",
-      "location": "Pasadena, CA",
-      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990138003",
-      "clearance": false
-    },
-    {
-      "title": "Systems Engineering Intern Summer 2027",
-      "company": "rocketlab",
-      "location": "Tucson, AZ",
-      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
-      "clearance": false
-    },
-    {
-      "title": "Systems Engineering Intern Summer 2027",
-      "company": "rocketlab",
-      "location": "Chantilly, VA",
-      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
-      "clearance": false
-    }
-  ],
   "greenhouse:xometry": [
     {
       "title": "Corporate Development Intern",
@@ -8661,7 +8568,6 @@
       "clearance": false
     }
   ],
-  "workday:genpact.wd108.myworkdayjobs.com": [],
   "ashby:twin-so": [
     {
       "title": "Research Engineering Internship",
@@ -8691,29 +8597,6 @@
     }
   ],
   "greenhouse:profluent": [],
-  "workday:veradigm.wd12.myworkdayjobs.com": [
-    {
-      "title": "Product Management Intern - Payerpath",
-      "company": "veradigm",
-      "location": "Raleigh, NC",
-      "url": "https://veradigm.wd12.myworkdayjobs.com/en-US/VR/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252",
-      "clearance": false
-    },
-    {
-      "title": "Software Development Intern",
-      "company": "veradigm",
-      "location": "Raleigh, NC",
-      "url": "https://veradigm.wd12.myworkdayjobs.com/en-US/VR/job/Raleigh-NC/Software-Development-Intern_JR11267",
-      "clearance": false
-    },
-    {
-      "title": "Business Analyst Intern",
-      "company": "veradigm",
-      "location": "Raleigh, NC",
-      "url": "https://veradigm.wd12.myworkdayjobs.com/en-US/VR/job/Raleigh-NC/Business-Analyst-Intern_JR11269",
-      "clearance": false
-    }
-  ],
   "workday:thgrp.wd12.myworkdayjobs.com": [],
   "workday:rch.wd108.myworkdayjobs.com": [],
   "ashby:spade": [],
@@ -8853,7 +8736,6 @@
   "workday:flybreeze.wd503.myworkdayjobs.com": [],
   "greenhouse:emergentlabsinc": [],
   "greenhouse:viamrobotics": [],
-  "smartrecruiters:syncreonconsulting": [],
   "lever:virginiagreen": [
     {
       "title": "Training and Development Intern",
@@ -8949,7 +8831,6 @@
       "clearance": false
     }
   ],
-  "workday:uniphore.wd503.myworkdayjobs.com": [],
   "ashby:bayesianhealth": [
     {
       "title": "Data Science Intern",
@@ -8969,5 +8850,86 @@
   "greenhouse:quantumspacellc": [],
   "greenhouse:geniussports": [],
   "ashby:composio": [],
-  "workday:resurgent.wd1.myworkdayjobs.com": []
+  "workday:resurgent.wd1.myworkdayjobs.com": [],
+  "workday:theclearinghouse.wd108.myworkdayjobs.com": [
+    {
+      "title": "Intern, Data & AI",
+      "company": "theclearinghouse",
+      "location": "New York - Lower Manhattan",
+      "url": "https://theclearinghouse.wd108.myworkdayjobs.com/en-US/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251",
+      "clearance": false
+    },
+    {
+      "title": "Intern, Technology DevOps",
+      "company": "theclearinghouse",
+      "location": "2 Locations",
+      "url": "https://theclearinghouse.wd108.myworkdayjobs.com/en-US/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Technology-DevOps_JR100248",
+      "clearance": false
+    },
+    {
+      "title": "Intern – Infrastructure, Windows & Unix Security Vulnerability Management",
+      "company": "theclearinghouse",
+      "location": "North Carolina - Winston-Salem Office",
+      "url": "https://theclearinghouse.wd108.myworkdayjobs.com/en-US/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Intern---Infrastructure--Windows---Unix-Security-Vulnerability-Management_JR100254",
+      "clearance": false
+    },
+    {
+      "title": "Intern, Client Implementations",
+      "company": "theclearinghouse",
+      "location": "North Carolina - Winston-Salem Office",
+      "url": "https://theclearinghouse.wd108.myworkdayjobs.com/en-US/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Intern--Client-Implementations_JR100249",
+      "clearance": false
+    }
+  ],
+  "greenhouse:freeformfuturecorp": [],
+  "lever:veeva": [
+    {
+      "title": "Intern Software Engineer (Summer 2027)",
+      "company": "veeva",
+      "location": "Massachusetts - Boston",
+      "url": "https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2",
+      "clearance": false
+    },
+    {
+      "title": "Intern Software Engineer (Summer 2027)",
+      "company": "veeva",
+      "location": "California - Pleasanton",
+      "url": "https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7",
+      "clearance": false
+    },
+    {
+      "title": "Technology Consulting Intern - Entry-Level",
+      "company": "veeva",
+      "location": "Hungary - Budapest",
+      "url": "https://jobs.lever.co/veeva/f7cea665-3f74-4f37-8e49-80e4d0805c3a",
+      "clearance": false
+    }
+  ],
+  "lever:gauntlet": [],
+  "greenhouse:planetlabs": [
+    {
+      "title": "Intern, Spacecraft Systems Engineering",
+      "company": "planetlabs",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458229",
+      "clearance": true
+    }
+  ],
+  "greenhouse:echodyneinternships": [
+    {
+      "title": "Summer Intern - Security",
+      "company": "echodyneinternships",
+      "location": "Kirkland, WA",
+      "url": "https://job-boards.greenhouse.io/echodyneinternships/jobs/4734266006",
+      "clearance": false
+    },
+    {
+      "title": "Summer Intern - Software Test Engineering ",
+      "company": "echodyneinternships",
+      "location": "Kirkland, WA",
+      "url": "https://job-boards.greenhouse.io/echodyneinternships/jobs/4734264006",
+      "clearance": false
+    }
+  ],
+  "greenhouse:auldwhiteconstructors": []
 }
