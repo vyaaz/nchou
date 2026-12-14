@@ -66,7 +66,6 @@
   "ashby:interplay": [],
   "ashby:lance": [],
   "lever:nobullproject": [],
-  "workday:mrisoftware.wd501.myworkdayjobs.com": [],
   "workday:adtran.wd3.myworkdayjobs.com": [],
   "ashby:archy": [],
   "ashby:periodic-labs": [],
@@ -2188,7 +2187,6 @@
       "clearance": false
     }
   ],
-  "smartrecruiters:arthurgrandtechnologiesinc": [],
   "workday:pipersandler.wd501.myworkdayjobs.com": [
     {
       "title": "2027 Summer Internship Program – AI & Data Engineering",
@@ -3696,7 +3694,6 @@
   "workday:firstnational.wd12.myworkdayjobs.com": [],
   "lever:pattern": [],
   "greenhouse:datasystemsanalystsinc": [],
-  "greenhouse:northspyre": [],
   "smartrecruiters:dataintellect": [],
   "workday:ontic.wd103.myworkdayjobs.com": [],
   "workday:repsol.wd3.myworkdayjobs.com": [],
@@ -5486,6 +5483,13 @@
   "greenhouse:judihealth": [],
   "workday:fhlbi.wd1.myworkdayjobs.com": [
     {
+      "title": "Data Platform Engineer Intern",
+      "company": "fhlbi",
+      "location": "Indianapolis",
+      "url": "https://fhlbi.wd1.myworkdayjobs.com/en-US/FHLBI_Careers/job/Indianapolis/Data-Platform-Engineer-Intern_R646",
+      "clearance": false
+    },
+    {
       "title": "Network Engineer Intern",
       "company": "fhlbi",
       "location": "Indianapolis",
@@ -5810,15 +5814,15 @@
     {
       "title": "Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern",
       "company": "celonis",
-      "location": "New York, US, New York",
-      "url": "https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003",
+      "location": "Raleigh, US, North Carolina",
+      "url": "https://job-boards.greenhouse.io/celonis/jobs/8198760003?gh_jid=8198760003",
       "clearance": false
     },
     {
       "title": "Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern",
       "company": "celonis",
-      "location": "Raleigh, US, North Carolina",
-      "url": "https://job-boards.greenhouse.io/celonis/jobs/8198760003?gh_jid=8198760003",
+      "location": "New York, US, New York",
+      "url": "https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003",
       "clearance": false
     }
   ],
@@ -6712,7 +6716,6 @@
   "workday:clorox.wd1.myworkdayjobs.com": [],
   "ashby:foundationhealthcareers": [],
   "lever:upscale-ai": [],
-  "smartrecruiters:ifs1": [],
   "greenhouse:queracomputinginc": [
     {
       "title": "Control Systems & Site Reliability Engineering Co-op",
@@ -8931,5 +8934,8 @@
       "clearance": false
     }
   ],
-  "greenhouse:auldwhiteconstructors": []
+  "greenhouse:auldwhiteconstructors": [],
+  "ashby:xona-space": [],
+  "greenhouse:skyryse": [],
+  "lever:world-view-enterprises-inc.": []
 }
