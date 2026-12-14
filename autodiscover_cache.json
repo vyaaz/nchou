@@ -5477,7 +5477,6 @@
   "ashby:viggle": [],
   "workday:dataminr.wd12.myworkdayjobs.com": [],
   "workday:belron.wd3.myworkdayjobs.com": [],
-  "lever:lightship": [],
   "greenhouse:freedomconsulting": [],
   "workday:sprinklr.wd1.myworkdayjobs.com": [],
   "greenhouse:judihealth": [],
@@ -5814,15 +5813,15 @@
     {
       "title": "Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern",
       "company": "celonis",
-      "location": "Raleigh, US, North Carolina",
-      "url": "https://job-boards.greenhouse.io/celonis/jobs/8198760003?gh_jid=8198760003",
+      "location": "New York, US, New York",
+      "url": "https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003",
       "clearance": false
     },
     {
       "title": "Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern",
       "company": "celonis",
-      "location": "New York, US, New York",
-      "url": "https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003",
+      "location": "Raleigh, US, North Carolina",
+      "url": "https://job-boards.greenhouse.io/celonis/jobs/8198760003?gh_jid=8198760003",
       "clearance": false
     }
   ],
@@ -6225,6 +6224,13 @@
   "workday:agilent.wd5.myworkdayjobs.com": [],
   "workday:massmutual.wd1.myworkdayjobs.com": [],
   "workday:ucar.wd5.myworkdayjobs.com": [
+    {
+      "title": "2027 EOL Summer Undergraduate Program for Engineering Research (SUPER) Internship - Benchmark  Application Programming Interface (API) for weather radar products",
+      "company": "ucar",
+      "location": "Boulder, CO",
+      "url": "https://ucar.wd5.myworkdayjobs.com/en-US/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-EOL-Summer-Undergraduate-Program-for-Engineering-Research--SUPER--Internship---Benchmark--Application-Programming-Interface--API--for-weather-radar-products_REQ-2026-256-2",
+      "clearance": false
+    },
     {
       "title": "2027 CISL Outreach, Development & Education Intern (CODE)",
       "company": "ucar",
@@ -8937,5 +8943,15 @@
   "greenhouse:auldwhiteconstructors": [],
   "ashby:xona-space": [],
   "greenhouse:skyryse": [],
-  "lever:world-view-enterprises-inc.": []
+  "lever:world-view-enterprises-inc.": [],
+  "workday:takeda.wd502.myworkdayjobs.com": [],
+  "workday:allstate.wd5.myworkdayjobs.com": [
+    {
+      "title": "Arity - Customer Success Implementation Intern",
+      "company": "allstate",
+      "location": "USA - IL (Remote)",
+      "url": "https://allstate.wd5.myworkdayjobs.com/en-US/sourcing_event/job/USA---IL-Remote/Arity---Customer-Success-Implementation-Intern_R36284",
+      "clearance": false
+    }
+  ]
 }
