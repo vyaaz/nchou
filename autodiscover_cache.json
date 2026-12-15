@@ -1549,7 +1549,6 @@
       "clearance": false
     }
   ],
-  "workday:capitalone.wd12.myworkdayjobs.com": [],
   "workday:jlp.wd3.myworkdayjobs.com": [],
   "ashby:blitzy": [],
   "workday:restauranttechnologies.wd5.myworkdayjobs.com": [],
@@ -2929,7 +2928,6 @@
   "ashby:metamorphic": [],
   "workday:morganlewis.wd5.myworkdayjobs.com": [],
   "workable:drug-hunter": [],
-  "workday:freddiemac.wd5.myworkdayjobs.com": [],
   "workday:madixinc.wd12.myworkdayjobs.com": [],
   "smartrecruiters:redbull": [],
   "workday:alkegen.wd5.myworkdayjobs.com": [],
@@ -3143,15 +3141,6 @@
   "greenhouse:mw-tech-grad": [],
   "workday:qbe.wd3.myworkdayjobs.com": [],
   "lever:revenueanalytics": [],
-  "workday:my7elevenhr.wd12.myworkdayjobs.com": [
-    {
-      "title": "Development Analyst Intern",
-      "company": "my7elevenhr",
-      "location": "",
-      "url": "https://my7elevenhr.wd12.myworkdayjobs.com/en-US/Careers/job/SSC-Irving-TX/Development-Analyst-Intern_R26_6319",
-      "clearance": false
-    }
-  ],
   "workable:turabify-co": [],
   "greenhouse:relativity": [],
   "greenhouse:innodatainc": [],
@@ -3939,7 +3928,6 @@
   ],
   "greenhouse:scmaea": [],
   "ashby:dexmate": [],
-  "workday:solera.wd5.myworkdayjobs.com": [],
   "smartrecruiters:proforest": [],
   "ashby:aditude": [],
   "greenhouse:enigmaio": [],
@@ -5341,22 +5329,12 @@
     }
   ],
   "workday:tel.wd3.myworkdayjobs.com": [],
-  "workday:snapchat.wd1.myworkdayjobs.com": [
-    {
-      "title": "2027 Generative Media Research Intern",
-      "company": "snapchat",
-      "location": "Los Angeles, California",
-      "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Los-Angeles-California/XMLNAME-2027-Generative-Media-Researc_R0047179",
-      "clearance": false
-    }
-  ],
   "workday:scanhealthplan.wd108.myworkdayjobs.com": [],
   "workday:davita.wd1.myworkdayjobs.com": [],
   "ashby:fortuna-health": [],
   "workday:aviagen.wd1.myworkdayjobs.com": [],
   "ashby:simple-ai": [],
   "greenhouse:vestmark": [],
-  "workday:crosscountrymortgage.wd1.myworkdayjobs.com": [],
   "greenhouse:cortland": [],
   "lever:elementsolutions": [],
   "ashby:claimsorted": [],
@@ -5479,7 +5457,15 @@
   "workday:belron.wd3.myworkdayjobs.com": [],
   "greenhouse:freedomconsulting": [],
   "workday:sprinklr.wd1.myworkdayjobs.com": [],
-  "greenhouse:judihealth": [],
+  "greenhouse:judihealth": [
+    {
+      "title": "AI Solutions Intern",
+      "company": "judihealth",
+      "location": "New York, New York, United States",
+      "url": "https://job-boards.greenhouse.io/judihealth/jobs/5477146008",
+      "clearance": false
+    }
+  ],
   "workday:fhlbi.wd1.myworkdayjobs.com": [
     {
       "title": "Data Platform Engineer Intern",
@@ -6066,7 +6052,6 @@
   "smartrecruiters:asos": [],
   "workday:amesconstruction.wd12.myworkdayjobs.com": [],
   "workday:orionadvisor.wd1.myworkdayjobs.com": [],
-  "workday:abcfinancial.wd5.myworkdayjobs.com": [],
   "workday:capitalauto.wd3.myworkdayjobs.com": [],
   "greenhouse:toshibaglobalcommercesolutions": [],
   "lever:sunwatercapital": [],
@@ -6203,13 +6188,6 @@
   "greenhouse:zone5technologies": [],
   "workday:intuitive.wd1.myworkdayjobs.com": [],
   "greenhouse:atoms": [
-    {
-      "title": "AI Research Intern (BS/MS)",
-      "company": "atoms",
-      "location": "Mountain View, CA",
-      "url": "https://job-boards.greenhouse.io/atoms/jobs/8980560002",
-      "clearance": false
-    },
     {
       "title": "Software Engineering Intern - 2027 Summer Term ",
       "company": "atoms",
@@ -6475,10 +6453,10 @@
   "greenhouse:tenstorrentuniversity": [],
   "greenhouse:cssmerge": [
     {
-      "title": "AI Research Intern  (BS/MS)",
+      "title": "Product Development Intern - Hardware Documentation",
       "company": "cssmerge",
-      "location": "Mountain View, CA",
-      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8982023002",
+      "location": "Nova Lima, BRA",
+      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8982043002",
       "clearance": false
     },
     {
@@ -7052,13 +7030,6 @@
       "clearance": false
     },
     {
-      "title": "HOUSTON - Land Development, Internship",
-      "company": "bgeinccampus",
-      "location": "10777 Westheimer Road, Suite 400, Houston, Texas 77042",
-      "url": "https://job-boards.greenhouse.io/bgeinccampus/jobs/5366350008",
-      "clearance": false
-    },
-    {
       "title": "NASHVILLE - Land/Site Development, Internship",
       "company": "bgeinccampus",
       "location": "Nashville, Tennessee, United States",
@@ -7226,7 +7197,6 @@
   "ashby:quanta": [],
   "lever:sambatv": [],
   "workable:huckberry": [],
-  "workday:baxter.wd1.myworkdayjobs.com": [],
   "workable:oceancomm": [],
   "workday:livingspaces.wd5.myworkdayjobs.com": [],
   "greenhouse:intrinsicrobotics": [],
@@ -8725,7 +8695,6 @@
       "clearance": false
     }
   ],
-  "workday:rbc.wd3.myworkdayjobs.com": [],
   "greenhouse:ocadograduate": [],
   "greenhouse:northmarq": [],
   "ashby:baba": [],
@@ -8915,15 +8884,6 @@
     }
   ],
   "lever:gauntlet": [],
-  "greenhouse:planetlabs": [
-    {
-      "title": "Intern, Spacecraft Systems Engineering",
-      "company": "planetlabs",
-      "location": "San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458229",
-      "clearance": true
-    }
-  ],
   "greenhouse:echodyneinternships": [
     {
       "title": "Summer Intern - Security",
@@ -8953,5 +8913,26 @@
       "url": "https://allstate.wd5.myworkdayjobs.com/en-US/sourcing_event/job/USA---IL-Remote/Arity---Customer-Success-Implementation-Intern_R36284",
       "clearance": false
     }
-  ]
+  ],
+  "workday:holycross.wd12.myworkdayjobs.com": [],
+  "workable:enfos-inc": [],
+  "greenhouse:togetherai": [],
+  "ashby:aevius": [],
+  "smartrecruiters:boskalis": [
+    {
+      "title": "Internship Learning & Development",
+      "company": "Boskalis",
+      "location": "Papendrecht, ZH, nl",
+      "url": "https://jobs.smartrecruiters.com/Boskalis/744000166970459",
+      "clearance": false
+    },
+    {
+      "title": "Graduation Internship Noise Mitigation Systems",
+      "company": "Boskalis",
+      "location": "Papendrecht, ZH, nl",
+      "url": "https://jobs.smartrecruiters.com/Boskalis/744000165067526",
+      "clearance": false
+    }
+  ],
+  "greenhouse:mercury": []
 }
