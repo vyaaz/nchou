@@ -1920,7 +1920,6 @@
   "workday:henryschein.wd1.myworkdayjobs.com": [],
   "workday:kencogroup.wd12.myworkdayjobs.com": [],
   "ashby:kastle": [],
-  "workday:unisys.wd5.myworkdayjobs.com": [],
   "workday:mosaic.wd5.myworkdayjobs.com": [
     {
       "title": "Artificial Intelligence Co-Op/Intern - Summer 2027",
@@ -2611,7 +2610,6 @@
   "workable:get-career-site": [],
   "workday:broadcom.wd1.myworkdayjobs.com": [],
   "workable:altalink": [],
-  "workable:practicetek": [],
   "workday:lendingclub.wd1.myworkdayjobs.com": [],
   "workable:viewline-ventures": [],
   "workday:capitalhealth.wd1.myworkdayjobs.com": [],
@@ -5799,15 +5797,15 @@
     {
       "title": "Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern",
       "company": "celonis",
-      "location": "New York, US, New York",
-      "url": "https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003",
+      "location": "Raleigh, US, North Carolina",
+      "url": "https://job-boards.greenhouse.io/celonis/jobs/8198760003?gh_jid=8198760003",
       "clearance": false
     },
     {
       "title": "Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern",
       "company": "celonis",
-      "location": "Raleigh, US, North Carolina",
-      "url": "https://job-boards.greenhouse.io/celonis/jobs/8198760003?gh_jid=8198760003",
+      "location": "New York, US, New York",
+      "url": "https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003",
       "clearance": false
     }
   ],
@@ -6184,7 +6182,6 @@
   "workday:verawholehealth.wd1.myworkdayjobs.com": [],
   "workday:ppg.wd5.myworkdayjobs.com": [],
   "workday:mgmresorts.wd5.myworkdayjobs.com": [],
-  "greenhouse:knowbe4": [],
   "greenhouse:zone5technologies": [],
   "workday:intuitive.wd1.myworkdayjobs.com": [],
   "greenhouse:atoms": [
@@ -6228,7 +6225,6 @@
   "workday:gcu.wd1.myworkdayjobs.com": [],
   "greenhouse:polyai": [],
   "workday:interface.wd1.myworkdayjobs.com": [],
-  "ashby:cobot": [],
   "greenhouse:premierautomation": [],
   "greenhouse:thoughtworksreferral": [],
   "workday:ebi.wd5.myworkdayjobs.com": [
@@ -6371,7 +6367,15 @@
       "clearance": false
     }
   ],
-  "smartrecruiters:pilotcompany": [],
+  "smartrecruiters:pilotcompany": [
+    {
+      "title": "Program Intern, Network Operations",
+      "company": "PilotCompany",
+      "location": "Knoxville, TN, us",
+      "url": "https://jobs.smartrecruiters.com/PilotCompany/744000167272299",
+      "clearance": false
+    }
+  ],
   "workable:teguar-corporation": [],
   "workday:iberdrola.wd3.myworkdayjobs.com": [],
   "workday:msiexpress.wd5.myworkdayjobs.com": [],
@@ -6737,10 +6741,10 @@
   ],
   "lever:evr": [
     {
-      "title": "January 2027 Mining and Geology Systems Co-op",
+      "title": "May 2027 Geographic Information Systems (GIS) Co-op",
       "company": "evr",
       "location": "Calgary, AB",
-      "url": "https://jobs.lever.co/evr/5e2bb870-428b-4c25-9caa-2c96068428f0",
+      "url": "https://jobs.lever.co/evr/5e458beb-48ae-4035-b9d2-684047241896",
       "clearance": false
     }
   ],
@@ -6833,13 +6837,6 @@
   "greenhouse:sironamedical": [],
   "greenhouse:goldenpetbrands": [],
   "greenhouse:arcboatcompany": [
-    {
-      "title": "Software Engineering Intern",
-      "company": "arcboatcompany",
-      "location": "Torrance, CA",
-      "url": "https://job-boards.greenhouse.io/arcboatcompany/jobs/5442881008",
-      "clearance": false
-    },
     {
       "title": "Vehicle Controls Engineering Intern",
       "company": "arcboatcompany",
@@ -7173,7 +7170,6 @@
   "smartrecruiters:cricut": [],
   "greenhouse:postscript": [],
   "workable:christie-lites-3": [],
-  "workday:ebay.wd5.myworkdayjobs.com": [],
   "greenhouse:vipvermontinformationprocessing2": [],
   "lever:nomagic": [],
   "lever:steerbridge": [],
@@ -7266,13 +7262,6 @@
       "location": "Lincoln, NE, us",
       "url": "https://jobs.smartrecruiters.com/Keenfinity/744000152241469",
       "clearance": false
-    },
-    {
-      "title": "Product Development Co-op",
-      "company": "Keenfinity",
-      "location": "Fairport, NY, us",
-      "url": "https://jobs.smartrecruiters.com/Keenfinity/744000151396749",
-      "clearance": false
     }
   ],
   "ashby:overviewenergy": [],
@@ -7307,7 +7296,7 @@
   "ashby:joinpogo": [],
   "ashby:hyphenate": [
     {
-      "title": "Software engineering Intern",
+      "title": "Software Engineering Intern",
       "company": "hyphenate",
       "location": "New York City",
       "url": "https://jobs.ashbyhq.com/hyphenate/3ff6e57d-5430-4836-b6f0-19044d8ee6d8",
@@ -7705,6 +7694,13 @@
     }
   ],
   "lever:esrtreit": [
+    {
+      "title": "AI Intern",
+      "company": "esrtreit",
+      "location": "New York, New York, United States",
+      "url": "https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d",
+      "clearance": false
+    },
     {
       "title": "Network & Infrastructure Intern",
       "company": "esrtreit",
@@ -8734,7 +8730,6 @@
       "clearance": false
     }
   ],
-  "workable:coldquanta": [],
   "ashby:worldmechanics": [],
   "workday:arlo.wd12.myworkdayjobs.com": [],
   "smartrecruiters:veoliaenvironnementsa": [],
@@ -8934,5 +8929,6 @@
       "clearance": false
     }
   ],
-  "greenhouse:mercury": []
+  "greenhouse:mercury": [],
+  "ashby:monaco": []
 }
