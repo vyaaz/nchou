@@ -515,20 +515,6 @@
       "location": "Cambridge, MA USA",
       "url": "https://job-boards.greenhouse.io/fspco-op012325/jobs/8948840002",
       "clearance": false
-    },
-    {
-      "title": "ProFound Therapeutics: AI/ML Engineering - SAGE Platform Co-Op",
-      "company": "fspco-op012325",
-      "location": "Cambridge, MA USA",
-      "url": "https://job-boards.greenhouse.io/fspco-op012325/jobs/8911276002",
-      "clearance": false
-    },
-    {
-      "title": "ProFound Therapeutics: Bioinformatics Data Engineering Co-Op",
-      "company": "fspco-op012325",
-      "location": "Cambridge, MA USA",
-      "url": "https://job-boards.greenhouse.io/fspco-op012325/jobs/8911245002",
-      "clearance": false
     }
   ],
   "workday:bloomberg.wd1.myworkdayjobs.com": [],
@@ -686,7 +672,15 @@
   "workday:dollartree.wd5.myworkdayjobs.com": [],
   "workday:hyvee.wd1.myworkdayjobs.com": [],
   "greenhouse:altaresourcetechnologiesinc": [],
-  "lever:brightmachines": [],
+  "lever:brightmachines": [
+    {
+      "title": "Robotics Engineering Intern",
+      "company": "brightmachines",
+      "location": "Burlingame, California",
+      "url": "https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9",
+      "clearance": false
+    }
+  ],
   "ashby:hawkeyeinnovations": [],
   "greenhouse:tebra": [],
   "workday:suncor.wd1.myworkdayjobs.com": [],
@@ -861,7 +855,15 @@
   "workday:umb.wd1.myworkdayjobs.com": [],
   "ashby:kustomer": [],
   "ashby:preference-model": [],
-  "workday:nwis.wd12.myworkdayjobs.com": [],
+  "workday:nwis.wd12.myworkdayjobs.com": [
+    {
+      "title": "Software Developer Intern/Coop",
+      "company": "nwis",
+      "location": "AL600: 600 Boulevard South, Huntsville, AL",
+      "url": "https://nwis.wd12.myworkdayjobs.com/en-US/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348",
+      "clearance": false
+    }
+  ],
   "smartrecruiters:redwingshoecompany": [],
   "lever:saviynt": [],
   "greenhouse:xebiausa": [],
@@ -985,7 +987,15 @@
   "lever:wyetechllc": [],
   "greenhouse:klaviyojobs": [],
   "workday:ryder.wd5.myworkdayjobs.com": [],
-  "ashby:mistral.ai": [],
+  "ashby:mistral.ai": [
+    {
+      "title": "Applied Scientist  (Internship)",
+      "company": "mistral.ai",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/mistral.ai/5aad1970-d552-4de6-a677-4ecee946508e",
+      "clearance": false
+    }
+  ],
   "workday:fhlbc.wd1.myworkdayjobs.com": [
     {
       "title": "Summer Internship - Cybersecurity",
@@ -1313,7 +1323,22 @@
   "ashby:logiqal": [],
   "ashby:dmodel": [],
   "ashby:clasp": [],
-  "smartrecruiters:abbvie": [],
+  "smartrecruiters:abbvie": [
+    {
+      "title": "2027 Global Patient Safety Advanced Capabilities & AI Acceleration Intern",
+      "company": "AbbVie",
+      "location": "North Chicago, IL, us",
+      "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017463056",
+      "clearance": false
+    },
+    {
+      "title": "2027 Combination Product Development Lab and Verification Intern",
+      "company": "AbbVie",
+      "location": "North Chicago, IL, us",
+      "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017461776",
+      "clearance": false
+    }
+  ],
   "ashby:simile": [],
   "greenhouse:fartherfinance": [],
   "ashby:kayak": [],
@@ -1392,15 +1417,7 @@
   "workday:buildertrend.wd108.myworkdayjobs.com": [],
   "greenhouse:harbingermotors": [],
   "greenhouse:accuweather": [],
-  "lever:wepclinical": [
-    {
-      "title": "IT Intern - AI & Transformation",
-      "company": "wepclinical",
-      "location": "Morrisville, North Carolina, US",
-      "url": "https://jobs.lever.co/wepclinical/5d90ac52-4e43-48aa-8f01-18e7c9d1155b",
-      "clearance": false
-    }
-  ],
+  "lever:wepclinical": [],
   "smartrecruiters:collabera2": [],
   "greenhouse:authenticinsurance": [],
   "workday:vfc.wd5.myworkdayjobs.com": [],
@@ -1626,7 +1643,15 @@
   ],
   "workday:alfalaval.wd3.myworkdayjobs.com": [],
   "greenhouse:monsterenergy": [],
-  "smartrecruiters:syngentagroup": [],
+  "smartrecruiters:syngentagroup": [
+    {
+      "title": "Internship - Pipeline Data Science",
+      "company": "SyngentaGroup",
+      "location": "Enkhuizen, North Holland, nl",
+      "url": "https://jobs.smartrecruiters.com/SyngentaGroup/744000167175266",
+      "clearance": false
+    }
+  ],
   "greenhouse:kensingtontours": [],
   "ashby:ando": [],
   "ashby:phil": [],
@@ -1725,15 +1750,7 @@
   "workday:denver.wd1.myworkdayjobs.com": [],
   "greenhouse:arcanaanalytics": [],
   "workday:repligen.wd108.myworkdayjobs.com": [],
-  "smartrecruiters:averydennison": [
-    {
-      "title": "Data Science Internship - 6 months (H/F)",
-      "company": "AveryDennison",
-      "location": "CHAMP SUR DRAC, fr",
-      "url": "https://jobs.smartrecruiters.com/AveryDennison/744000166594709",
-      "clearance": false
-    }
-  ],
+  "smartrecruiters:averydennison": [],
   "workday:turo.wd12.myworkdayjobs.com": [],
   "workday:aba.wd1.myworkdayjobs.com": [],
   "greenhouse:aevexaerospace": [],
@@ -2089,17 +2106,17 @@
       "clearance": false
     },
     {
+      "title": "Robotics Intern, Program Management and Operations",
+      "company": "tri",
+      "location": "Cambridge, MA",
+      "url": "https://jobs.lever.co/tri/b2bed6be-16bd-48ee-ba71-215307fa2ab8",
+      "clearance": false
+    },
+    {
       "title": "Robotics Intern, Prototyping and Research Operations",
       "company": "tri",
       "location": "Cambridge, MA",
       "url": "https://jobs.lever.co/tri/4f1efb39-385b-4ff9-8e82-1459a6b22628",
-      "clearance": false
-    },
-    {
-      "title": "Robotics Intern, Prototyping and Robotics Operations",
-      "company": "tri",
-      "location": "Cambridge, MA",
-      "url": "https://jobs.lever.co/tri/b2bed6be-16bd-48ee-ba71-215307fa2ab8",
       "clearance": false
     },
     {
@@ -2178,10 +2195,10 @@
   "smartrecruiters:siglallc": [],
   "workday:vrtx.wd501.myworkdayjobs.com": [
     {
-      "title": "Summer Intern 2027, Digital Pathology and AI Validation",
+      "title": "Summer 2027 Intern, Statistical Programming",
       "company": "vrtx",
       "location": "Boston, MA",
-      "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-Intern-2027--Digital-Pathology-and-AI-Validation_REQ-31421-1",
+      "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411-1",
       "clearance": false
     }
   ],
@@ -2528,15 +2545,7 @@
   ],
   "ashby:exegy": [],
   "ashby:maxima": [],
-  "workday:centific.wd1.myworkdayjobs.com": [
-    {
-      "title": "Robotics Interns",
-      "company": "centific",
-      "location": "2 Locations",
-      "url": "https://centific.wd1.myworkdayjobs.com/en-US/Centific_Global/job/Redmond-Washington/Robotics-Interns_JR107983-1",
-      "clearance": false
-    }
-  ],
+  "workday:centific.wd1.myworkdayjobs.com": [],
   "lever:promiserobotics": [],
   "ashby:hinge-health": [],
   "workday:dmainc.wd5.myworkdayjobs.com": [],
@@ -2752,7 +2761,6 @@
   ],
   "greenhouse:beyondtrust": [],
   "workday:cswg.wd1.myworkdayjobs.com": [],
-  "ashby:moss": [],
   "workday:resmed.wd3.myworkdayjobs.com": [],
   "ashby:color-health": [],
   "greenhouse:detroitlions": [],
@@ -2876,7 +2884,6 @@
   "greenhouse:later": [],
   "lever:nomihealth": [],
   "workday:terex.wd1.myworkdayjobs.com": [],
-  "greenhouse:practisinglawinstitute": [],
   "workday:prologis.wd5.myworkdayjobs.com": [
     {
       "title": "AI and Automation (IT) Intern",
@@ -3894,7 +3901,6 @@
       "clearance": false
     }
   ],
-  "workable:kestra-medical-technologies-inc": [],
   "smartrecruiters:fanniemae1sb": [],
   "workday:atriumhospitality.wd5.myworkdayjobs.com": [
     {
@@ -5410,7 +5416,6 @@
   "workday:tulsacounty.wd1.myworkdayjobs.com": [],
   "ashby:runpod": [],
   "workable:unitedplacementgroup": [],
-  "smartrecruiters:visa": [],
   "ashby:northwoodspace": [],
   "greenhouse:divcowest": [],
   "ashby:generalintuition-medal": [],
@@ -7918,15 +7923,7 @@
     }
   ],
   "workable:cascade-engineering-services-1": [],
-  "greenhouse:method": [
-    {
-      "title": "Residency Internship Program - Program Management ",
-      "company": "method",
-      "location": "Charlotte, New York, Santa Clara, Remote - US, Canada",
-      "url": "https://job-boards.greenhouse.io/method/jobs/8207684003",
-      "clearance": false
-    }
-  ],
+  "greenhouse:method": [],
   "ashby:trener-robotics": [],
   "greenhouse:aon3d": [],
   "lever:epwealth": [
@@ -7973,13 +7970,6 @@
       "company": "aurora-operations-inc",
       "location": "Mountain View, CA",
       "url": "https://jobs.ashbyhq.com/aurora-operations-inc/058e3b3a-dd13-4736-84a8-b19d5de2c9f5",
-      "clearance": true
-    },
-    {
-      "title": "Lidar R&D and Architecture Intern",
-      "company": "aurora-operations-inc",
-      "location": "Bozeman, MT",
-      "url": "https://jobs.ashbyhq.com/aurora-operations-inc/b61cb8ea-3ab6-46ed-90d7-be3ad9ac85ad",
       "clearance": true
     }
   ],
@@ -8930,5 +8920,53 @@
     }
   ],
   "greenhouse:mercury": [],
-  "ashby:monaco": []
+  "ashby:monaco": [],
+  "lever:txse": [],
+  "smartrecruiters:henryfordhealth1": [],
+  "lever:tahoebio-ai": [
+    {
+      "title": "Machine Learning Research Intern (Summer 2027)",
+      "company": "tahoebio-ai",
+      "location": "South San Francisco",
+      "url": "https://jobs.lever.co/tahoebio-ai/8c201ed5-7ee1-4fdf-aa6b-fa8efb43c336",
+      "clearance": false
+    }
+  ],
+  "ashby:amplify": [],
+  "workday:mdtkangaroo.wd108.myworkdayjobs.com": [],
+  "ashby:hud": [
+    {
+      "title": "Research Engineer Intern (Summer 2027)",
+      "company": "hud",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/hud/5e86e5e2-6b0a-41fd-b186-631b267a9cb6",
+      "clearance": false
+    }
+  ],
+  "ashby:antares": [],
+  "greenhouse:drsquatch": [],
+  "greenhouse:farmcreditbankoftexas": [
+    {
+      "title": "Data Engineer Intern - Cloud Data Platform, ML & AI ",
+      "company": "farmcreditbankoftexas",
+      "location": "Austin, TX",
+      "url": "https://job-boards.greenhouse.io/farmcreditbankoftexas/jobs/4551802009",
+      "clearance": false
+    }
+  ],
+  "ashby:cow-dao": [],
+  "greenhouse:axontalentcommunity": [],
+  "workday:whoi.wd5.myworkdayjobs.com": [],
+  "ashby:persona.ai": [],
+  "greenhouse:triplepointllp": [],
+  "ashby:angi": [
+    {
+      "title": "Data Engineering Intern ",
+      "company": "angi",
+      "location": "Remote - United States",
+      "url": "https://jobs.ashbyhq.com/angi/e8e186ed-5d32-4783-9c6a-7d5ad706a531",
+      "clearance": false
+    }
+  ],
+  "ashby:kafene": []
 }
