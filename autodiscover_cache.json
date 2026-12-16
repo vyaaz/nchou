@@ -334,7 +334,6 @@
   "ashby:hirehangar": [],
   "ashby:rivet": [],
   "lever:tsmg": [],
-  "workday:csagroup.wd3.myworkdayjobs.com": [],
   "workday:gilead.wd1.myworkdayjobs.com": [],
   "greenhouse:lumbermens": [],
   "workday:coke.wd1.myworkdayjobs.com": [],
@@ -855,15 +854,6 @@
   "workday:umb.wd1.myworkdayjobs.com": [],
   "ashby:kustomer": [],
   "ashby:preference-model": [],
-  "workday:nwis.wd12.myworkdayjobs.com": [
-    {
-      "title": "Software Developer Intern/Coop",
-      "company": "nwis",
-      "location": "AL600: 600 Boulevard South, Huntsville, AL",
-      "url": "https://nwis.wd12.myworkdayjobs.com/en-US/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348",
-      "clearance": false
-    }
-  ],
   "smartrecruiters:redwingshoecompany": [],
   "lever:saviynt": [],
   "greenhouse:xebiausa": [],
@@ -1325,17 +1315,10 @@
   "ashby:clasp": [],
   "smartrecruiters:abbvie": [
     {
-      "title": "2027 Global Patient Safety Advanced Capabilities & AI Acceleration Intern",
+      "title": "2027 Biologics Analytical Research & Development Intern",
       "company": "AbbVie",
       "location": "North Chicago, IL, us",
-      "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017463056",
-      "clearance": false
-    },
-    {
-      "title": "2027 Combination Product Development Lab and Verification Intern",
-      "company": "AbbVie",
-      "location": "North Chicago, IL, us",
-      "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017461776",
+      "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017490836",
       "clearance": false
     }
   ],
@@ -2082,6 +2065,13 @@
       "company": "tri",
       "location": "Los Altos, CA",
       "url": "https://jobs.lever.co/tri/16336213-1880-482f-87d0-b15fa4141047",
+      "clearance": false
+    },
+    {
+      "title": "Robotics Intern, Interactive Robot Policy Learning",
+      "company": "tri",
+      "location": "Cambridge, MA",
+      "url": "https://jobs.lever.co/tri/4a6abfed-56c9-49ea-9e06-27b0bdddd0ab",
       "clearance": false
     },
     {
@@ -4643,7 +4633,6 @@
       "clearance": false
     }
   ],
-  "workday:myhrabc.wd5.myworkdayjobs.com": [],
   "workday:daveandbusters.wd1.myworkdayjobs.com": [],
   "workday:procore.wd12.myworkdayjobs.com": [],
   "greenhouse:wurljobs": [
@@ -4722,7 +4711,6 @@
       "clearance": false
     }
   ],
-  "workday:movadogroup.wd1.myworkdayjobs.com": [],
   "ashby:seqholdings": [],
   "greenhouse:oldcastlebuildingenvelope": [],
   "workable:fmx": [],
@@ -6007,7 +5995,6 @@
   "lever:voltus": [],
   "workday:erickson.wd108.myworkdayjobs.com": [],
   "greenhouse:kairospower": [],
-  "smartrecruiters:aboutyougmbh": [],
   "workday:jd.wd103.myworkdayjobs.com": [],
   "ashby:circuithub": [],
   "workday:econicpartners.wd501.myworkdayjobs.com": [],
@@ -8645,13 +8632,6 @@
       "location": "(USA) Together Building AR Bentonville Home Office",
       "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--Platform-Stability---Defect-Prevention---Last-Mile-Delivery_R-2705761",
       "clearance": false
-    },
-    {
-      "title": "Summer 2027 MBA Intern: APD Product Manager - MBA",
-      "company": "walmart",
-      "location": "(USA) Together Building AR Bentonville Home Office",
-      "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-MBA-Intern--APD-Product-Manager---MBA_R-2630166",
-      "clearance": false
     }
   ],
   "workday:kpf.wd5.myworkdayjobs.com": [
@@ -8968,5 +8948,7 @@
       "clearance": false
     }
   ],
-  "ashby:kafene": []
+  "ashby:kafene": [],
+  "workday:rideuta.wd12.myworkdayjobs.com": [],
+  "workday:phigroup.wd12.myworkdayjobs.com": []
 }
