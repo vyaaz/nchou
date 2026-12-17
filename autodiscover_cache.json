@@ -374,7 +374,6 @@
       "clearance": false
     }
   ],
-  "greenhouse:elevationscreditunion": [],
   "lever:brooksrunning": [],
   "workday:pretiumenterpriseservices.wd1.myworkdayjobs.com": [],
   "ashby:d-matrix": [],
@@ -2775,6 +2774,13 @@
   "workday:qualifacts.wd5.myworkdayjobs.com": [],
   "smartrecruiters:continental": [
     {
+      "title": "Mandatory Internship – People and Culture Development / Learning Team - REF101402T",
+      "company": "Continental",
+      "location": "Hannover, NDS, de",
+      "url": "https://jobs.smartrecruiters.com/Continental/744000167394105",
+      "clearance": false
+    },
+    {
       "title": "Internship HR Systems (8h)",
       "company": "Continental",
       "location": "Timișoara, TM, ro",
@@ -3032,15 +3038,7 @@
   ],
   "lever:belvederetrading": [],
   "workday:axis.wd3.myworkdayjobs.com": [],
-  "greenhouse:xairatherapeutics": [
-    {
-      "title": "AI Scientist Intern, Computational Protein Design",
-      "company": "xairatherapeutics",
-      "location": "Seattle, Washington, United States; South San Francisco, California, United States",
-      "url": "https://job-boards.greenhouse.io/xairatherapeutics/jobs/5225658007",
-      "clearance": false
-    }
-  ],
+  "greenhouse:xairatherapeutics": [],
   "greenhouse:momentenergy": [],
   "workable:double-eleven": [],
   "workday:empower.wd12.myworkdayjobs.com": [],
@@ -3098,15 +3096,7 @@
   "greenhouse:excelsportsmanagement": [],
   "ashby:hyperexponential": [],
   "ashby:voyant-photonics": [],
-  "workday:insperity.wd12.myworkdayjobs.com": [
-    {
-      "title": "Rotational AI Intern",
-      "company": "insperity",
-      "location": "Kingwood, TX",
-      "url": "https://insperity.wd12.myworkdayjobs.com/en-US/NSP/job/Kingwood-TX/Rotational-AI-Intern_JR103460",
-      "clearance": false
-    }
-  ],
+  "workday:insperity.wd12.myworkdayjobs.com": [],
   "ashby:baseten": [],
   "workday:msk.wd108.myworkdayjobs.com": [],
   "ashby:afterquery": [
@@ -3197,13 +3187,6 @@
       "clearance": false
     },
     {
-      "title": "Applied AI Intern (Non-Silicon)",
-      "company": "asteraearlycareer2027",
-      "location": "San Jose, CA",
-      "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728357005",
-      "clearance": false
-    },
-    {
       "title": "CyberSecurity Engineer Intern",
       "company": "asteraearlycareer2027",
       "location": "San Jose, CA",
@@ -3220,7 +3203,7 @@
     {
       "title": "Mechanical Solutions Architect Intern",
       "company": "asteraearlycareer2027",
-      "location": "San Jose, CA",
+      "location": "Seattle, WA",
       "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4746898005",
       "clearance": false
     },
@@ -3250,20 +3233,6 @@
       "company": "asteraearlycareer2027",
       "location": "San Jose, CA",
       "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731410005",
-      "clearance": false
-    },
-    {
-      "title": "SG&A AI Implementation Intern",
-      "company": "asteraearlycareer2027",
-      "location": "San Jose, CA",
-      "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4749403005",
-      "clearance": false
-    },
-    {
-      "title": "Signal Integrity Solutions Architect Intern",
-      "company": "asteraearlycareer2027",
-      "location": "San Jose, CA",
-      "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4746899005",
       "clearance": false
     }
   ],
@@ -3467,20 +3436,6 @@
       "location": "Avenida das Nações Unidas, 12901,11° andar São Paulo",
       "url": "https://job-boards.greenhouse.io/artefactlinkedin/jobs/8495723002",
       "clearance": false
-    },
-    {
-      "title": "Intern Data Consultant Brazil",
-      "company": "artefactlinkedin",
-      "location": "Avenida das Nações Unidas, 12901,11° andar São Paulo",
-      "url": "https://job-boards.greenhouse.io/artefactlinkedin/jobs/7315176002",
-      "clearance": false
-    },
-    {
-      "title": "Intern Data Engineer Brazil",
-      "company": "artefactlinkedin",
-      "location": "Avenida das Nações Unidas, 12901,11° andar São Paulo",
-      "url": "https://job-boards.greenhouse.io/artefactlinkedin/jobs/7306842002",
-      "clearance": false
     }
   ],
   "workday:troweprice.wd5.myworkdayjobs.com": [],
@@ -3526,15 +3481,7 @@
   ],
   "workday:olg.wd3.myworkdayjobs.com": [],
   "workable:leap-legal-software": [],
-  "greenhouse:grvty": [
-    {
-      "title": "AI Scientist Intern ",
-      "company": "grvty",
-      "location": "Cambridge, Massachusetts, United States",
-      "url": "https://job-boards.greenhouse.io/grvty/jobs/4538647009",
-      "clearance": true
-    }
-  ],
+  "greenhouse:grvty": [],
   "workday:customersbank.wd1.myworkdayjobs.com": [],
   "ashby:pocket": [],
   "ashby:ema": [],
@@ -3551,7 +3498,15 @@
     }
   ],
   "ashby:turn-river": [],
-  "lever:allegiantair": [],
+  "lever:allegiantair": [
+    {
+      "title": "Intern, Safety and Security - Summer 2027",
+      "company": "allegiantair",
+      "location": "Las Vegas, NV",
+      "url": "https://jobs.lever.co/allegiantair/e3de3667-7288-46b2-b004-f4777f75f6de",
+      "clearance": false
+    }
+  ],
   "ashby:resonance": [],
   "greenhouse:pingidentity": [],
   "workday:faithtechnologies.wd1.myworkdayjobs.com": [],
@@ -3610,22 +3565,7 @@
   "greenhouse:8451": [],
   "ashby:icon": [],
   "ashby:relayfi": [],
-  "ashby:valstad": [
-    {
-      "title": "Software Engineering Intern, 3D & Manufacturing Applications",
-      "company": "valstad",
-      "location": "Austin",
-      "url": "https://jobs.ashbyhq.com/valstad/7ff6d452-969f-43a6-9127-d153025e6aea",
-      "clearance": false
-    },
-    {
-      "title": "Robotics Software Intern, Manipulation & Simulation",
-      "company": "valstad",
-      "location": "Austin",
-      "url": "https://jobs.ashbyhq.com/valstad/8478558b-c5b5-43d2-b9c0-eae7a1fb30d8",
-      "clearance": false
-    }
-  ],
+  "ashby:valstad": [],
   "greenhouse:evolver": [],
   "workday:waystar.wd1.myworkdayjobs.com": [],
   "workable:paxton-access": [],
@@ -3733,13 +3673,6 @@
       "clearance": false
     },
     {
-      "title": "CHARLOTTE - Land/Site Development, Internship",
-      "company": "bgeinc",
-      "location": "1111 Metropolitan Avenue, Suite 250, ​Charlotte, North Carolina 28204",
-      "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5394177008",
-      "clearance": false
-    },
-    {
       "title": "FRISCO - Land Development, Internship",
       "company": "bgeinc",
       "location": "2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034",
@@ -3751,13 +3684,6 @@
       "company": "bgeinc",
       "location": "2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034",
       "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5367795008",
-      "clearance": false
-    },
-    {
-      "title": "HOUSTON - Land Development, Internship",
-      "company": "bgeinc",
-      "location": "10777 Westheimer Road, Suite 400, Houston, Texas 77042",
-      "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5366351008",
       "clearance": false
     },
     {
@@ -3800,15 +3726,7 @@
   ],
   "ashby:anysignal": [],
   "greenhouse:brevium": [],
-  "workday:rjet.wd108.myworkdayjobs.com": [
-    {
-      "title": "Learning and Development Intern - Summer 2027",
-      "company": "rjet",
-      "location": "Carmel Headquarters",
-      "url": "https://rjet.wd108.myworkdayjobs.com/en-US/External_Career_Site/job/Carmel-Headquarters/Learning-and-Development-Intern---Summer-2027_JR-007956",
-      "clearance": false
-    }
-  ],
+  "workday:rjet.wd108.myworkdayjobs.com": [],
   "workday:mars.wd3.myworkdayjobs.com": [],
   "greenhouse:captivation": [],
   "workable:cornerstone-research-group-inc": [],
@@ -4147,7 +4065,7 @@
       "title": "Research Internship — Human AI Systems",
       "company": "snorkelai",
       "location": "San Francisco, CA (Hybrid)",
-      "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275141004",
+      "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275141004?gh_jid=6275141004",
       "clearance": false
     }
   ],
@@ -4168,13 +4086,6 @@
       "company": "monolithicpower",
       "location": "San Jose, CA",
       "url": "https://monolithicpower.wd12.myworkdayjobs.com/en-US/MPS_Careers/job/San-Jose-CA/Security-Analyst-Intern_R-982-1",
-      "clearance": false
-    },
-    {
-      "title": "AI Developer Intern",
-      "company": "monolithicpower",
-      "location": "San Jose - California",
-      "url": "https://monolithicpower.wd12.myworkdayjobs.com/en-US/MPS_Careers/job/San-Jose---California/AI-Developer-Intern_R-1756",
       "clearance": false
     },
     {
@@ -4263,15 +4174,7 @@
   "lever:aviahealth": [],
   "workday:sglottery.wd5.myworkdayjobs.com": [],
   "workday:integralife.wd1.myworkdayjobs.com": [],
-  "smartrecruiters:kostalgroup": [
-    {
-      "title": "Systems Engineering Intern",
-      "company": "KOSTALGroup",
-      "location": "Troy, MI, us",
-      "url": "https://jobs.smartrecruiters.com/KOSTALGroup/744000138137225",
-      "clearance": false
-    }
-  ],
+  "smartrecruiters:kostalgroup": [],
   "ashby:veritus": [],
   "ashby:meshy": [],
   "greenhouse:smartlyio": [],
@@ -4579,7 +4482,15 @@
   "smartrecruiters:missioncriticalgroup": [],
   "greenhouse:lodestarspace": [],
   "lever:protective": [],
-  "ashby:silnahealth.com": [],
+  "ashby:silnahealth.com": [
+    {
+      "title": "Applied AI Engineer Intern",
+      "company": "silnahealth.com",
+      "location": "NYC",
+      "url": "https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f",
+      "clearance": false
+    }
+  ],
   "ashby:inherent": [],
   "greenhouse:sonobello": [],
   "workable:qodeworld": [],
@@ -4765,15 +4676,7 @@
   "workday:austintexas.wd5.myworkdayjobs.com": [],
   "workable:focus-group": [],
   "smartrecruiters:respecinc": [],
-  "greenhouse:quberesearchandtechnologies": [
-    {
-      "title": "2027 Internship – Security Engineer ",
-      "company": "quberesearchandtechnologies",
-      "location": "London, Paris, New York",
-      "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8777760002",
-      "clearance": false
-    }
-  ],
+  "greenhouse:quberesearchandtechnologies": [],
   "greenhouse:liberis": [],
   "workday:trinitylifesciences.wd108.myworkdayjobs.com": [],
   "workday:polaris.wd5.myworkdayjobs.com": [
@@ -4987,7 +4890,15 @@
   "lever:fluxergy-2": [],
   "ashby:persona": [],
   "workday:regalrexnord.wd1.myworkdayjobs.com": [],
-  "greenhouse:oscar": [],
+  "greenhouse:oscar": [
+    {
+      "title": "Technical Product Manager Intern",
+      "company": "oscar",
+      "location": "New York, New York, United States",
+      "url": "https://oscarhealth.com/careers/jobs?gh_jid=8484122",
+      "clearance": false
+    }
+  ],
   "workday:agilitas.wd503.myworkdayjobs.com": [],
   "workable:elevation-autism-center": [],
   "greenhouse:hearst": [
@@ -5018,7 +4929,7 @@
       "title": "H.O.M.E Optimization Intern",
       "company": "CityofPhiladelphia",
       "location": "Philadelphia, PA, us",
-      "url": "https://jobs.smartrecruiters.com/CityofPhiladelphia/744000166670988",
+      "url": "https://jobs.smartrecruiters.com/CityofPhiladelphia/744000167492529",
       "clearance": false
     },
     {
@@ -5198,15 +5109,7 @@
   ],
   "workday:colpipe.wd1.myworkdayjobs.com": [],
   "ashby:espa": [],
-  "smartrecruiters:accorcorpo": [
-    {
-      "title": "Global HR Development Projects Intern F/M/X",
-      "company": "AccorCorpo",
-      "location": "Issy-les-Moulineaux, IDF, fr",
-      "url": "https://jobs.smartrecruiters.com/AccorCorpo/744000163728056",
-      "clearance": false
-    }
-  ],
+  "smartrecruiters:accorcorpo": [],
   "greenhouse:yesenergy": [],
   "workable:thorlabs": [
     {
@@ -5274,25 +5177,18 @@
       "clearance": false
     },
     {
-      "title": "2027 Summer Intern - Software Engineering - 5815",
-      "company": "shield",
-      "location": "Dallas, TX, US",
-      "url": "https://jobs.ashbyhq.com/shield/f96617c2-a120-4b3b-844d-790fcda42503",
-      "clearance": false
-    },
-    {
-      "title": "June 2027 Co-op - Mission Systems Engineering - 5813",
-      "company": "shield",
-      "location": "Dallas, TX, US",
-      "url": "https://jobs.ashbyhq.com/shield/7378153f-32ca-426c-a157-8069d5b284c8",
-      "clearance": false
-    },
-    {
       "title": "2027 Summer Intern - Hardware Test, Software Engineering #6342",
       "company": "shield",
       "location": "Seattle, WA, US",
       "url": "https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29",
       "clearance": true
+    },
+    {
+      "title": "June 2027 Co-Op Software Engineer - Hardware Test - 6381",
+      "company": "shield",
+      "location": "Seattle, WA, US",
+      "url": "https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333",
+      "clearance": false
     }
   ],
   "ashby:formulary": [],
@@ -8667,15 +8563,7 @@
   "workable:third-wave-systems": [],
   "smartrecruiters:interco": [],
   "greenhouse:dhigroupinc": [],
-  "greenhouse:aechelontechnology": [
-    {
-      "title": "RTK - Junior Software Engineer - Internship",
-      "company": "aechelontechnology",
-      "location": "Farmer's Branch, Texas",
-      "url": "https://job-boards.greenhouse.io/aechelontechnology/jobs/4904960008",
-      "clearance": false
-    }
-  ],
+  "greenhouse:aechelontechnology": [],
   "workday:invitationhomes.wd503.myworkdayjobs.com": [],
   "workday:flybreeze.wd503.myworkdayjobs.com": [],
   "greenhouse:emergentlabsinc": [],
@@ -8950,5 +8838,39 @@
   ],
   "ashby:kafene": [],
   "workday:rideuta.wd12.myworkdayjobs.com": [],
-  "workday:phigroup.wd12.myworkdayjobs.com": []
+  "workday:phigroup.wd12.myworkdayjobs.com": [],
+  "lever:zaimler": [],
+  "greenhouse:lazarusenterprises": [],
+  "ashby:radical-health": [],
+  "workday:tp.wd107.myworkdayjobs.com": [],
+  "workable:j-mack": [],
+  "workable:european-dynamics": [],
+  "lever:diamondfoundry": [],
+  "smartrecruiters:entain": [],
+  "workable:cienet": [],
+  "ashby:january": [],
+  "greenhouse:clockworksystems": [],
+  "ashby:bestow": [
+    {
+      "title": "Business Operations and AI Intern",
+      "company": "bestow",
+      "location": "Dallas, TX",
+      "url": "https://jobs.ashbyhq.com/bestow/df5ebc0c-435d-430b-b0e3-23f36cb0389d",
+      "clearance": false
+    }
+  ],
+  "greenhouse:quantiumgrad": [],
+  "ashby:philolabs": [],
+  "greenhouse:nisc": [],
+  "greenhouse:keyfactorinccampusrecruiting": [
+    {
+      "title": "Software Development Intern, Analytics & AI",
+      "company": "keyfactorinccampusrecruiting",
+      "location": "United States (Remote)",
+      "url": "https://job-boards.greenhouse.io/keyfactorinccampusrecruiting/jobs/6290647004",
+      "clearance": false
+    }
+  ],
+  "greenhouse:gitlab": [],
+  "ashby:realmalliance": []
 }
