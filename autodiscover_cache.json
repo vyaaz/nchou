@@ -387,7 +387,15 @@
   "greenhouse:ujet": [],
   "workday:cenhud.wd5.myworkdayjobs.com": [],
   "workday:wilburellis.wd12.myworkdayjobs.com": [],
-  "greenhouse:woolpert": [],
+  "greenhouse:woolpert": [
+    {
+      "title": "Intern, Aviation Modeling & Simulation (Summer 2027)",
+      "company": "woolpert",
+      "location": "San Rafael, CA",
+      "url": "https://job-boards.greenhouse.io/woolpert/jobs/4430700009",
+      "clearance": false
+    }
+  ],
   "smartrecruiters:tenergy": [],
   "workday:global.wd1.myworkdayjobs.com": [],
   "ashby:geniusai": [],
@@ -835,7 +843,6 @@
   "ashby:normalcomputing": [],
   "workday:bnl.wd1.myworkdayjobs.com": [],
   "ashby:plsn": [],
-  "greenhouse:charlesriverassociates": [],
   "greenhouse:atomicobject": [],
   "ashby:abound": [],
   "ashby:bobyard": [
@@ -847,7 +854,6 @@
       "clearance": false
     }
   ],
-  "greenhouse:lhvuk": [],
   "workday:btisolutions.wd12.myworkdayjobs.com": [],
   "greenhouse:eventsandinterns": [],
   "workday:umb.wd1.myworkdayjobs.com": [],
@@ -1431,6 +1437,13 @@
   ],
   "smartrecruiters:socotec": [],
   "workday:amainc.wd12.myworkdayjobs.com": [
+    {
+      "title": "Cyber Security Intern",
+      "company": "amainc",
+      "location": "Hampton, VA",
+      "url": "https://amainc.wd12.myworkdayjobs.com/en-US/ama_careers/job/Hampton-VA/Cyber-Security-Intern_R-100892",
+      "clearance": false
+    },
     {
       "title": "Systems Safety Engineering Intern",
       "company": "amainc",
@@ -8804,7 +8817,15 @@
       "clearance": false
     }
   ],
-  "ashby:antares": [],
+  "ashby:antares": [
+    {
+      "title": "Systems Engineering Intern - Summer 2027",
+      "company": "Antares",
+      "location": "Los Angeles",
+      "url": "https://jobs.ashbyhq.com/Antares/08f923d7-9989-4e4e-8e45-81dbfb95e483",
+      "clearance": true
+    }
+  ],
   "greenhouse:drsquatch": [],
   "greenhouse:farmcreditbankoftexas": [
     {
@@ -8874,5 +8895,17 @@
       "url": "https://job-boards.greenhouse.io/summer2027/jobs/4399919009",
       "clearance": false
     }
-  ]
+  ],
+  "greenhouse:oddball": [],
+  "workable:pgtek": [],
+  "ashby:exponential": [
+    {
+      "title": "Research Intern - AI Security",
+      "company": "exponential",
+      "location": "Tübingen",
+      "url": "https://jobs.ashbyhq.com/exponential/8e3653a1-c168-4926-ac21-9f2c6e2d7074",
+      "clearance": false
+    }
+  ],
+  "workday:onedigital.wd504.myworkdayjobs.com": []
 }
