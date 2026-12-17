@@ -2779,13 +2779,6 @@
       "location": "Hannover, NDS, de",
       "url": "https://jobs.smartrecruiters.com/Continental/744000167394105",
       "clearance": false
-    },
-    {
-      "title": "Internship HR Systems (8h)",
-      "company": "Continental",
-      "location": "Timișoara, TM, ro",
-      "url": "https://jobs.smartrecruiters.com/Continental/744000166292699",
-      "clearance": false
     }
   ],
   "ashby:abby-care": [],
@@ -8872,5 +8865,14 @@
     }
   ],
   "greenhouse:gitlab": [],
-  "ashby:realmalliance": []
+  "ashby:realmalliance": [],
+  "greenhouse:summer2027": [
+    {
+      "title": "Electrical, Battery & Propulsion Systems Internships - Summer 2027",
+      "company": "summer2027",
+      "location": "South Burlington, Vermont, United States",
+      "url": "https://job-boards.greenhouse.io/summer2027/jobs/4399919009",
+      "clearance": false
+    }
+  ]
 }
