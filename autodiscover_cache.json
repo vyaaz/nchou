@@ -2785,15 +2785,7 @@
   "greenhouse:usconec": [],
   "workday:ghr.wd1.myworkdayjobs.com": [],
   "workday:qualifacts.wd5.myworkdayjobs.com": [],
-  "smartrecruiters:continental": [
-    {
-      "title": "Mandatory Internship – People and Culture Development / Learning Team - REF101402T",
-      "company": "Continental",
-      "location": "Hannover, NDS, de",
-      "url": "https://jobs.smartrecruiters.com/Continental/744000167394105",
-      "clearance": false
-    }
-  ],
+  "smartrecruiters:continental": [],
   "ashby:abby-care": [],
   "greenhouse:axq": [],
   "workday:dow.wd1.myworkdayjobs.com": [
@@ -3522,7 +3514,6 @@
   "workable:mila-2": [],
   "ashby:smarkets": [],
   "greenhouse:lgelectronics": [],
-  "lever:pivotenergy": [],
   "workday:wsfsbank.wd1.myworkdayjobs.com": [
     {
       "title": "2027 Summer Internship - Business Systems Analyst",
@@ -3668,7 +3659,7 @@
       "title": "ATLANTA - Land/Site Development, Internship",
       "company": "bgeinc",
       "location": "245 TownPark Drive, Suite 470, Kennesaw, Georgia 30144",
-      "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5417905008",
+      "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5513534008",
       "clearance": false
     },
     {
@@ -3696,21 +3687,21 @@
       "title": "NASHVILLE - Land/Site Development, Internship",
       "company": "bgeinc",
       "location": "Nashville, Tennessee, United States",
-      "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5473735008",
+      "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5514036008",
       "clearance": false
     },
     {
       "title": "North Austin - Land/Site Development, Internship",
       "company": "bgeinc",
       "location": "101 W Louis Henna Blvd, Suite 400, Austin, Texas 78728",
-      "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5450919008",
+      "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5514054008",
       "clearance": false
     },
     {
       "title": "RALEIGH - Land/Site Development, Internship",
       "company": "bgeinc",
       "location": "5438 Wade Park Boulevard, Suite 420, Raleigh, North Carolina 27607",
-      "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5377619008",
+      "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5514098008",
       "clearance": false
     },
     {
@@ -3869,7 +3860,15 @@
   "workable:western-magnetics": [],
   "ashby:nubank": [],
   "workday:wasatchproperty.wd1.myworkdayjobs.com": [],
-  "lever:immuta": [],
+  "lever:immuta": [
+    {
+      "title": "Platform & Site Reliability Engineering Internship - Summer 2027",
+      "company": "immuta",
+      "location": "Columbus, OH",
+      "url": "https://jobs.lever.co/immuta/3c4cb235-6138-4a50-add2-666a5216427e",
+      "clearance": false
+    }
+  ],
   "greenhouse:evolutioniq": [],
   "greenhouse:clevelandguardiansbops": [],
   "workday:globusmedical.wd5.myworkdayjobs.com": [
@@ -4092,6 +4091,13 @@
       "company": "monolithicpower",
       "location": "San Jose, CA",
       "url": "https://monolithicpower.wd12.myworkdayjobs.com/en-US/MPS_Careers/job/San-Jose-CA/Security-Analyst-Intern_R-982-1",
+      "clearance": false
+    },
+    {
+      "title": "iOS / iPadOS Engineering Intern",
+      "company": "monolithicpower",
+      "location": "San Jose - California",
+      "url": "https://monolithicpower.wd12.myworkdayjobs.com/en-US/MPS_Careers/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190",
       "clearance": false
     },
     {
@@ -4935,14 +4941,14 @@
       "title": "H.O.M.E Optimization Intern",
       "company": "CityofPhiladelphia",
       "location": "Philadelphia, PA, us",
-      "url": "https://jobs.smartrecruiters.com/CityofPhiladelphia/744000167492529",
+      "url": "https://jobs.smartrecruiters.com/CityofPhiladelphia/744000167721317",
       "clearance": false
     },
     {
       "title": "Planning and Development - Archival Intern",
       "company": "CityofPhiladelphia",
       "location": "Philadelphia, PA, us",
-      "url": "https://jobs.smartrecruiters.com/CityofPhiladelphia/744000166496125",
+      "url": "https://jobs.smartrecruiters.com/CityofPhiladelphia/744000167717939",
       "clearance": false
     }
   ],
@@ -5162,13 +5168,6 @@
   "lever:lcbcchurch": [],
   "ashby:shield": [
     {
-      "title": "Program Manager, Intern Experience",
-      "company": "shield",
-      "location": "Seattle, WA, US",
-      "url": "https://jobs.ashbyhq.com/shield/af061c1a-f291-4540-be30-2df5adc22cc5",
-      "clearance": true
-    },
-    {
       "title": "Summer 2027 - Software Engineer Intern",
       "company": "shield",
       "location": "San Diego, CA, US",
@@ -5285,7 +5284,6 @@
   "greenhouse:tobogganlabs": [],
   "greenhouse:schoolmint": [],
   "lever:matillion": [],
-  "greenhouse:nimblegravity": [],
   "greenhouse:clenera": [],
   "workable:luminance-1": [],
   "greenhouse:riversidenaturalfoodsltd": [],
@@ -6207,7 +6205,6 @@
   "ashby:numerixs-quant": [],
   "ashby:algo1": [],
   "ashby:vega": [],
-  "greenhouse:newtonresearch": [],
   "greenhouse:freestonecapitalmanagement": [],
   "ashby:output": [],
   "workday:axcelis.wd1.myworkdayjobs.com": [],
@@ -8963,5 +8960,15 @@
   "workday:velco.wd12.myworkdayjobs.com": [],
   "greenhouse:knowbe4": [],
   "ashby:anrok": [],
-  "ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": []
+  "ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": [],
+  "workable:waggoner-financial": [
+    {
+      "title": "Software Engineer Internship",
+      "company": "waggoner-financial",
+      "location": "Lansing, Michigan, United States",
+      "url": "https://apply.workable.com/j/FA0B644142",
+      "clearance": false
+    }
+  ],
+  "ashby:podium-automation": []
 }
