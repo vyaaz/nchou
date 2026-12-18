@@ -43,7 +43,6 @@
   "workday:applied.wd501.myworkdayjobs.com": [],
   "workday:diamondbackenergy.wd12.myworkdayjobs.com": [],
   "greenhouse:horizonsurgicalsystems": [],
-  "ashby:ether.fi": [],
   "workday:winlandfoods.wd1.myworkdayjobs.com": [],
   "lever:syntax": [],
   "workday:columbiasportswearcompany.wd5.myworkdayjobs.com": [],
@@ -317,7 +316,6 @@
   ],
   "workday:shell.wd3.myworkdayjobs.com": [],
   "ashby:ixianrobotics": [],
-  "lever:bisnow": [],
   "greenhouse:lexingtonmedical": [],
   "workday:ssctech.wd1.myworkdayjobs.com": [],
   "greenhouse:nimblerobotics": [],
@@ -675,7 +673,6 @@
   "workday:cccis.wd1.myworkdayjobs.com": [],
   "ashby:matterworks": [],
   "workday:interpublic.wd5.myworkdayjobs.com": [],
-  "workday:dollartree.wd5.myworkdayjobs.com": [],
   "workday:hyvee.wd1.myworkdayjobs.com": [],
   "greenhouse:altaresourcetechnologiesinc": [],
   "lever:brightmachines": [
@@ -4763,7 +4760,6 @@
   "lever:theodo": [],
   "workday:uottawa.wd3.myworkdayjobs.com": [],
   "greenhouse:efficientcomputer": [],
-  "workday:epicorsoftware.wd5.myworkdayjobs.com": [],
   "ashby:dailypay": [],
   "smartrecruiters:cityofmission": [],
   "ashby:parspec": [
@@ -5328,7 +5324,6 @@
   "lever:ravl_io": [],
   "lever:shyftlabs": [],
   "greenhouse:dunnhumby": [],
-  "greenhouse:rhombuspower": [],
   "greenhouse:censys": [],
   "workable:liberty-mutual-canada": [],
   "ashby:viggle": [],
@@ -5472,7 +5467,6 @@
   "workday:likewize.wd1.myworkdayjobs.com": [],
   "workday:rochester.wd5.myworkdayjobs.com": [],
   "ashby:f40d14d9-07f4-403d-802b-37453deccf0a": [],
-  "workday:corebridgefinancial.wd1.myworkdayjobs.com": [],
   "smartrecruiters:regdeskinc": [
     {
       "title": "Front End Developer Internship",
@@ -6128,7 +6122,6 @@
   "ashby:revel": [],
   "greenhouse:radixuniversity": [],
   "ashby:human-computer-lab": [],
-  "workday:goodwinprocter.wd5.myworkdayjobs.com": [],
   "workday:neiu.wd1.myworkdayjobs.com": [],
   "greenhouse:horizonindustrieslimited": [],
   "greenhouse:aegworldwide": [],
@@ -6498,7 +6491,6 @@
     }
   ],
   "lever:mytos": [],
-  "lever:npowermedicine": [],
   "workday:mcw.wd503.myworkdayjobs.com": [],
   "lever:salvohealth": [],
   "workday:smucker.wd5.myworkdayjobs.com": [
@@ -7664,15 +7656,7 @@
   "workable:ecliptic-enterprises-corporation": [],
   "greenhouse:familyoffice": [],
   "ashby:valon": [],
-  "greenhouse:dlrgroup": [
-    {
-      "title": "Audiovisual Systems Design Intern | Summer 2027",
-      "company": "dlrgroup",
-      "location": "Cleveland, Ohio, United States; Los Angeles, California, United States; Seattle, Washington, United States",
-      "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441252008",
-      "clearance": false
-    }
-  ],
+  "greenhouse:dlrgroup": [],
   "ashby:bild-ai": [
     {
       "title": "AI/SWE Intern",
@@ -7974,13 +7958,6 @@
     }
   ],
   "greenhouse:ecjobb": [
-    {
-      "title": "Data Platform Engineer Intern",
-      "company": "ecjobb",
-      "location": "Boston, Massachusetts, United States",
-      "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230750",
-      "clearance": false
-    },
     {
       "title": "Software Development Engineer Intern",
       "company": "ecjobb",
@@ -8997,5 +8974,16 @@
       "clearance": false
     }
   ],
-  "workday:ordnancesurvey.wd3.myworkdayjobs.com": []
+  "workday:ordnancesurvey.wd3.myworkdayjobs.com": [],
+  "workday:veteransunited.wd1.myworkdayjobs.com": [],
+  "workday:lifefitness.wd1.myworkdayjobs.com": [],
+  "workable:evolv-technology": [
+    {
+      "title": "Front-End Software Engineering Intern (Summer 27')",
+      "company": "evolv-technology",
+      "location": "Waltham, Massachusetts, United States",
+      "url": "https://apply.workable.com/j/164E81E772",
+      "clearance": false
+    }
+  ]
 }
