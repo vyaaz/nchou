@@ -532,15 +532,7 @@
   "workday:maritz.wd1.myworkdayjobs.com": [],
   "greenhouse:cadwell": [],
   "smartrecruiters:nielseniq": [],
-  "ashby:teamworks": [
-    {
-      "title": "Product Management MBA Intern",
-      "company": "teamworks",
-      "location": "United States",
-      "url": "https://jobs.ashbyhq.com/teamworks/13cc2066-5dfe-45ec-8064-3d7a20d9fc06",
-      "clearance": true
-    }
-  ],
+  "ashby:teamworks": [],
   "greenhouse:legendcareers": [
     {
       "title": "Data Science, Omics Intern",
@@ -638,7 +630,15 @@
   "greenhouse:leolabsinc": [],
   "ashby:mintlify": [],
   "ashby:neko-health": [],
-  "workday:spscommerce.wd108.myworkdayjobs.com": [],
+  "workday:spscommerce.wd108.myworkdayjobs.com": [
+    {
+      "title": "Software Engineer Intern",
+      "company": "spscommerce",
+      "location": "US MN Minneapolis Office",
+      "url": "https://spscommerce.wd108.myworkdayjobs.com/en-US/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621",
+      "clearance": false
+    }
+  ],
   "workday:hpinc.wd5.myworkdayjobs.com": [],
   "smartrecruiters:alto-shaam": [],
   "greenhouse:fairlife": [],
@@ -1072,7 +1072,7 @@
     {
       "title": "Embedded Software Engineering Intern - Summer",
       "company": "fab2",
-      "location": "Austin",
+      "location": "San Francisco Office",
       "url": "https://jobs.ashbyhq.com/Fab2/15020e6e-be1c-4455-95a3-aa798474cec4",
       "clearance": false
     },
@@ -1318,15 +1318,7 @@
   "ashby:logiqal": [],
   "ashby:dmodel": [],
   "ashby:clasp": [],
-  "smartrecruiters:abbvie": [
-    {
-      "title": "2027 Biologics Analytical Research & Development Intern",
-      "company": "AbbVie",
-      "location": "North Chicago, IL, us",
-      "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017490836",
-      "clearance": false
-    }
-  ],
+  "smartrecruiters:abbvie": [],
   "ashby:simile": [],
   "greenhouse:fartherfinance": [],
   "ashby:kayak": [],
@@ -2475,7 +2467,6 @@
     }
   ],
   "workday:standoutforgood.wd12.myworkdayjobs.com": [],
-  "greenhouse:groupon": [],
   "workday:brownhealth.wd12.myworkdayjobs.com": [],
   "workday:arienscompany.wd5.myworkdayjobs.com": [],
   "lever:colibrigroup": [],
@@ -8969,5 +8960,7 @@
       "clearance": false
     }
   ],
-  "ashby:podium-automation": []
+  "ashby:podium-automation": [],
+  "workable:commonai": [],
+  "ashby:ria-money-transfer": []
 }
