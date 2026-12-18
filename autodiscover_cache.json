@@ -2919,7 +2919,15 @@
   "workday:morganlewis.wd5.myworkdayjobs.com": [],
   "workable:drug-hunter": [],
   "workday:madixinc.wd12.myworkdayjobs.com": [],
-  "smartrecruiters:redbull": [],
+  "smartrecruiters:redbull": [
+    {
+      "title": "Internship AI Product Engineering",
+      "company": "RedBull",
+      "location": "Elsbethen, Salzburg, at",
+      "url": "https://jobs.smartrecruiters.com/RedBull/744000167848300",
+      "clearance": false
+    }
+  ],
   "workday:alkegen.wd5.myworkdayjobs.com": [],
   "greenhouse:offerup": [],
   "greenhouse:laskoproducts": [],
@@ -3851,15 +3859,6 @@
   "workable:western-magnetics": [],
   "ashby:nubank": [],
   "workday:wasatchproperty.wd1.myworkdayjobs.com": [],
-  "lever:immuta": [
-    {
-      "title": "Platform & Site Reliability Engineering Internship - Summer 2027",
-      "company": "immuta",
-      "location": "Columbus, OH",
-      "url": "https://jobs.lever.co/immuta/3c4cb235-6138-4a50-add2-666a5216427e",
-      "clearance": false
-    }
-  ],
   "greenhouse:evolutioniq": [],
   "greenhouse:clevelandguardiansbops": [],
   "workday:globusmedical.wd5.myworkdayjobs.com": [
@@ -3925,15 +3924,7 @@
     }
   ],
   "workday:rxo.wd501.myworkdayjobs.com": [],
-  "greenhouse:quantiq": [
-    {
-      "title": "Software Developer Internship (Summer 2027)",
-      "company": "quantiq",
-      "location": "Austin, TX",
-      "url": "https://job-boards.greenhouse.io/quantiq/jobs/4287936009",
-      "clearance": false
-    }
-  ],
+  "greenhouse:quantiq": [],
   "greenhouse:nexla": [],
   "greenhouse:acuitymd": [],
   "ashby:odys-aviation": [
@@ -5162,6 +5153,13 @@
       "company": "shield",
       "location": "San Diego, CA, US",
       "url": "https://jobs.ashbyhq.com/shield/db04c516-d21a-449c-8bfd-1cf830eafb5a",
+      "clearance": false
+    },
+    {
+      "title": "2027 Summer Intern - Supplier Development Engineer - 6463",
+      "company": "shield",
+      "location": "Dallas, TX, US",
+      "url": "https://jobs.ashbyhq.com/shield/463966b6-fd51-47ef-b9b1-cb53c47cc275",
       "clearance": false
     },
     {
@@ -8660,7 +8658,6 @@
   "lever:momsmeals": [],
   "ashby:dandy": [],
   "ashby:absci": [],
-  "ashby:npx": [],
   "greenhouse:gusto": [],
   "greenhouse:quantumspacellc": [],
   "greenhouse:geniussports": [],
@@ -8962,5 +8959,43 @@
   ],
   "ashby:podium-automation": [],
   "workable:commonai": [],
-  "ashby:ria-money-transfer": []
+  "ashby:ria-money-transfer": [],
+  "workday:crowe.wd12.myworkdayjobs.com": [
+    {
+      "title": "AI Engineering Intern",
+      "company": "crowe",
+      "location": "Chicago IL USA",
+      "url": "https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/Chicago-IL-USA/AI-Engineering-Intern_R-51782",
+      "clearance": false
+    },
+    {
+      "title": "Accounting Advisory Intern",
+      "company": "crowe",
+      "location": "3 Locations",
+      "url": "https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/Chicago-IL-USA/Accounting-Advisory-Intern_R-71000",
+      "clearance": false
+    },
+    {
+      "title": "MSFT AI Business Solutions Implementation Intern",
+      "company": "crowe",
+      "location": "4 Locations",
+      "url": "https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/Chicago-IL-USA/D365-ERP-Implementation-Intern_R-71037",
+      "clearance": false
+    },
+    {
+      "title": "Data Analytics Developer Intern",
+      "company": "crowe",
+      "location": "Chicago IL USA",
+      "url": "https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/Chicago-IL-USA/Data-Analytics-Developer-Intern_R-71041",
+      "clearance": false
+    },
+    {
+      "title": "Machine Learning Intern",
+      "company": "crowe",
+      "location": "36 Locations",
+      "url": "https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/Chicago-IL-USA/Machine-Learning-Intern_R-71005",
+      "clearance": false
+    }
+  ],
+  "workday:ordnancesurvey.wd3.myworkdayjobs.com": []
 }
