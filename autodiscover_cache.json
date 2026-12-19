@@ -2768,7 +2768,6 @@
     }
   ],
   "lever:catalist": [],
-  "greenhouse:catapultsports": [],
   "greenhouse:pagerduty": [],
   "greenhouse:usconec": [],
   "workday:ghr.wd1.myworkdayjobs.com": [],
@@ -5221,7 +5220,15 @@
   "workable:genetec-inc": [],
   "smartrecruiters:circlelogistics1": [],
   "greenhouse:racapitalmanagementllc": [],
-  "workday:megger.wd3.myworkdayjobs.com": [],
+  "workday:megger.wd3.myworkdayjobs.com": [
+    {
+      "title": "Product Manager Intern",
+      "company": "megger",
+      "location": "Dallas, United States",
+      "url": "https://megger.wd3.myworkdayjobs.com/en-US/MeggerCareers/job/Dallas-United-States/Product-Manager-Intern_JR100870",
+      "clearance": false
+    }
+  ],
   "smartrecruiters:pureintegration": [],
   "ashby:xero": [],
   "ashby:longitudelabs": [],
@@ -5275,7 +5282,15 @@
   "workday:resolvetech.wd1.myworkdayjobs.com": [],
   "smartrecruiters:qanalystsllc2": [],
   "ashby:mossrobotics": [],
-  "ashby:pika": [],
+  "ashby:pika": [
+    {
+      "title": "Growth Analytics Intern, Applied AI",
+      "company": "pika",
+      "location": "Palo Alto HQ",
+      "url": "https://jobs.ashbyhq.com/pika/07a2b29b-2b3e-49ab-8faf-83a63b796153",
+      "clearance": false
+    }
+  ],
   "workday:amn.wd1.myworkdayjobs.com": [],
   "greenhouse:gingerlabsinc": [],
   "ashby:sieve": [],
@@ -5657,15 +5672,15 @@
     {
       "title": "Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern",
       "company": "celonis",
-      "location": "New York, US, New York",
-      "url": "https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003",
+      "location": "Raleigh, US, North Carolina",
+      "url": "https://job-boards.greenhouse.io/celonis/jobs/8198760003?gh_jid=8198760003",
       "clearance": false
     },
     {
       "title": "Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern",
       "company": "celonis",
-      "location": "Raleigh, US, North Carolina",
-      "url": "https://job-boards.greenhouse.io/celonis/jobs/8198760003?gh_jid=8198760003",
+      "location": "New York, US, New York",
+      "url": "https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003",
       "clearance": false
     }
   ],
@@ -5988,15 +6003,7 @@
   "greenhouse:nyisointernships": [],
   "ashby:graymatter-robotics": [],
   "greenhouse:athinkingape": [],
-  "smartrecruiters:turnertownsend": [
-    {
-      "title": "Advisory Co-op/Intern",
-      "company": "TurnerTownsend",
-      "location": "Toronto, Canada, ca",
-      "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167519609",
-      "clearance": false
-    }
-  ],
+  "smartrecruiters:turnertownsend": [],
   "workday:namsa.wd5.myworkdayjobs.com": [],
   "ashby:northslope-technologies": [],
   "smartrecruiters:ubisoft2": [],
@@ -6196,6 +6203,13 @@
   "workday:gladstone.wd503.myworkdayjobs.com": [],
   "workday:wgl.wd5.myworkdayjobs.com": [],
   "greenhouse:lucidmotors": [
+    {
+      "title": "AME Intern - Tech Developmnent",
+      "company": "lucidmotors",
+      "location": "Phoenix, AZ",
+      "url": "https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007",
+      "clearance": false
+    },
     {
       "title": "Intern, AI Strategy and Governance, Summer 2027",
       "company": "lucidmotors",
@@ -6593,15 +6607,7 @@
   "ashby:generate": [],
   "workable:cogna": [],
   "workday:allina.wd5.myworkdayjobs.com": [],
-  "ashby:clera": [
-    {
-      "title": "Product Engineer Intern, Mobile",
-      "company": "clera",
-      "location": "United States",
-      "url": "https://jobs.ashbyhq.com/Clera/29296ec4-3893-49b5-890f-1b774fa0b4b6",
-      "clearance": false
-    }
-  ],
+  "ashby:clera": [],
   "lever:evr": [
     {
       "title": "May 2027 Geographic Information Systems (GIS) Co-op",
@@ -6698,15 +6704,7 @@
   "workday:capri.wd1.myworkdayjobs.com": [],
   "greenhouse:sironamedical": [],
   "greenhouse:goldenpetbrands": [],
-  "greenhouse:arcboatcompany": [
-    {
-      "title": "Vehicle Controls Engineering Intern",
-      "company": "arcboatcompany",
-      "location": "Torrance, CA",
-      "url": "https://job-boards.greenhouse.io/arcboatcompany/jobs/5442902008",
-      "clearance": false
-    }
-  ],
+  "greenhouse:arcboatcompany": [],
   "ashby:packz": [],
   "ashby:uniswap": [],
   "greenhouse:skhynixamerica": [],
@@ -6871,14 +6869,14 @@
       "title": "FRISCO - Land Development, Internship",
       "company": "bgeinccampus",
       "location": "2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034",
-      "url": "https://job-boards.greenhouse.io/bgeinccampus/jobs/5397044008",
+      "url": "https://job-boards.greenhouse.io/bgeinccampus/jobs/5515492008",
       "clearance": false
     },
     {
       "title": "FRISCO - Land/Site Development, Internship",
       "company": "bgeinccampus",
       "location": "2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034",
-      "url": "https://job-boards.greenhouse.io/bgeinccampus/jobs/5367796008",
+      "url": "https://job-boards.greenhouse.io/bgeinccampus/jobs/5515547008",
       "clearance": false
     },
     {
@@ -7110,13 +7108,6 @@
       "location": "Eindhoven, NB, nl",
       "url": "https://jobs.smartrecruiters.com/Keenfinity/744000163626266",
       "clearance": false
-    },
-    {
-      "title": "Software Engineering Intern",
-      "company": "Keenfinity",
-      "location": "Lincoln, NE, us",
-      "url": "https://jobs.smartrecruiters.com/Keenfinity/744000152241469",
-      "clearance": false
     }
   ],
   "ashby:overviewenergy": [],
@@ -7346,15 +7337,7 @@
   "greenhouse:clinicalarchitecture": [],
   "ashby:liquid-ai": [],
   "workday:intelogix.wd108.myworkdayjobs.com": [],
-  "greenhouse:nasdaq": [
-    {
-      "title": "Business Analyst Intern - 2027 Summer Internship",
-      "company": "nasdaq",
-      "location": "Atlanta",
-      "url": "https://job-boards.greenhouse.io/nasdaq/jobs/4536640009",
-      "clearance": false
-    }
-  ],
+  "greenhouse:nasdaq": [],
   "ashby:walrusfi": [],
   "lever:hive": [],
   "workday:sonyglobal.wd1.myworkdayjobs.com": [
@@ -8580,15 +8563,7 @@
   "greenhouse:gemini": [],
   "workday:vantiva.wd103.myworkdayjobs.com": [],
   "ashby:basecamp-research": [],
-  "ashby:patreon": [
-    {
-      "title": "Product Design Intern - Summer 2027",
-      "company": "patreon",
-      "location": "New York",
-      "url": "https://jobs.ashbyhq.com/patreon/b492a008-4218-4ec8-91dc-0fb512027849",
-      "clearance": false
-    }
-  ],
+  "ashby:patreon": [],
   "greenhouse:ncinoinc": [],
   "greenhouse:redapt": [],
   "lever:emersoncollective": [
@@ -8985,5 +8960,72 @@
       "url": "https://apply.workable.com/j/164E81E772",
       "clearance": false
     }
-  ]
+  ],
+  "workable:flo-addenergie": [],
+  "greenhouse:btig27": [],
+  "greenhouse:axios": [],
+  "workable:burford-capital": [],
+  "workable:infleqtion": [
+    {
+      "title": "Summer 2027 Embedded Systems Intern - Distributed Online Decoders",
+      "company": "infleqtion",
+      "location": "Louisville, Colorado, United States",
+      "url": "https://apply.workable.com/j/27D1E1EC6A",
+      "clearance": false
+    },
+    {
+      "title": "Summer 2027 Embedded Systems Intern - Hardware Acceleration for QEC",
+      "company": "infleqtion",
+      "location": "Louisville, Colorado, United States",
+      "url": "https://apply.workable.com/j/588EF5FDD7",
+      "clearance": false
+    },
+    {
+      "title": "Summer 2027 Embedded Systems Intern - Time-Sensitive Networks",
+      "company": "infleqtion",
+      "location": "Louisville, Colorado, United States",
+      "url": "https://apply.workable.com/j/08C5925B21",
+      "clearance": false
+    },
+    {
+      "title": "Summer 2027 Software Engineering Intern",
+      "company": "infleqtion",
+      "location": "Boulder, Colorado, United States",
+      "url": "https://apply.workable.com/j/C9C9A6A200",
+      "clearance": false
+    }
+  ],
+  "greenhouse:sezzle": [
+    {
+      "title": "Product Manager Intern, ShopX(Rewards)",
+      "company": "sezzle",
+      "location": "Colombia, Remote",
+      "url": "https://job-boards.greenhouse.io/sezzle/jobs/8044470003",
+      "clearance": false
+    },
+    {
+      "title": "Product Manager Intern, ShopX(Rewards)",
+      "company": "sezzle",
+      "location": "Peru",
+      "url": "https://job-boards.greenhouse.io/sezzle/jobs/8044473003",
+      "clearance": false
+    },
+    {
+      "title": "Software Engineer Intern ",
+      "company": "sezzle",
+      "location": "Peru",
+      "url": "https://job-boards.greenhouse.io/sezzle/jobs/7906408003",
+      "clearance": false
+    },
+    {
+      "title": "Software Engineer Intern ",
+      "company": "sezzle",
+      "location": "Colombia, Remote",
+      "url": "https://job-boards.greenhouse.io/sezzle/jobs/6233081003",
+      "clearance": false
+    }
+  ],
+  "ashby:hedge": [],
+  "smartrecruiters:veolia": [],
+  "ashby:phoebe-work": []
 }
