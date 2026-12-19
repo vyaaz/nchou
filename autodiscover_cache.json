@@ -3668,14 +3668,14 @@
       "title": "FRISCO - Land Development, Internship",
       "company": "bgeinc",
       "location": "2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034",
-      "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5397045008",
+      "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5515493008",
       "clearance": false
     },
     {
       "title": "FRISCO - Land/Site Development, Internship",
       "company": "bgeinc",
       "location": "2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034",
-      "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5367795008",
+      "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5515546008",
       "clearance": false
     },
     {
@@ -3954,15 +3954,7 @@
   ],
   "greenhouse:acog": [],
   "ashby:clasp-group": [],
-  "ashby:phonic": [
-    {
-      "title": "Machine Learning Research Intern 2027",
-      "company": "phonic",
-      "location": "San Francisco",
-      "url": "https://jobs.ashbyhq.com/phonic/a6c8c3d2-250a-4c2f-8a20-e4667ca38e41",
-      "clearance": false
-    }
-  ],
+  "ashby:phonic": [],
   "ashby:centerfield": [],
   "ashby:flowengineering": [],
   "greenhouse:sonypicturesimageworks": [],
@@ -4820,6 +4812,13 @@
       "location": "Mountain View",
       "url": "https://jobs.ashbyhq.com/opusclip/501d374d-7d4f-4889-bc53-0a1fd16253ea",
       "clearance": false
+    },
+    {
+      "title": "Product Manager Intern",
+      "company": "opusclip",
+      "location": "Mountain View",
+      "url": "https://jobs.ashbyhq.com/opusclip/26ae2e7c-2a11-453f-a661-96431051a939",
+      "clearance": false
     }
   ],
   "workday:newschool.wd1.myworkdayjobs.com": [],
@@ -5115,22 +5114,6 @@
   "smartrecruiters:mcwaneinc": [],
   "workday:veralto.wd1.myworkdayjobs.com": [],
   "ashby:madhive": [],
-  "workday:bostondynamics.wd1.myworkdayjobs.com": [
-    {
-      "title": "Systems Test Engineer - Co-Op",
-      "company": "bostondynamics",
-      "location": "Waltham Office (POST)",
-      "url": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Systems-Test-Engineer---Co-Op_R3312",
-      "clearance": false
-    },
-    {
-      "title": "Technical Program Manager Co-Op",
-      "company": "bostondynamics",
-      "location": "Waltham Office (POST)",
-      "url": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Technical-Program-Manager-Co-Op_R3331",
-      "clearance": false
-    }
-  ],
   "workday:foresters.wd3.myworkdayjobs.com": [],
   "greenhouse:greenhouse": [],
   "greenhouse:testlio": [],
@@ -5808,22 +5791,6 @@
     }
   ],
   "workable:tecsa": [],
-  "workday:moog.wd5.myworkdayjobs.com": [
-    {
-      "title": "Intern Engineering, Product Engineering",
-      "company": "moog",
-      "location": "Blacksburg, VA",
-      "url": "https://moog.wd5.myworkdayjobs.com/en-US/moog_external_career_site/job/Blacksburg-VA/Intern-Engineering--Product-Engineering_R-26-21312",
-      "clearance": false
-    },
-    {
-      "title": "Intern, Systems Engineering",
-      "company": "moog",
-      "location": "Buffalo, NY",
-      "url": "https://moog.wd5.myworkdayjobs.com/en-US/moog_external_career_site/job/Buffalo-NY/Intern--Systems-Engineering_R-26-20920",
-      "clearance": false
-    }
-  ],
   "workable:rovex-technologies-corporation": [],
   "greenhouse:alphafmcroles": [],
   "workday:cornell.wd1.myworkdayjobs.com": [],
@@ -6418,7 +6385,6 @@
   ],
   "workday:tysonfoods.wd5.myworkdayjobs.com": [],
   "workable:helical": [],
-  "workday:umusic.wd5.myworkdayjobs.com": [],
   "smartrecruiters:accenturefederalservices": [],
   "lever:pentagrp": [],
   "greenhouse:butternutbox": [],
@@ -8032,7 +7998,22 @@
   "workday:centier.wd501.myworkdayjobs.com": [],
   "workable:phoenix-software": [],
   "greenhouse:dymonasiacapitalsingaporepteltd": [],
-  "greenhouse:southernpovertylawcenter": [],
+  "greenhouse:southernpovertylawcenter": [
+    {
+      "title": "Intern, Development - Digital Fundraising (Summer 2027)",
+      "company": "southernpovertylawcenter",
+      "location": "Atlanta, GA; Jackson, MS; New Orleans, LA; Miami, FL; Montgomery, AL; Washington, D.C.",
+      "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8993380002",
+      "clearance": false
+    },
+    {
+      "title": "Intern, Development - Major Gifts and Institutional Giving (Summer 2027)",
+      "company": "southernpovertylawcenter",
+      "location": "Atlanta, GA; Jackson, MS; New Orleans, LA; Miami, FL; Montgomery, AL; Washington, D.C.",
+      "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8993279002",
+      "clearance": false
+    }
+  ],
   "greenhouse:earlycareers-px": [
     {
       "title": "Simulation Engineer Intern - Casting Specialist - Summer 2027",
@@ -8350,7 +8331,6 @@
       "clearance": false
     }
   ],
-  "greenhouse:ambiqmicroinc": [],
   "workday:groundswell.wd12.myworkdayjobs.com": [],
   "ashby:code-metal": [],
   "workday:nutrabolt.wd108.myworkdayjobs.com": [],
@@ -8915,7 +8895,6 @@
   "lever:magnetforensics": [],
   "greenhouse:engelhart": [],
   "greenhouse:globalizationpartners": [],
-  "workable:celsius": [],
   "workday:velco.wd12.myworkdayjobs.com": [],
   "greenhouse:knowbe4": [],
   "ashby:anrok": [],
@@ -8972,15 +8951,6 @@
   "workday:ordnancesurvey.wd3.myworkdayjobs.com": [],
   "workday:veteransunited.wd1.myworkdayjobs.com": [],
   "workday:lifefitness.wd1.myworkdayjobs.com": [],
-  "workable:evolv-technology": [
-    {
-      "title": "Front-End Software Engineering Intern (Summer 27')",
-      "company": "evolv-technology",
-      "location": "Waltham, Massachusetts, United States",
-      "url": "https://apply.workable.com/j/164E81E772",
-      "clearance": false
-    }
-  ],
   "workable:flo-addenergie": [],
   "greenhouse:btig27": [],
   "greenhouse:axios": [],
@@ -9047,5 +9017,11 @@
   ],
   "ashby:hedge": [],
   "smartrecruiters:veolia": [],
-  "ashby:phoebe-work": []
+  "ashby:phoebe-work": [],
+  "ashby:freetrade": [],
+  "greenhouse:densityai": [],
+  "smartrecruiters:acumatica": [],
+  "ashby:redwoodresearch": [],
+  "lever:sonatype": [],
+  "smartrecruiters:apexcleanenergy": []
 }
