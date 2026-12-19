@@ -5439,7 +5439,6 @@
   "workable:node": [],
   "greenhouse:attentionarc": [],
   "greenhouse:ncinoearlytalent": [],
-  "workday:nphosting.wd5.myworkdayjobs.com": [],
   "workday:aspendental.wd1.myworkdayjobs.com": [],
   "smartrecruiters:dexterra": [],
   "ashby:roadrunner": [],
@@ -6260,10 +6259,31 @@
   "workday:knitwellgroup.wd1.myworkdayjobs.com": [],
   "workday:marmon.wd501.myworkdayjobs.com": [
     {
-      "title": "Finance Systems & Accounts Payable Automation Intern",
+      "title": "HR Intern (Learning & Development)",
       "company": "marmon",
-      "location": "Saddle Brook, NJ",
-      "url": "https://marmon.wd501.myworkdayjobs.com/en-US/Marmon_Careers/job/Saddle-Brook-NJ/Finance-Systems---Accounts-Payable-Automation-Intern_JR0000047372",
+      "location": "Hartselle, AL",
+      "url": "https://marmon.wd501.myworkdayjobs.com/en-US/Marmon_Careers/job/Hartselle-AL/HR-Intern--Learning---Development-_JR0000047376-2",
+      "clearance": false
+    },
+    {
+      "title": "ERP Data Reporting Intern",
+      "company": "marmon",
+      "location": "Chicago, IL",
+      "url": "https://marmon.wd501.myworkdayjobs.com/en-US/Marmon_Careers/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462-1",
+      "clearance": false
+    },
+    {
+      "title": "AI Development Intern, Data Services Intern",
+      "company": "marmon",
+      "location": "Chicago, IL",
+      "url": "https://marmon.wd501.myworkdayjobs.com/en-US/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1",
+      "clearance": false
+    },
+    {
+      "title": "Business Analyst Intern",
+      "company": "marmon",
+      "location": "Chicago, IL",
+      "url": "https://marmon.wd501.myworkdayjobs.com/en-US/Marmon_Careers/job/Chicago-IL/Business-Analyst-Intern_JR0000047446-1",
       "clearance": false
     }
   ],
