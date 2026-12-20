@@ -3357,7 +3357,6 @@
   "smartrecruiters:hardindesign": [],
   "workday:archgroup.wd1.myworkdayjobs.com": [],
   "ashby:sandboxaq": [],
-  "greenhouse:neptunenorth": [],
   "smartrecruiters:info-ways": [],
   "ashby:haydenai": [],
   "ashby:certa": [],
@@ -6473,7 +6472,6 @@
   ],
   "ashby:adaption": [],
   "workday:realtyincome.wd108.myworkdayjobs.com": [],
-  "workday:memorialhealthcare.wd1.myworkdayjobs.com": [],
   "workday:encova.wd1.myworkdayjobs.com": [],
   "ashby:n8n": [],
   "ashby:happyrobot.ai": [
@@ -6562,7 +6560,15 @@
   "ashby:generate": [],
   "workable:cogna": [],
   "workday:allina.wd5.myworkdayjobs.com": [],
-  "ashby:clera": [],
+  "ashby:clera": [
+    {
+      "title": "Product Engineer Intern, Mobile",
+      "company": "clera",
+      "location": "United States",
+      "url": "https://jobs.ashbyhq.com/Clera/75aac028-a5c2-4947-bf89-65da8818b96f",
+      "clearance": false
+    }
+  ],
   "lever:evr": [
     {
       "title": "May 2027 Geographic Information Systems (GIS) Co-op",
@@ -8993,5 +8999,22 @@
   "lever:sonatype": [],
   "smartrecruiters:apexcleanenergy": [],
   "ashby:parambil": [],
-  "workday:kyndryl.wd5.myworkdayjobs.com": []
+  "workday:kyndryl.wd5.myworkdayjobs.com": [],
+  "workday:radiosystemscorporation.wd501.myworkdayjobs.com": [],
+  "lever:cesiumastro": [
+    {
+      "title": "Summer 2027 - Systems Engineering Internship",
+      "company": "CesiumAstro",
+      "location": "Westminster, CO",
+      "url": "https://jobs.lever.co/CesiumAstro/a3b0f097-9d62-4a67-9800-de5dfe416da2",
+      "clearance": true
+    },
+    {
+      "title": "Summer 2027 - Systems Engineering Internship",
+      "company": "CesiumAstro",
+      "location": "El Segundo, CA",
+      "url": "https://jobs.lever.co/CesiumAstro/ecb287e0-376b-49fd-baef-fe08c0c0234c",
+      "clearance": true
+    }
+  ]
 }
