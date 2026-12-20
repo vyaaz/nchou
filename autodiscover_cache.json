@@ -3372,22 +3372,7 @@
   "workday:mimecast.wd5.myworkdayjobs.com": [],
   "workable:connectprep": [],
   "workable:luxium-solutions-llc": [],
-  "workday:fenwick.wd1.myworkdayjobs.com": [
-    {
-      "title": "AI Enablement Intern",
-      "company": "fenwick",
-      "location": "7 Locations",
-      "url": "https://fenwick.wd1.myworkdayjobs.com/en-US/Fenwick_External_Careers/job/Silicon-Valley/AI-Enablement-Intern_R2987-1",
-      "clearance": false
-    },
-    {
-      "title": "Forward Deployed Operations Intern",
-      "company": "fenwick",
-      "location": "7 Locations",
-      "url": "https://fenwick.wd1.myworkdayjobs.com/en-US/Fenwick_External_Careers/job/Silicon-Valley/Forward-Deployed-Operations-Intern_R2964",
-      "clearance": false
-    }
-  ],
+  "workday:fenwick.wd1.myworkdayjobs.com": [],
   "smartrecruiters:blend360": [],
   "ashby:luminai": [],
   "workable:financeit": [],
@@ -9014,5 +8999,7 @@
   "smartrecruiters:acumatica": [],
   "ashby:redwoodresearch": [],
   "lever:sonatype": [],
-  "smartrecruiters:apexcleanenergy": []
+  "smartrecruiters:apexcleanenergy": [],
+  "ashby:parambil": [],
+  "workday:kyndryl.wd5.myworkdayjobs.com": []
 }
