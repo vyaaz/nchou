@@ -3382,15 +3382,7 @@
   "workday:stevens.wd5.myworkdayjobs.com": [],
   "greenhouse:ridgeline": [],
   "greenhouse:drweng": [],
-  "workday:bankeasy.wd5.myworkdayjobs.com": [
-    {
-      "title": "Software Development Intern",
-      "company": "bankeasy",
-      "location": "2 Locations",
-      "url": "https://bankeasy.wd5.myworkdayjobs.com/en-US/bank-easy-job-openings/job/Sioux-Falls-SD-I-229/Software-Development-Intern_R-100829",
-      "clearance": false
-    }
-  ],
+  "workday:bankeasy.wd5.myworkdayjobs.com": [],
   "greenhouse:dhpace": [],
   "ashby:melius": [],
   "ashby:maigrate": [],
