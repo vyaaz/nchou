@@ -4040,7 +4040,7 @@
     "url": "https://job-boards.greenhouse.io/astranis/jobs/4705214006"
   },
   "https://job-boards.greenhouse.io/astranis/jobs/4705610006": {
-    "title": "Software Engineer Enterprise Systems Intern - Summer 2027",
+    "title": "Software Engineer - Enterprise Systems Intern - Summer 2027",
     "url": "https://job-boards.greenhouse.io/astranis/jobs/4705610006"
   },
   "https://job-boards.greenhouse.io/walleyecapital-external-students/jobs/4676334006": {
@@ -32205,7 +32205,7 @@
   },
   "https://jobs.smartrecruiters.com/solidigm/744000164417609": {
     "title": "AI Software Engineer Intern",
-    "url": "https://jobs.smartrecruiters.com/solidigm/744000164417609"
+    "url": "https://jobs.smartrecruiters.com/Solidigm/744000164417609"
   },
   "https://job-boards.greenhouse.io/gusto/jobs/8415853": {
     "title": "Software Engineer Internship - Summer 2027",
@@ -32773,7 +32773,7 @@
   },
   "https://jobs.smartrecruiters.com/solidigm/744000164604549": {
     "title": "Global Intern Program Manager",
-    "url": "https://jobs.smartrecruiters.com/solidigm/744000164604549"
+    "url": "https://jobs.smartrecruiters.com/Solidigm/744000164604549"
   },
   "https://jobs.smartrecruiters.com/egisgroup/744000164501230": {
     "title": "Internship / AI & Automation Engineer – Innovation F/M",
@@ -33237,7 +33237,7 @@
   },
   "https://jobs.smartrecruiters.com/solidigm/744000165085689": {
     "title": "AI Software Engineer Intern",
-    "url": "https://jobs.smartrecruiters.com/solidigm/744000165085689"
+    "url": "https://jobs.smartrecruiters.com/Solidigm/744000165085689"
   },
   "https://spacedynamicslaboratory.applytojob.com/apply/12ad71yaj9/applied-scientific-ai-machine-learning-internship": {
     "title": "Applied Scientific AI and Machine Learning Intern",
@@ -35616,8 +35616,8 @@
     "url": "https://www.hertzfoundation.org/the-fellowship/"
   },
   "https://go.vansh.nyc/1zt": {
-    "title": "Software Development Intern",
-    "url": "https://go.vansh.nyc/1Zt"
+    "title": "Applied Scientist Intern",
+    "url": "https://go.vansh.nyc/1ZT"
   },
   "https://go.vansh.nyc/1zy": {
     "title": "Data Engineer Intern, Operations Engineering",
@@ -37946,5 +37946,57 @@
   "https://fireflyspace.wd115.myworkdayjobs.com/en-us/firefly/job/cedar-park-tx/internship---guidance--navigation----controls--gnc----summer-2027_jr100492": {
     "title": "Internship - Guidance, Navigation, & Controls (GNC) - Summer 2027",
     "url": "https://fireflyspace.wd115.myworkdayjobs.com/en-US/firefly/job/Cedar-Park-TX/Internship---Guidance--Navigation----Controls--GNC----Summer-2027_JR100492"
+  },
+  "https://go.vansh.nyc/26d": {
+    "title": "Data Science Intern",
+    "url": "https://go.vansh.nyc/26D"
+  },
+  "https://go.vansh.nyc/26e": {
+    "title": "Engineer Intern, Infrastructure, Data Foundry",
+    "url": "https://go.vansh.nyc/26E"
+  },
+  "https://mmc.wd1.myworkdayjobs.com/en-us/mmc/job/phoenix---e-camelback/government-health-consulting-informatics-summer-intern---college-program-2027_r_362073": {
+    "title": "Government Health Consulting Informatics Intern - College Program",
+    "url": "https://mmc.wd1.myworkdayjobs.com/en-US/MMC/job/Phoenix---E-Camelback/Government-Health-Consulting-Informatics-Summer-Intern---College-Program-2027_R_362073"
+  },
+  "https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b/application?embed=true": {
+    "title": "Software Engineering Intern",
+    "url": "https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b/application?embed=true"
+  },
+  "https://mantech.avature.net/en_us/careers/jobdetail/66031": {
+    "title": "Computer Network Operations Developer Intern",
+    "url": "https://mantech.avature.net/en_US/careers/JobDetail/66031"
+  },
+  "https://mmc.wd1.myworkdayjobs.com/mmc/job/minneapolis---south-seventh/government-health-consulting-financial-summer-intern---college-program-2027_r_362071": {
+    "title": "Government Health Consulting Financial Intern",
+    "url": "https://mmc.wd1.myworkdayjobs.com/mmc/job/Minneapolis---South-Seventh/Government-Health-Consulting-Financial-Summer-Intern---College-Program-2027_R_362071"
+  },
+  "https://motional.com/open-positions/?gh_jid=8238599003#/8238599003": {
+    "title": "Engineer Intern - Infrastructure, Data Foundry",
+    "url": "https://motional.com/open-positions/?gh_jid=8238599003#/8238599003"
+  },
+  "https://motional.com/open-positions/?gh_jid=8238532003#/8238532003": {
+    "title": "Research Engineering Intern - Behaviors",
+    "url": "https://motional.com/open-positions/?gh_jid=8238532003#/8238532003"
+  },
+  "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006": {
+    "title": "Product Development Intern",
+    "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006"
+  },
+  "https://jobs.smartrecruiters.com/boschgroup/744000168250950": {
+    "title": "AI-Native Software Engineering Intern ",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168250950"
+  },
+  "https://jobs.smartrecruiters.com/boschgroup/744000168208732": {
+    "title": "Internship in Product Management and Digital Strategy",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168208732"
+  },
+  "https://jobs.smartrecruiters.com/boschgroup/744000168197530": {
+    "title": "Paid Internship in AI Application Team (f/m)",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168197530"
+  },
+  "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4766224005": {
+    "title": "Program Operations Intern, Global Security",
+    "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4766224005"
   }
 }

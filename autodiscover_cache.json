@@ -7038,10 +7038,17 @@
   ],
   "smartrecruiters:keenfinity": [
     {
-      "title": "Imaging Software Intern",
+      "title": "Software Engineering Intern",
       "company": "Keenfinity",
-      "location": "Eindhoven, NB, nl",
-      "url": "https://jobs.smartrecruiters.com/Keenfinity/744000163626266",
+      "location": "Lincoln, NE, us",
+      "url": "https://jobs.smartrecruiters.com/Keenfinity/744000152241469",
+      "clearance": false
+    },
+    {
+      "title": "Product Development Co-op",
+      "company": "Keenfinity",
+      "location": "Fairport, NY, us",
+      "url": "https://jobs.smartrecruiters.com/Keenfinity/744000151396749",
       "clearance": false
     }
   ],
@@ -7557,15 +7564,7 @@
   "smartrecruiters:sibyllineltd": [],
   "ashby:bree": [],
   "ashby:basis-research": [],
-  "greenhouse:attainpartners": [
-    {
-      "title": "Summer 2027 Consulting Intern",
-      "company": "attainpartners",
-      "location": "McLean, VA",
-      "url": "https://job-boards.greenhouse.io/attainpartners/jobs/5485402008",
-      "clearance": false
-    }
-  ],
+  "greenhouse:attainpartners": [],
   "ashby:solink": [],
   "smartrecruiters:cityofcampbellriver": [],
   "greenhouse:sofitechsolutions": [],
@@ -7605,6 +7604,13 @@
       "company": "thenewyorktimes",
       "location": "New York, NY",
       "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4765079005",
+      "clearance": false
+    },
+    {
+      "title": "Program Operations Intern, Global Security",
+      "company": "thenewyorktimes",
+      "location": "New York, NY",
+      "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4766224005",
       "clearance": false
     }
   ],
@@ -8696,34 +8702,6 @@
       "location": "Lexington, MA",
       "url": "https://takeda.wd502.myworkdayjobs.com/en-US/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Process-Data-Engineer-Intern_R0193752",
       "clearance": false
-    },
-    {
-      "title": "2027 U.S Summer Internship Program: Assay Development & High-Throughput Screening Intern",
-      "company": "takeda",
-      "location": "Boston, MA",
-      "url": "https://takeda.wd502.myworkdayjobs.com/en-US/external/job/Boston-MA/XMLNAME-2027-US-Summer-Internship-Program--Assay-Development---High-Throughput-Screening-Intern_R0193394",
-      "clearance": false
-    },
-    {
-      "title": "2027 Summer Internship Program: Quality Systems & Knowledge Management Intern (Cell Bank Center of Excellence)",
-      "company": "takeda",
-      "location": "USA - MA - Lexington - BIO OPS",
-      "url": "https://takeda.wd502.myworkdayjobs.com/en-US/external/job/USA---MA---Lexington---BIO-OPS/XMLNAME-2027-Summer-Internship-Program--Quality-Systems---Knowledge-Management-Intern--Cell-Bank-Center-of-Excellence-_R0193733",
-      "clearance": false
-    },
-    {
-      "title": "2027 Summer Internship Program:  Analytical Development Intern",
-      "company": "takeda",
-      "location": "Lexington, MA",
-      "url": "https://takeda.wd502.myworkdayjobs.com/en-US/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program---Analytical-Development-Intern_R0193546",
-      "clearance": false
-    },
-    {
-      "title": "2027 Summer Internship Program: Downstream Process Development Intern",
-      "company": "takeda",
-      "location": "Lexington, MA",
-      "url": "https://takeda.wd502.myworkdayjobs.com/en-US/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Downstream-Process-Development-Intern_R0193833",
-      "clearance": false
     }
   ],
   "workday:allstate.wd5.myworkdayjobs.com": [
@@ -8745,13 +8723,6 @@
       "company": "Boskalis",
       "location": "Papendrecht, ZH, nl",
       "url": "https://jobs.smartrecruiters.com/Boskalis/744000166970459",
-      "clearance": false
-    },
-    {
-      "title": "Graduation Internship Noise Mitigation Systems",
-      "company": "Boskalis",
-      "location": "Papendrecht, ZH, nl",
-      "url": "https://jobs.smartrecruiters.com/Boskalis/744000165067526",
       "clearance": false
     }
   ],
@@ -8967,22 +8938,15 @@
     {
       "title": "Product Manager Intern, ShopX(Rewards)",
       "company": "sezzle",
-      "location": "Peru",
-      "url": "https://job-boards.greenhouse.io/sezzle/jobs/8044473003",
-      "clearance": false
-    },
-    {
-      "title": "Product Manager Intern, ShopX(Rewards)",
-      "company": "sezzle",
       "location": "Colombia, Remote",
       "url": "https://job-boards.greenhouse.io/sezzle/jobs/8044470003",
       "clearance": false
     },
     {
-      "title": "Software Engineer Intern ",
+      "title": "Product Manager Intern, ShopX(Rewards)",
       "company": "sezzle",
-      "location": "Colombia, Remote",
-      "url": "https://job-boards.greenhouse.io/sezzle/jobs/6233081003",
+      "location": "Peru",
+      "url": "https://job-boards.greenhouse.io/sezzle/jobs/8044473003",
       "clearance": false
     },
     {
@@ -8990,6 +8954,13 @@
       "company": "sezzle",
       "location": "Peru",
       "url": "https://job-boards.greenhouse.io/sezzle/jobs/7906408003",
+      "clearance": false
+    },
+    {
+      "title": "Software Engineer Intern ",
+      "company": "sezzle",
+      "location": "Colombia, Remote",
+      "url": "https://job-boards.greenhouse.io/sezzle/jobs/6233081003",
       "clearance": false
     }
   ],
@@ -9021,5 +8992,7 @@
       "clearance": true
     }
   ],
-  "ashby:horizon-intelligence-labs": []
+  "ashby:horizon-intelligence-labs": [],
+  "ashby:tutor-intelligence": [],
+  "ashby:palisade-research": []
 }
