@@ -2718,15 +2718,7 @@
   "ashby:ntt-data-aivista": [],
   "smartrecruiters:accellearning": [],
   "workday:riotinto.wd3.myworkdayjobs.com": [],
-  "ashby:maxinsights": [
-    {
-      "title": "Machine Learning Engineer Intern - Video Foundation Models & Agentic AI",
-      "company": "maxinsights",
-      "location": "Santa Clara",
-      "url": "https://jobs.ashbyhq.com/maxinsights/5c921b00-e1eb-47d1-8a1b-ca50e5ac926d",
-      "clearance": false
-    }
-  ],
+  "ashby:maxinsights": [],
   "greenhouse:beyondtrust": [],
   "workday:cswg.wd1.myworkdayjobs.com": [],
   "workday:resmed.wd3.myworkdayjobs.com": [],
@@ -2898,7 +2890,7 @@
       "title": "Internship AI Product Engineering",
       "company": "RedBull",
       "location": "Elsbethen, Salzburg, at",
-      "url": "https://jobs.smartrecruiters.com/RedBull/744000167848300",
+      "url": "https://jobs.smartrecruiters.com/RedBull/744000168171900",
       "clearance": false
     }
   ],
@@ -3908,7 +3900,15 @@
   "greenhouse:acog": [],
   "ashby:clasp-group": [],
   "ashby:phonic": [],
-  "ashby:centerfield": [],
+  "ashby:centerfield": [
+    {
+      "title": "Software Engineer Intern (6-Month)",
+      "company": "centerfield",
+      "location": "Los Angeles, California",
+      "url": "https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb",
+      "clearance": false
+    }
+  ],
   "ashby:flowengineering": [],
   "greenhouse:sonypicturesimageworks": [],
   "workday:overlakemedicalcenter.wd5.myworkdayjobs.com": [],
@@ -4056,6 +4056,13 @@
     }
   ],
   "greenhouse:nationallifeinsurancecompany": [
+    {
+      "title": "Insurance Systems Intern - Summer 2027",
+      "company": "nationallifeinsurancecompany",
+      "location": "Addison, TX; Montpelier, VT",
+      "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4556489009",
+      "clearance": false
+    },
     {
       "title": "Web Production Intern – Summer 2027",
       "company": "nationallifeinsurancecompany",
@@ -4766,7 +4773,7 @@
       "clearance": false
     },
     {
-      "title": "Product Manager Intern",
+      "title": "AI Product Manager Intern",
       "company": "opusclip",
       "location": "Mountain View",
       "url": "https://jobs.ashbyhq.com/opusclip/26ae2e7c-2a11-453f-a661-96431051a939",
@@ -4830,6 +4837,13 @@
   "ashby:persona": [],
   "workday:regalrexnord.wd1.myworkdayjobs.com": [],
   "greenhouse:oscar": [
+    {
+      "title": "Product Design Intern",
+      "company": "oscar",
+      "location": "New York, New York, United States",
+      "url": "https://oscarhealth.com/careers/jobs?gh_jid=8484120",
+      "clearance": false
+    },
     {
       "title": "Technical Product Manager Intern",
       "company": "oscar",
@@ -5050,15 +5064,7 @@
   "ashby:espa": [],
   "smartrecruiters:accorcorpo": [],
   "greenhouse:yesenergy": [],
-  "workable:thorlabs": [
-    {
-      "title": "Summer 2027 Laser Systems and Technology Internship",
-      "company": "thorlabs",
-      "location": "Jessup, Maryland, United States",
-      "url": "https://apply.workable.com/j/39D8EFDC19",
-      "clearance": false
-    }
-  ],
+  "workable:thorlabs": [],
   "greenhouse:okx": [],
   "workday:morningstar.wd5.myworkdayjobs.com": [],
   "greenhouse:fashionnova": [],
@@ -8994,5 +9000,35 @@
   ],
   "ashby:horizon-intelligence-labs": [],
   "ashby:tutor-intelligence": [],
-  "ashby:palisade-research": []
+  "ashby:palisade-research": [],
+  "smartrecruiters:kelvionholdinggmbh": [],
+  "greenhouse:echo": [
+    {
+      "title": "ML Intern",
+      "company": "echo",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/echo/jobs/4552580009",
+      "clearance": false
+    }
+  ],
+  "greenhouse:tastytrade": [],
+  "greenhouse:umrfventures": [],
+  "workday:selfhelp.wd108.myworkdayjobs.com": [
+    {
+      "title": "DEI Program Management Intern",
+      "company": "selfhelp",
+      "location": "NC-Durham-301 W Main",
+      "url": "https://selfhelp.wd108.myworkdayjobs.com/en-US/SELF_HELP_CAREERS/job/NC-Durham-301-W-Main/DEI-Program-Management-Intern_R-100577",
+      "clearance": false
+    }
+  ],
+  "lever:newwesterncorporate": [
+    {
+      "title": "Software Development Intern",
+      "company": "newwesterncorporate",
+      "location": "Irving, TX",
+      "url": "https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0",
+      "clearance": false
+    }
+  ]
 }
