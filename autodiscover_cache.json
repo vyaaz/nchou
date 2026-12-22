@@ -3885,15 +3885,6 @@
   "greenhouse:acog": [],
   "ashby:clasp-group": [],
   "ashby:phonic": [],
-  "ashby:centerfield": [
-    {
-      "title": "Software Engineer Intern (6-Month)",
-      "company": "centerfield",
-      "location": "Los Angeles, California",
-      "url": "https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb",
-      "clearance": false
-    }
-  ],
   "ashby:flowengineering": [],
   "greenhouse:sonypicturesimageworks": [],
   "workday:overlakemedicalcenter.wd5.myworkdayjobs.com": [],
@@ -4853,7 +4844,6 @@
   "workday:bupa.wd3.myworkdayjobs.com": [],
   "lever:prizeout": [],
   "workday:bdx.wd1.myworkdayjobs.com": [],
-  "greenhouse:kodiak": [],
   "lever:project-healthy-minds": [],
   "greenhouse:trinityparktalent": [],
   "workday:sbasite.wd5.myworkdayjobs.com": [],
@@ -5595,15 +5585,15 @@
     {
       "title": "Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern",
       "company": "celonis",
-      "location": "New York, US, New York",
-      "url": "https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003",
+      "location": "Raleigh, US, North Carolina",
+      "url": "https://job-boards.greenhouse.io/celonis/jobs/8198760003?gh_jid=8198760003",
       "clearance": false
     },
     {
       "title": "Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern",
       "company": "celonis",
-      "location": "Raleigh, US, North Carolina",
-      "url": "https://job-boards.greenhouse.io/celonis/jobs/8198760003?gh_jid=8198760003",
+      "location": "New York, US, New York",
+      "url": "https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003",
       "clearance": false
     }
   ],
@@ -5738,22 +5728,7 @@
   "workday:yale.wd1.myworkdayjobs.com": [],
   "workday:spectris.wd3.myworkdayjobs.com": [],
   "smartrecruiters:mesotechinternationalinc": [],
-  "workable:scout-clean-energy": [
-    {
-      "title": "East Region Development Intern - Summer 2027",
-      "company": "scout-clean-energy",
-      "location": "Boulder, Colorado, United States",
-      "url": "https://apply.workable.com/j/E75C2C93CB",
-      "clearance": true
-    },
-    {
-      "title": "Real Estate Systems Intern - Summer 2027",
-      "company": "scout-clean-energy",
-      "location": "Boulder, Colorado, United States",
-      "url": "https://apply.workable.com/j/EC27E34D20",
-      "clearance": true
-    }
-  ],
+  "workable:scout-clean-energy": [],
   "lever:trio": [],
   "greenhouse:natera": [],
   "workday:navcanada.wd10.myworkdayjobs.com": [],
@@ -7033,13 +7008,6 @@
       "company": "Keenfinity",
       "location": "Lincoln, NE, us",
       "url": "https://jobs.smartrecruiters.com/Keenfinity/744000152241469",
-      "clearance": false
-    },
-    {
-      "title": "Product Development Co-op",
-      "company": "Keenfinity",
-      "location": "Fairport, NY, us",
-      "url": "https://jobs.smartrecruiters.com/Keenfinity/744000151396749",
       "clearance": false
     }
   ],
@@ -8654,37 +8622,29 @@
       "clearance": false
     }
   ],
-  "greenhouse:auldwhiteconstructors": [],
   "ashby:xona-space": [],
   "greenhouse:skyryse": [],
   "lever:world-view-enterprises-inc.": [],
   "workday:takeda.wd502.myworkdayjobs.com": [
     {
-      "title": "2027 Summer Internship Program: Cell Line Development Intern",
+      "title": "2027 Summer Internship Program: Operational Technology and Computerized Systems Engineering Validation Intern",
       "company": "takeda",
-      "location": "USA - MA - Cambridge - Binney St",
-      "url": "https://takeda.wd502.myworkdayjobs.com/en-US/external/job/USA---MA---Cambridge---Binney-St/XMLNAME-2027-Summer-Internship-Program--Cell-Line-Development-Intern_R0195938",
+      "location": "Brooklyn Park, MN",
+      "url": "https://takeda.wd502.myworkdayjobs.com/en-US/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Operational-Technology-and-Computerized-Systems-Engineering-Validation-Intern_R0195247",
       "clearance": false
     },
     {
-      "title": "2027 Summer Internship Program: Quality Systems & Data Analytics Intern",
+      "title": "2027 Summer Internship Program: Manufacturing Training and Development Intern",
       "company": "takeda",
-      "location": "USA - MA - Hayden - 45-55",
-      "url": "https://takeda.wd502.myworkdayjobs.com/en-US/external/job/USA---MA---Hayden---45-55/XMLNAME-2027-Summer-Internship-Program--Quality-Systems---Data-Analytics-Intern_R0193710",
+      "location": "Brooklyn Park, MN",
+      "url": "https://takeda.wd502.myworkdayjobs.com/en-US/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Training-and-Development-Intern_R0193706",
       "clearance": false
     },
     {
-      "title": "2027 Summer Internship Program: Quality Systems Intern",
+      "title": "2027 Summer Internship Program: R&D Strategic Planning & Enablement AI, Analytic & Operational Excellence Intern",
       "company": "takeda",
-      "location": "USA - MA - Lexington - BIO OPS",
-      "url": "https://takeda.wd502.myworkdayjobs.com/en-US/external/job/USA---MA---Lexington---BIO-OPS/XMLNAME-2027-Summer-Internship-Program--Quality-Systems-Intern_R0193999",
-      "clearance": false
-    },
-    {
-      "title": "2027 Summer Internship Program: Process Data Engineer Intern",
-      "company": "takeda",
-      "location": "Lexington, MA",
-      "url": "https://takeda.wd502.myworkdayjobs.com/en-US/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Process-Data-Engineer-Intern_R0193752",
+      "location": "Boston, MA",
+      "url": "https://takeda.wd502.myworkdayjobs.com/en-US/external/job/Boston-MA/XMLNAME-2027-Summer-Internship-Program--R-D-Strategic-Planning---Enablement-AI--Analytic---Operational-Excellence-Intern_R0193683",
       "clearance": false
     }
   ],
@@ -8922,22 +8882,15 @@
     {
       "title": "Product Manager Intern, ShopX(Rewards)",
       "company": "sezzle",
-      "location": "Colombia, Remote",
-      "url": "https://job-boards.greenhouse.io/sezzle/jobs/8044470003",
-      "clearance": false
-    },
-    {
-      "title": "Product Manager Intern, ShopX(Rewards)",
-      "company": "sezzle",
       "location": "Peru",
       "url": "https://job-boards.greenhouse.io/sezzle/jobs/8044473003",
       "clearance": false
     },
     {
-      "title": "Software Engineer Intern ",
+      "title": "Product Manager Intern, ShopX(Rewards)",
       "company": "sezzle",
-      "location": "Peru",
-      "url": "https://job-boards.greenhouse.io/sezzle/jobs/7906408003",
+      "location": "Colombia, Remote",
+      "url": "https://job-boards.greenhouse.io/sezzle/jobs/8044470003",
       "clearance": false
     },
     {
@@ -8945,6 +8898,13 @@
       "company": "sezzle",
       "location": "Colombia, Remote",
       "url": "https://job-boards.greenhouse.io/sezzle/jobs/6233081003",
+      "clearance": false
+    },
+    {
+      "title": "Software Engineer Intern ",
+      "company": "sezzle",
+      "location": "Peru",
+      "url": "https://job-boards.greenhouse.io/sezzle/jobs/7906408003",
       "clearance": false
     }
   ],
@@ -9000,15 +8960,6 @@
       "clearance": false
     }
   ],
-  "lever:newwesterncorporate": [
-    {
-      "title": "Software Development Intern",
-      "company": "newwesterncorporate",
-      "location": "Irving, TX",
-      "url": "https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0",
-      "clearance": false
-    }
-  ],
   "workday:cibc.wd3.myworkdayjobs.com": [
     {
       "title": "2027 Summer Intern  Data Science and Reporting",
@@ -9020,5 +8971,19 @@
   ],
   "greenhouse:tastylive": [],
   "lever:spineandsportsmed": [],
-  "workday:puma.wd502.myworkdayjobs.com": []
+  "workday:puma.wd502.myworkdayjobs.com": [],
+  "lever:mindy": [],
+  "greenhouse:tapestryenergy": [],
+  "workday:keyera.wd10.myworkdayjobs.com": [],
+  "workable:alloy-partners": [],
+  "smartrecruiters:techo-bloc": [
+    {
+      "title": "Data Engineering Intern",
+      "company": "techo-bloc",
+      "location": "Saint-Hubert, QUEBEC, ca",
+      "url": "https://jobs.smartrecruiters.com/techo-bloc/744000168557576",
+      "clearance": false
+    }
+  ],
+  "workable:pacific-defense": []
 }
