@@ -541,7 +541,7 @@
       "title": "Intern, FFBA Analytical Development",
       "company": "legendcareers",
       "location": "Somerset, New Jersey, United States",
-      "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4745128005",
+      "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4745147005",
       "clearance": false
     },
     {
@@ -625,15 +625,7 @@
   "greenhouse:leolabsinc": [],
   "ashby:mintlify": [],
   "ashby:neko-health": [],
-  "workday:spscommerce.wd108.myworkdayjobs.com": [
-    {
-      "title": "Software Engineer Intern",
-      "company": "spscommerce",
-      "location": "US MN Minneapolis Office",
-      "url": "https://spscommerce.wd108.myworkdayjobs.com/en-US/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621",
-      "clearance": false
-    }
-  ],
+  "workday:spscommerce.wd108.myworkdayjobs.com": [],
   "workday:hpinc.wd5.myworkdayjobs.com": [],
   "smartrecruiters:alto-shaam": [],
   "greenhouse:fairlife": [],
@@ -886,13 +878,6 @@
       "company": "Nexthink",
       "location": "Madrid, MD, es",
       "url": "https://jobs.smartrecruiters.com/Nexthink/744000159632929",
-      "clearance": false
-    },
-    {
-      "title": "Java Software Engineer (Intern)",
-      "company": "Nexthink",
-      "location": "Madrid, MD, es",
-      "url": "https://jobs.smartrecruiters.com/Nexthink/744000159392102",
       "clearance": false
     }
   ],
@@ -8307,13 +8292,6 @@
       "clearance": false
     },
     {
-      "title": "Photonics Circuit Simulation Intern – Summer 2027",
-      "company": "lightmatter",
-      "location": "Mountain View, CA",
-      "url": "https://boards.greenhouse.io/lightmatter/jobs/5479849008?gh_jid=5479849008",
-      "clearance": false
-    },
-    {
       "title": "Systems Engineering, Intern Summer 2027",
       "company": "lightmatter",
       "location": "Mountain View, CA",
@@ -9030,5 +9008,17 @@
       "url": "https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0",
       "clearance": false
     }
-  ]
+  ],
+  "workday:cibc.wd3.myworkdayjobs.com": [
+    {
+      "title": "2027 Summer Intern  Data Science and Reporting",
+      "company": "cibc",
+      "location": "Chicago, IL",
+      "url": "https://cibc.wd3.myworkdayjobs.com/en-US/campus/job/Chicago-IL/XMLNAME-2027-Summer-Intern--Data-Science-and-Reporting_2620124",
+      "clearance": false
+    }
+  ],
+  "greenhouse:tastylive": [],
+  "lever:spineandsportsmed": [],
+  "workday:puma.wd502.myworkdayjobs.com": []
 }
