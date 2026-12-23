@@ -2486,7 +2486,6 @@
   "lever:promiserobotics": [],
   "ashby:hinge-health": [],
   "workday:dmainc.wd5.myworkdayjobs.com": [],
-  "workday:athenahealth.wd1.myworkdayjobs.com": [],
   "workday:oldrepublic.wd1.myworkdayjobs.com": [],
   "workday:luriechildrens.wd1.myworkdayjobs.com": [],
   "ashby:cheiron": [
@@ -3024,7 +3023,15 @@
   "lever:cx2": [],
   "workday:premierinc.wd1.myworkdayjobs.com": [],
   "workday:wpi.wd5.myworkdayjobs.com": [],
-  "workable:tarte-inc": [],
+  "workable:tarte-inc": [
+    {
+      "title": "Summer 2027 Product Development Internship",
+      "company": "tarte-inc",
+      "location": "New York, New York, United States",
+      "url": "https://apply.workable.com/j/5A398C1AC3",
+      "clearance": false
+    }
+  ],
   "greenhouse:excelsportsmanagement": [],
   "ashby:hyperexponential": [],
   "ashby:voyant-photonics": [],
@@ -4375,7 +4382,6 @@
     }
   ],
   "greenhouse:axon": [],
-  "ashby:mirage": [],
   "greenhouse:earnin": [],
   "greenhouse:arcinstitute": [],
   "workday:adient.wd3.myworkdayjobs.com": [],
@@ -4815,13 +4821,6 @@
   "greenhouse:10beauty": [],
   "greenhouse:9thwayinsignia": [],
   "smartrecruiters:cityofphiladelphia": [
-    {
-      "title": "H.O.M.E Optimization Intern",
-      "company": "CityofPhiladelphia",
-      "location": "Philadelphia, PA, us",
-      "url": "https://jobs.smartrecruiters.com/CityofPhiladelphia/744000167721317",
-      "clearance": false
-    },
     {
       "title": "Planning and Development - Archival Intern",
       "company": "CityofPhiladelphia",
@@ -8965,5 +8964,6 @@
   "smartrecruiters:assystem": [],
   "ashby:alterra-labs": [],
   "ashby:american-housing": [],
-  "workday:accelya.wd103.myworkdayjobs.com": []
+  "workday:accelya.wd103.myworkdayjobs.com": [],
+  "ashby:ironsite": []
 }
