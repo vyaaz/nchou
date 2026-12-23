@@ -5092,7 +5092,15 @@
   "ashby:claimsorted": [],
   "workday:nbtbancorp.wd12.myworkdayjobs.com": [],
   "workday:toyota.wd503.myworkdayjobs.com": [],
-  "workday:ulse.wd5.myworkdayjobs.com": [],
+  "workday:ulse.wd5.myworkdayjobs.com": [
+    {
+      "title": "Summer 2027 Data Science Intern - Fire Safety Research Institute",
+      "company": "ulse",
+      "location": "Remote",
+      "url": "https://ulse.wd5.myworkdayjobs.com/en-US/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1",
+      "clearance": false
+    }
+  ],
   "workable:genetec-inc": [],
   "smartrecruiters:circlelogistics1": [],
   "greenhouse:racapitalmanagementllc": [],
@@ -5546,15 +5554,15 @@
     {
       "title": "Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern",
       "company": "celonis",
-      "location": "Raleigh, US, North Carolina",
-      "url": "https://job-boards.greenhouse.io/celonis/jobs/8198760003?gh_jid=8198760003",
+      "location": "New York, US, New York",
+      "url": "https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003",
       "clearance": false
     },
     {
       "title": "Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern",
       "company": "celonis",
-      "location": "New York, US, New York",
-      "url": "https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003",
+      "location": "Raleigh, US, North Carolina",
+      "url": "https://job-boards.greenhouse.io/celonis/jobs/8198760003?gh_jid=8198760003",
       "clearance": false
     }
   ],
@@ -5565,15 +5573,7 @@
   "smartrecruiters:wabashvalleypoweralliance": [],
   "greenhouse:hankooktireamericacorp": [],
   "workday:martin.wd1.myworkdayjobs.com": [],
-  "ashby:phonely": [
-    {
-      "title": "Software Engineer Intern",
-      "company": "phonely",
-      "location": "San Francisco, California",
-      "url": "https://jobs.ashbyhq.com/phonely/c83696cb-ca3a-4a9d-9e87-bfcf4f79fef5",
-      "clearance": false
-    }
-  ],
+  "ashby:phonely": [],
   "lever:farcast": [],
   "workday:huron.wd1.myworkdayjobs.com": [],
   "greenhouse:birdygrey": [],
@@ -5829,7 +5829,15 @@
     }
   ],
   "workday:macfound.wd1.myworkdayjobs.com": [],
-  "ashby:weave": [],
+  "ashby:weave": [
+    {
+      "title": "Data Engineer Intern",
+      "company": "weave",
+      "location": "Weave - Headquarters (Lehi, UT)",
+      "url": "https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8",
+      "clearance": false
+    }
+  ],
   "lever:life": [],
   "ashby:bracket-bot": [
     {
@@ -6440,6 +6448,13 @@
   "lever:upscale-ai": [],
   "greenhouse:queracomputinginc": [
     {
+      "title": "Applied AI Engineer-Intern",
+      "company": "queracomputinginc",
+      "location": "Boston, MA, USA",
+      "url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008",
+      "clearance": false
+    },
+    {
       "title": "Control Systems & Site Reliability Engineering Co-op",
       "company": "queracomputinginc",
       "location": "Boston, MA, USA",
@@ -6972,7 +6987,29 @@
       "clearance": false
     }
   ],
-  "ashby:overviewenergy": [],
+  "ashby:overviewenergy": [
+    {
+      "title": "Space Systems Intern",
+      "company": "overviewenergy",
+      "location": "Ashburn HQ",
+      "url": "https://jobs.ashbyhq.com/overviewenergy/a2bac66b-8d74-4f76-963c-2d193c1b4263",
+      "clearance": true
+    },
+    {
+      "title": "Embedded Systems Intern",
+      "company": "overviewenergy",
+      "location": "Ashburn HQ",
+      "url": "https://jobs.ashbyhq.com/overviewenergy/c6f13e87-c70c-411d-9bd3-7d3484c56849",
+      "clearance": true
+    },
+    {
+      "title": "GNC Intern",
+      "company": "overviewenergy",
+      "location": "Ashburn HQ",
+      "url": "https://jobs.ashbyhq.com/overviewenergy/6e281342-406f-4e51-be30-2790461defac",
+      "clearance": true
+    }
+  ],
   "workable:vanguard-ems-inc": [],
   "workday:brocku.wd3.myworkdayjobs.com": [],
   "workday:lmcu.wd5.myworkdayjobs.com": [],
@@ -8170,7 +8207,6 @@
     }
   ],
   "workday:guidestone.wd1.myworkdayjobs.com": [],
-  "lever:kepler": [],
   "workable:costello-medical": [],
   "greenhouse:dlhcorporation": [],
   "greenhouse:paretocaptiveservicesllc": [],
@@ -8622,15 +8658,7 @@
   "workable:enfos-inc": [],
   "greenhouse:togetherai": [],
   "ashby:aevius": [],
-  "smartrecruiters:boskalis": [
-    {
-      "title": "Internship Learning & Development",
-      "company": "Boskalis",
-      "location": "Papendrecht, ZH, nl",
-      "url": "https://jobs.smartrecruiters.com/Boskalis/744000166970459",
-      "clearance": false
-    }
-  ],
+  "smartrecruiters:boskalis": [],
   "greenhouse:mercury": [],
   "ashby:monaco": [],
   "lever:txse": [],
@@ -8695,7 +8723,6 @@
   "greenhouse:lazarusenterprises": [],
   "ashby:radical-health": [],
   "workday:tp.wd107.myworkdayjobs.com": [],
-  "workable:j-mack": [],
   "workable:european-dynamics": [],
   "lever:diamondfoundry": [],
   "smartrecruiters:entain": [],
@@ -8832,6 +8859,13 @@
       "clearance": false
     },
     {
+      "title": "Summer 2027 Internship - Quantum Software (QSW)",
+      "company": "infleqtion",
+      "location": "Chicago, Illinois, United States",
+      "url": "https://apply.workable.com/j/EB77DE8198",
+      "clearance": false
+    },
+    {
       "title": "Summer 2027 Software Engineering Intern",
       "company": "infleqtion",
       "location": "Boulder, Colorado, United States",
@@ -8841,17 +8875,10 @@
   ],
   "greenhouse:sezzle": [
     {
-      "title": "Product Manager Intern, ShopX(Rewards)",
+      "title": "Software Engineer Intern ",
       "company": "sezzle",
       "location": "Peru",
-      "url": "https://job-boards.greenhouse.io/sezzle/jobs/8044473003",
-      "clearance": false
-    },
-    {
-      "title": "Product Manager Intern, ShopX(Rewards)",
-      "company": "sezzle",
-      "location": "Colombia, Remote",
-      "url": "https://job-boards.greenhouse.io/sezzle/jobs/8044470003",
+      "url": "https://job-boards.greenhouse.io/sezzle/jobs/7906408003",
       "clearance": false
     },
     {
@@ -8860,17 +8887,18 @@
       "location": "Colombia, Remote",
       "url": "https://job-boards.greenhouse.io/sezzle/jobs/6233081003",
       "clearance": false
-    },
-    {
-      "title": "Software Engineer Intern ",
-      "company": "sezzle",
-      "location": "Peru",
-      "url": "https://job-boards.greenhouse.io/sezzle/jobs/7906408003",
-      "clearance": false
     }
   ],
   "ashby:hedge": [],
-  "smartrecruiters:veolia": [],
+  "smartrecruiters:veolia": [
+    {
+      "title": "Manufacturing Software Engineer Intern",
+      "company": "Veolia",
+      "location": "Boulder, CO, us",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000168774989",
+      "clearance": false
+    }
+  ],
   "ashby:phoebe-work": [],
   "ashby:freetrade": [],
   "greenhouse:densityai": [],
@@ -8934,7 +8962,15 @@
   "lever:spineandsportsmed": [],
   "workday:puma.wd502.myworkdayjobs.com": [],
   "lever:mindy": [],
-  "greenhouse:tapestryenergy": [],
+  "greenhouse:tapestryenergy": [
+    {
+      "title": "2027 Intern, Software Engineering (Backend)",
+      "company": "tapestryenergy",
+      "location": "New York, NY",
+      "url": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002",
+      "clearance": false
+    }
+  ],
   "workday:keyera.wd10.myworkdayjobs.com": [],
   "workable:alloy-partners": [],
   "smartrecruiters:techo-bloc": [
@@ -8942,7 +8978,7 @@
       "title": "Data Engineering Intern",
       "company": "techo-bloc",
       "location": "Saint-Hubert, QUEBEC, ca",
-      "url": "https://jobs.smartrecruiters.com/techo-bloc/744000168557576",
+      "url": "https://jobs.smartrecruiters.com/techo-bloc/744000168741929",
       "clearance": false
     }
   ],
@@ -8965,5 +9001,17 @@
   "ashby:alterra-labs": [],
   "ashby:american-housing": [],
   "workday:accelya.wd103.myworkdayjobs.com": [],
-  "ashby:ironsite": []
+  "ashby:ironsite": [],
+  "greenhouse:verkada": [],
+  "smartrecruiters:ahrcnyc1": [
+    {
+      "title": "Development Manager - Internships ",
+      "company": "AHRCNYC1",
+      "location": "New York, NY, us",
+      "url": "https://jobs.smartrecruiters.com/AHRCNYC1/744000127655770",
+      "clearance": false
+    }
+  ],
+  "greenhouse:cognitiv": [],
+  "ashby:hcompany": []
 }
