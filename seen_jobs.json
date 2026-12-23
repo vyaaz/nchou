@@ -32205,7 +32205,7 @@
   },
   "https://jobs.smartrecruiters.com/solidigm/744000164417609": {
     "title": "AI Software Engineer Intern",
-    "url": "https://jobs.smartrecruiters.com/Solidigm/744000164417609"
+    "url": "https://jobs.smartrecruiters.com/solidigm/744000164417609"
   },
   "https://job-boards.greenhouse.io/gusto/jobs/8415853": {
     "title": "Software Engineer Internship - Summer 2027",
@@ -32773,7 +32773,7 @@
   },
   "https://jobs.smartrecruiters.com/solidigm/744000164604549": {
     "title": "Global Intern Program Manager",
-    "url": "https://jobs.smartrecruiters.com/Solidigm/744000164604549"
+    "url": "https://jobs.smartrecruiters.com/solidigm/744000164604549"
   },
   "https://jobs.smartrecruiters.com/egisgroup/744000164501230": {
     "title": "Internship / AI & Automation Engineer – Innovation F/M",
@@ -33237,7 +33237,7 @@
   },
   "https://jobs.smartrecruiters.com/solidigm/744000165085689": {
     "title": "AI Software Engineer Intern",
-    "url": "https://jobs.smartrecruiters.com/Solidigm/744000165085689"
+    "url": "https://jobs.smartrecruiters.com/solidigm/744000165085689"
   },
   "https://spacedynamicslaboratory.applytojob.com/apply/12ad71yaj9/applied-scientific-ai-machine-learning-internship": {
     "title": "Applied Scientific AI and Machine Learning Intern",
@@ -38386,5 +38386,65 @@
   "https://takeda.wd502.myworkdayjobs.com/en-us/external/job/brooklyn-park-mn/xmlname-2027-summer-internship-program--manufacturing-training-and-development-intern_r0193706": {
     "title": "2027 Summer Internship Program: Manufacturing Training and Development Intern",
     "url": "https://takeda.wd502.myworkdayjobs.com/en-US/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Training-and-Development-Intern_R0193706"
+  },
+  "https://go.vansh.nyc/27d": {
+    "title": "Software Engineering Intern, Underwater Robotics",
+    "url": "https://go.vansh.nyc/27D"
+  },
+  "https://go.vansh.nyc/27q": {
+    "title": "AI/Automation Development Intern, Assessment & Authorization",
+    "url": "https://go.vansh.nyc/27Q"
+  },
+  "https://go.vansh.nyc/27r": {
+    "title": "Software Development Intern",
+    "url": "https://go.vansh.nyc/27R"
+  },
+  "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/usa-va-falls-church/summer-2027-software-development-internship_rq228406": {
+    "title": "Software Development Intern",
+    "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship_RQ228406"
+  },
+  "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8989888002": {
+    "title": "SoC Modeling Intern",
+    "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8989888002"
+  },
+  "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153": {
+    "title": "Junior Developer Intern",
+    "url": "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153"
+  },
+  "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/wi---menasha/data-engineering-internships--summer-2027_r13513": {
+    "title": "Data Engineering Intern",
+    "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Engineering-Internships--Summer-2027_R13513"
+  },
+  "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/wi---menasha/ai-engineer-intern--summer-2027_r13516": {
+    "title": "AI Engineer Intern",
+    "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516"
+  },
+  "https://pae.wd1.myworkdayjobs.com/en-us/amentum_careers/job/us-al-huntsville/intern---software-engineer-summer-intern_r0179117": {
+    "title": "Software Engineer Intern",
+    "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117"
+  },
+  "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293629004": {
+    "title": "Embedded Systems Intern",
+    "url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293629004"
+  },
+  "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/fremont-california/system-test-engineering-software-intern_jr-25946": {
+    "title": "System Test Engineering Software Intern",
+    "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946"
+  },
+  "https://synopsys.avature.net/careers/jobdetail/20168": {
+    "title": "AI Intern",
+    "url": "https://synopsys.avature.net/careers/JobDetail/20168"
+  },
+  "https://synopsys.avature.net/careers/jobdetail/20153": {
+    "title": "Agentic AI for Digital Implementation Intern",
+    "url": "https://synopsys.avature.net/careers/JobDetail/20153"
+  },
+  "https://apply.workable.com/infleqtion/j/eb77de8198/apply": {
+    "title": "Quantum Software Intern",
+    "url": "https://apply.workable.com/infleqtion/j/EB77DE8198/apply"
+  },
+  "https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970": {
+    "title": "Security Risk Management Intern (Summer 2027)",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970"
   }
 }
