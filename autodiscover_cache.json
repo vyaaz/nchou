@@ -3320,7 +3320,6 @@
   "ashby:luminai": [],
   "workable:financeit": [],
   "ashby:corvus-robotics": [],
-  "workday:cognex.wd1.myworkdayjobs.com": [],
   "workday:countryfinancial.wd5.myworkdayjobs.com": [],
   "workday:stevens.wd5.myworkdayjobs.com": [],
   "greenhouse:ridgeline": [],
@@ -6439,13 +6438,6 @@
   "lever:upscale-ai": [],
   "greenhouse:queracomputinginc": [
     {
-      "title": "Applied AI Engineer-Intern",
-      "company": "queracomputinginc",
-      "location": "Boston, MA, USA",
-      "url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008",
-      "clearance": false
-    },
-    {
       "title": "Control Systems & Site Reliability Engineering Co-op",
       "company": "queracomputinginc",
       "location": "Boston, MA, USA",
@@ -6597,15 +6589,7 @@
       "clearance": false
     }
   ],
-  "workday:itron.wd5.myworkdayjobs.com": [
-    {
-      "title": "Intern - Data Engineering",
-      "company": "itron",
-      "location": "United States of America, Washington, Liberty Lake",
-      "url": "https://itron.wd5.myworkdayjobs.com/en-US/Itron/job/United-States-of-America-Washington-Liberty-Lake/Intern---Data-Science--Distributed-Intelligence_JR102942",
-      "clearance": false
-    }
-  ],
+  "workday:itron.wd5.myworkdayjobs.com": [],
   "ashby:zeromark": [],
   "workday:aviva.wd1.myworkdayjobs.com": [],
   "ashby:assorthealth": [],
@@ -6976,29 +6960,6 @@
       "location": "Lincoln, NE, us",
       "url": "https://jobs.smartrecruiters.com/Keenfinity/744000152241469",
       "clearance": false
-    }
-  ],
-  "ashby:overviewenergy": [
-    {
-      "title": "Space Systems Intern",
-      "company": "overviewenergy",
-      "location": "Ashburn HQ",
-      "url": "https://jobs.ashbyhq.com/overviewenergy/a2bac66b-8d74-4f76-963c-2d193c1b4263",
-      "clearance": true
-    },
-    {
-      "title": "Embedded Systems Intern",
-      "company": "overviewenergy",
-      "location": "Ashburn HQ",
-      "url": "https://jobs.ashbyhq.com/overviewenergy/c6f13e87-c70c-411d-9bd3-7d3484c56849",
-      "clearance": true
-    },
-    {
-      "title": "GNC Intern",
-      "company": "overviewenergy",
-      "location": "Ashburn HQ",
-      "url": "https://jobs.ashbyhq.com/overviewenergy/6e281342-406f-4e51-be30-2790461defac",
-      "clearance": true
     }
   ],
   "workable:vanguard-ems-inc": [],
@@ -7514,7 +7475,6 @@
   "greenhouse:attainpartners": [],
   "ashby:solink": [],
   "smartrecruiters:cityofcampbellriver": [],
-  "greenhouse:sofitechsolutions": [],
   "workable:eqltech": [],
   "greenhouse:lucidsoftware": [],
   "workable:ecliptic-enterprises-corporation": [],
@@ -8853,15 +8813,15 @@
     {
       "title": "Software Engineer Intern ",
       "company": "sezzle",
-      "location": "Peru",
-      "url": "https://job-boards.greenhouse.io/sezzle/jobs/7906408003",
+      "location": "Colombia, Remote",
+      "url": "https://job-boards.greenhouse.io/sezzle/jobs/6233081003",
       "clearance": false
     },
     {
       "title": "Software Engineer Intern ",
       "company": "sezzle",
-      "location": "Colombia, Remote",
-      "url": "https://job-boards.greenhouse.io/sezzle/jobs/6233081003",
+      "location": "Peru",
+      "url": "https://job-boards.greenhouse.io/sezzle/jobs/7906408003",
       "clearance": false
     }
   ],
@@ -8997,5 +8957,8 @@
   "ashby:dulo-technologies": [],
   "workday:castandcrew.wd503.myworkdayjobs.com": [],
   "workable:mwresource-inc": [],
-  "greenhouse:oceanx": []
+  "greenhouse:oceanx": [],
+  "workday:panduit.wd1.myworkdayjobs.com": [],
+  "workday:abcfinancial.wd5.myworkdayjobs.com": [],
+  "workable:sophinea": []
 }
