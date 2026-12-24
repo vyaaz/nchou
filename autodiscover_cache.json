@@ -2615,7 +2615,6 @@
   "workday:clarioclinical.wd1.myworkdayjobs.com": [],
   "workable:generation-west-virginia-1": [],
   "workable:navionsl": [],
-  "workable:zego": [],
   "lever:cfsenergy": [
     {
       "title": "Intern - R&D Multiphysics Simulation Intern  - Spring or Summer 2027",
@@ -4386,6 +4385,13 @@
   "lever:protective": [],
   "ashby:silnahealth.com": [
     {
+      "title": "AI Deployment Analyst Intern",
+      "company": "silnahealth.com",
+      "location": "NYC",
+      "url": "https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4",
+      "clearance": false
+    },
+    {
       "title": "Applied AI Engineer Intern",
       "company": "silnahealth.com",
       "location": "NYC",
@@ -4813,15 +4819,7 @@
   "greenhouse:worldsurfleague": [],
   "greenhouse:10beauty": [],
   "greenhouse:9thwayinsignia": [],
-  "smartrecruiters:cityofphiladelphia": [
-    {
-      "title": "Planning and Development - Archival Intern",
-      "company": "CityofPhiladelphia",
-      "location": "Philadelphia, PA, us",
-      "url": "https://jobs.smartrecruiters.com/CityofPhiladelphia/744000167717939",
-      "clearance": false
-    }
-  ],
+  "smartrecruiters:cityofphiladelphia": [],
   "greenhouse:assuredguaranty": [],
   "workable:trycaddi": [],
   "greenhouse:eudia": [],
@@ -8288,15 +8286,7 @@
   "ashby:finni-health": [],
   "smartrecruiters:gdmsi": [],
   "ashby:eyebot": [],
-  "greenhouse:relaypro": [
-    {
-      "title": "Solutions Engineer Intern (Summer 2027 Opportunity)",
-      "company": "relaypro",
-      "location": "Raleigh, NC",
-      "url": "https://relaypro.com/careers/?gh_jid=8214334",
-      "clearance": false
-    }
-  ],
+  "greenhouse:relaypro": [],
   "greenhouse:profluent": [],
   "workday:thgrp.wd12.myworkdayjobs.com": [],
   "workday:rch.wd108.myworkdayjobs.com": [],
@@ -8417,7 +8407,15 @@
   "smartrecruiters:interco": [],
   "greenhouse:dhigroupinc": [],
   "greenhouse:aechelontechnology": [],
-  "workday:invitationhomes.wd503.myworkdayjobs.com": [],
+  "workday:invitationhomes.wd503.myworkdayjobs.com": [
+    {
+      "title": "Intern, Real Estate Development",
+      "company": "invitationhomes",
+      "location": "Atlanta - ResiBuilt",
+      "url": "https://invitationhomes.wd503.myworkdayjobs.com/en-US/INVH/job/Atlanta---ResiBuilt/Intern--Real-Estate-Development_R6064",
+      "clearance": false
+    }
+  ],
   "workday:flybreeze.wd503.myworkdayjobs.com": [],
   "greenhouse:emergentlabsinc": [],
   "greenhouse:viamrobotics": [],
@@ -8996,5 +8994,8 @@
   "workable:ist-precision": [],
   "ashby:sophos": [],
   "greenhouse:civitech": [],
-  "ashby:dulo-technologies": []
+  "ashby:dulo-technologies": [],
+  "workday:castandcrew.wd503.myworkdayjobs.com": [],
+  "workable:mwresource-inc": [],
+  "greenhouse:oceanx": []
 }
