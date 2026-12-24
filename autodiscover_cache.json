@@ -541,7 +541,7 @@
       "title": "Intern, FFBA Analytical Development",
       "company": "legendcareers",
       "location": "Somerset, New Jersey, United States",
-      "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4745128005",
+      "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4745147005",
       "clearance": false
     },
     {
@@ -583,7 +583,6 @@
     }
   ],
   "smartrecruiters:unitedfranchisegroup": [],
-  "lever:penumbrainc": [],
   "greenhouse:rocketems": [],
   "workday:iff.wd5.myworkdayjobs.com": [
     {
@@ -608,7 +607,6 @@
   "workday:edwards.wd5.myworkdayjobs.com": [],
   "ashby:tensorwave": [],
   "greenhouse:iex-interns": [],
-  "greenhouse:horacemannservicecorporation": [],
   "greenhouse:trovebrands": [],
   "workday:tamus.wd1.myworkdayjobs.com": [],
   "workday:enbridge.wd3.myworkdayjobs.com": [],
@@ -625,7 +623,15 @@
   "greenhouse:leolabsinc": [],
   "ashby:mintlify": [],
   "ashby:neko-health": [],
-  "workday:spscommerce.wd108.myworkdayjobs.com": [],
+  "workday:spscommerce.wd108.myworkdayjobs.com": [
+    {
+      "title": "Software Engineer Intern",
+      "company": "spscommerce",
+      "location": "US MN Minneapolis Office",
+      "url": "https://spscommerce.wd108.myworkdayjobs.com/en-US/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1",
+      "clearance": false
+    }
+  ],
   "workday:hpinc.wd5.myworkdayjobs.com": [],
   "smartrecruiters:alto-shaam": [],
   "greenhouse:fairlife": [],
@@ -664,15 +670,7 @@
   "workday:interpublic.wd5.myworkdayjobs.com": [],
   "workday:hyvee.wd1.myworkdayjobs.com": [],
   "greenhouse:altaresourcetechnologiesinc": [],
-  "lever:brightmachines": [
-    {
-      "title": "Robotics Engineering Intern",
-      "company": "brightmachines",
-      "location": "Burlingame, California",
-      "url": "https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9",
-      "clearance": false
-    }
-  ],
+  "lever:brightmachines": [],
   "ashby:hawkeyeinnovations": [],
   "greenhouse:tebra": [],
   "workday:suncor.wd1.myworkdayjobs.com": [],
@@ -806,7 +804,6 @@
   ],
   "greenhouse:map": [],
   "workday:imcoinvest.wd3.myworkdayjobs.com": [],
-  "lever:conversica": [],
   "greenhouse:reach3insights": [],
   "lever:pointclickcare": [],
   "workday:unilever.wd3.myworkdayjobs.com": [],
@@ -923,7 +920,15 @@
     }
   ],
   "greenhouse:scopely": [],
-  "ashby:abridge": [],
+  "ashby:abridge": [
+    {
+      "title": "Research Scientist Intern",
+      "company": "abridge",
+      "location": "NYC Office",
+      "url": "https://jobs.ashbyhq.com/Abridge/6c83323b-1d45-4da2-aa14-962dfaab5ce6",
+      "clearance": false
+    }
+  ],
   "greenhouse:pathward": [],
   "workday:mccoys.wd1.myworkdayjobs.com": [],
   "ashby:oneapp": [],
@@ -1420,7 +1425,6 @@
   "workday:greystar.wd1.myworkdayjobs.com": [],
   "smartrecruiters:kansheinfotech": [],
   "workday:flsmidth.wd3.myworkdayjobs.com": [],
-  "lever:sfgiants": [],
   "greenhouse:avride": [],
   "workday:syneoshealth.wd12.myworkdayjobs.com": [],
   "workday:tutorperini.wd12.myworkdayjobs.com": [],
@@ -1513,7 +1517,6 @@
   "greenhouse:speechify": [],
   "greenhouse:attotude": [],
   "workday:db.wd3.myworkdayjobs.com": [],
-  "greenhouse:civisanalytics": [],
   "greenhouse:blend": [],
   "greenhouse:voyagertechnologiesinc": [
     {
@@ -2180,7 +2183,6 @@
   "ashby:nova-talent": [],
   "ashby:highlightta": [],
   "lever:gynger": [],
-  "greenhouse:onapsis": [],
   "workday:abglobal.wd1.myworkdayjobs.com": [],
   "ashby:kineticsystems": [],
   "greenhouse:stratolaunch": [
@@ -2620,13 +2622,6 @@
       "company": "cfsenergy",
       "location": "Somerville, MA",
       "url": "https://jobs.lever.co/cfsenergy/deff5f97-d48c-45fe-800b-55cc0f359568",
-      "clearance": false
-    },
-    {
-      "title": "Intern - Systems Engineer - Summer 2027",
-      "company": "cfsenergy",
-      "location": "Devens, MA",
-      "url": "https://jobs.lever.co/cfsenergy/32e62a79-eff5-4a58-83fd-51a60eb57707",
       "clearance": false
     }
   ],
@@ -4633,7 +4628,6 @@
   "workday:usaa.wd1.myworkdayjobs.com": [],
   "greenhouse:jobsatphamily": [],
   "workable:kanbrick": [],
-  "greenhouse:boxinc": [],
   "greenhouse:nanopathinc": [],
   "greenhouse:whitewatermidstream": [],
   "smartrecruiters:sgs": [],
@@ -4725,7 +4719,6 @@
     }
   ],
   "workday:newschool.wd1.myworkdayjobs.com": [],
-  "workday:esab.wd5.myworkdayjobs.com": [],
   "workday:avaap.wd501.myworkdayjobs.com": [],
   "greenhouse:businessolverinvitationonly": [
     {
@@ -7132,7 +7125,6 @@
   "workable:mistywest": [],
   "workday:tdwilliamson.wd1.myworkdayjobs.com": [],
   "greenhouse:koboldmetals": [],
-  "greenhouse:reltio": [],
   "workday:kansashealthsystem.wd1.myworkdayjobs.com": [],
   "workday:fmr.wd1.myworkdayjobs.com": [
     {
@@ -7918,13 +7910,6 @@
       "location": "Toulouse, Occitanie",
       "url": "https://jobs.lever.co/loftorbital/fc7d15c8-5055-48d7-8569-fd7668ed8ee2",
       "clearance": false
-    },
-    {
-      "title": "Satellite Program Management Intern: Ways of Working & Program Execution",
-      "company": "loftorbital",
-      "location": "Toulouse, Occitanie",
-      "url": "https://jobs.lever.co/loftorbital/db34d1e1-bcdd-4f4e-8126-33b4869f01c7",
-      "clearance": false
     }
   ],
   "ashby:heliux": [
@@ -8235,13 +8220,6 @@
   "workday:valeris.wd108.myworkdayjobs.com": [],
   "workday:clemson.wd12.myworkdayjobs.com": [],
   "greenhouse:lightmatter": [
-    {
-      "title": "Data & AI Platform, Intern - Summer 2027",
-      "company": "lightmatter",
-      "location": "Boston, MA",
-      "url": "https://boards.greenhouse.io/lightmatter/jobs/5474807008?gh_jid=5474807008",
-      "clearance": false
-    },
     {
       "title": "IT and Security Intern – Summer 2027",
       "company": "lightmatter",
@@ -9013,5 +8991,9 @@
     }
   ],
   "greenhouse:cognitiv": [],
-  "ashby:hcompany": []
+  "ashby:hcompany": [],
+  "ashby:nowadays": [],
+  "workable:ist-precision": [],
+  "ashby:sophos": [],
+  "greenhouse:civitech": []
 }
