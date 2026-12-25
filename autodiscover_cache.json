@@ -1427,7 +1427,6 @@
   "workday:flsmidth.wd3.myworkdayjobs.com": [],
   "greenhouse:avride": [],
   "workday:syneoshealth.wd12.myworkdayjobs.com": [],
-  "workday:tutorperini.wd12.myworkdayjobs.com": [],
   "greenhouse:duolingounirecruitment": [],
   "workday:verdantas.wd108.myworkdayjobs.com": [],
   "workday:nationalindemnity.wd5.myworkdayjobs.com": [],
@@ -1766,7 +1765,6 @@
   "ashby:hudson-pacific-properties": [],
   "workday:jcrew.wd1.myworkdayjobs.com": [],
   "ashby:circleback": [],
-  "workday:fei.wd5.myworkdayjobs.com": [],
   "ashby:gearset": [],
   "workday:apacheip.wd1.myworkdayjobs.com": [
     {
@@ -4513,7 +4511,6 @@
   ],
   "workday:alation.wd503.myworkdayjobs.com": [],
   "ashby:radiant-industries": [],
-  "greenhouse:rocketlawyer": [],
   "workday:medaviehs.wd10.myworkdayjobs.com": [],
   "workday:seminolehardrock.wd503.myworkdayjobs.com": [],
   "ashby:clarium": [],
@@ -4679,7 +4676,6 @@
     }
   ],
   "workday:topgolf.wd501.myworkdayjobs.com": [],
-  "greenhouse:personalisinc": [],
   "workday:phinia.wd5.myworkdayjobs.com": [
     {
       "title": "Financial Systems Intern - Year Round",
@@ -5007,7 +5003,6 @@
   "lever:standtogether": [],
   "workable:onlogic-inc": [],
   "greenhouse:guidepointsecurity": [],
-  "lever:lcbcchurch": [],
   "ashby:shield": [
     {
       "title": "Summer 2027 - Software Engineer Intern",
@@ -5558,7 +5553,6 @@
   ],
   "workday:goto.wd5.myworkdayjobs.com": [],
   "lever:infraservices": [],
-  "workday:ncnu.wd1.myworkdayjobs.com": [],
   "smartrecruiters:eversana1": [],
   "smartrecruiters:wabashvalleypoweralliance": [],
   "greenhouse:hankooktireamericacorp": [],
@@ -6258,7 +6252,6 @@
   "workable:helical": [],
   "smartrecruiters:accenturefederalservices": [],
   "lever:pentagrp": [],
-  "greenhouse:butternutbox": [],
   "workday:memorialhermann.wd5.myworkdayjobs.com": [],
   "ashby:tracebit": [],
   "greenhouse:summitpartnerslp": [],
@@ -6313,7 +6306,6 @@
       "clearance": false
     }
   ],
-  "workday:ascendperformancematerials.wd1.myworkdayjobs.com": [],
   "ashby:bloxd": [],
   "greenhouse:sparxlearning": [],
   "ashby:thumbtack": [],
@@ -6427,7 +6419,6 @@
       "clearance": false
     }
   ],
-  "workday:ibotta.wd1.myworkdayjobs.com": [],
   "ashby:humanoid": [],
   "workday:imerys.wd3.myworkdayjobs.com": [],
   "lever:anchorage": [],
@@ -6900,7 +6891,6 @@
   "workable:huckberry": [],
   "workable:oceancomm": [],
   "workday:livingspaces.wd5.myworkdayjobs.com": [],
-  "greenhouse:intrinsicrobotics": [],
   "ashby:droyd": [
     {
       "title": "Machine Learning Intern",
@@ -7968,7 +7958,15 @@
   ],
   "greenhouse:tensordyne": [],
   "workable:syntiant": [],
-  "ashby:wayve": [],
+  "ashby:wayve": [
+    {
+      "title": "Intern, Spatial AI",
+      "company": "wayve",
+      "location": "Office - Sunnyvale USA",
+      "url": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d",
+      "clearance": false
+    }
+  ],
   "ashby:cocodelivery": [
     {
       "title": "ML Engineer Internship",
@@ -8960,5 +8958,28 @@
   "greenhouse:oceanx": [],
   "workday:panduit.wd1.myworkdayjobs.com": [],
   "workday:abcfinancial.wd5.myworkdayjobs.com": [],
-  "workable:sophinea": []
+  "workable:sophinea": [],
+  "greenhouse:stokespacetechnologies": [],
+  "greenhouse:novabiomedical": [],
+  "ashby:primordiant": [
+    {
+      "title": "Intern, Robot Hardware",
+      "company": "primordiant",
+      "location": "Menlo Park",
+      "url": "https://jobs.ashbyhq.com/primordiant/3c8e2384-c723-4706-9b17-b990ba87402f",
+      "clearance": false
+    },
+    {
+      "title": "Intern, Robot Software",
+      "company": "primordiant",
+      "location": "Menlo Park",
+      "url": "https://jobs.ashbyhq.com/primordiant/947178f1-64d1-461c-a494-92557c7e3538",
+      "clearance": false
+    }
+  ],
+  "ashby:austinsensing": [],
+  "workday:lithiumamericas.wd108.myworkdayjobs.com": [],
+  "workday:onni.wd10.myworkdayjobs.com": [],
+  "greenhouse:mrbeastyoutube": [],
+  "ashby:heron-power": []
 }
