@@ -869,15 +869,6 @@
       "clearance": false
     }
   ],
-  "smartrecruiters:nexthink": [
-    {
-      "title": "Software Engineer (Intern)",
-      "company": "Nexthink",
-      "location": "Madrid, MD, es",
-      "url": "https://jobs.smartrecruiters.com/Nexthink/744000159632929",
-      "clearance": false
-    }
-  ],
   "lever:teamsnap": [],
   "greenhouse:sleepdoctor": [],
   "ashby:zilch": [],
@@ -1184,29 +1175,6 @@
   "ashby:obvio": [],
   "greenhouse:srsacquiom": [],
   "workday:levistraussandco.wd5.myworkdayjobs.com": [],
-  "ashby:engramme": [
-    {
-      "title": "Back-End Software Engineer (Co-op / extended internship)",
-      "company": "engramme",
-      "location": "San Francisco",
-      "url": "https://jobs.ashbyhq.com/engramme/9233d3f9-83d2-4967-ad97-176c11e16696",
-      "clearance": false
-    },
-    {
-      "title": "Full-Stack Software Engineer (Co-op / extended internship)",
-      "company": "engramme",
-      "location": "San Francisco",
-      "url": "https://jobs.ashbyhq.com/engramme/06517730-61e8-4e73-bd95-2816b391a9d2",
-      "clearance": false
-    },
-    {
-      "title": "Machine Learning Engineer (Co-op / extended internship)",
-      "company": "engramme",
-      "location": "San Francisco",
-      "url": "https://jobs.ashbyhq.com/engramme/36691537-e0fd-4aa9-9fcd-2618b433fac1",
-      "clearance": false
-    }
-  ],
   "workday:availity.wd1.myworkdayjobs.com": [],
   "greenhouse:superapp": [],
   "greenhouse:instead": [],
@@ -1250,29 +1218,6 @@
     }
   ],
   "workday:bcbsaz.wd1.myworkdayjobs.com": [],
-  "ashby:relling": [
-    {
-      "title": "Controls Engineering Intern",
-      "company": "relling",
-      "location": "San Francisco",
-      "url": "https://jobs.ashbyhq.com/Relling/7bd1608d-00e2-432a-b2ff-99ce92c13cf3",
-      "clearance": false
-    },
-    {
-      "title": "Robotics Software Engineering Intern",
-      "company": "relling",
-      "location": "San Francisco",
-      "url": "https://jobs.ashbyhq.com/Relling/fd72719f-24d6-4b1c-9e34-285d6a575e3e",
-      "clearance": false
-    },
-    {
-      "title": "Mechatronics Engineering Intern",
-      "company": "relling",
-      "location": "San Francisco",
-      "url": "https://jobs.ashbyhq.com/Relling/91369822-84d7-4d24-b2e8-287201f00acd",
-      "clearance": false
-    }
-  ],
   "greenhouse:argmax": [
     {
       "title": "On-device AI Frameworks Engineer (Intern)",
@@ -2283,106 +2228,6 @@
   "workday:desjardins.wd10.myworkdayjobs.com": [],
   "lever:telesat": [],
   "ashby:pivotrobotics": [],
-  "workday:nrel.wd5.myworkdayjobs.com": [
-    {
-      "title": "California Based Graduate Intern - Building Energy Modeling and Analysis",
-      "company": "nrel",
-      "location": "Los Angeles, CA",
-      "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Los-Angeles-CA/Los-Angeles-Based-Graduate-Intern---Building-Energy-Modeling-and-Analysis_R14264",
-      "clearance": false
-    },
-    {
-      "title": "Undergraduate / Graduate (Spring / Summer) Intern - Cyber Security Research – 5G",
-      "company": "nrel",
-      "location": "Golden, CO",
-      "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Undergraduate---Graduate--Spring---Summer--Intern---Cyber-Security-Research---5G_R14555",
-      "clearance": false
-    },
-    {
-      "title": "Graduate (10-12 weeks) Intern - AI/ML for Cybersecurity",
-      "company": "nrel",
-      "location": "2 Locations",
-      "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate--10-12-weeks--Intern---AI-ML-for-Cybersecurity_R14563",
-      "clearance": false
-    },
-    {
-      "title": "Undergraduate or Graduate (Year Round) Intern – Building Systems Engineering",
-      "company": "nrel",
-      "location": "2 Locations",
-      "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Undergraduate-or-Graduate--Year-Round--Intern---Building-Systems-Engineering_R14551",
-      "clearance": false
-    },
-    {
-      "title": "Graduate Intern – Power Data Analysis for AI Data Centers",
-      "company": "nrel",
-      "location": "2 Locations",
-      "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate-Intern---Power-Data-Analysis-for-AI-Data-Centers_R14575",
-      "clearance": false
-    },
-    {
-      "title": "Graduate Intern - LLM Reliability and Uncertainty for AI Science Assistants",
-      "company": "nrel",
-      "location": "2 Locations",
-      "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate-Intern---LLM-Reliability-and-Uncertainty-for-AI-Science-Assistants_R14416",
-      "clearance": false
-    },
-    {
-      "title": "Graduate Intern – Focused Ion Beam, Electron Microscopy, and Autonomous Characterization",
-      "company": "nrel",
-      "location": "Golden, CO",
-      "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate-Intern---Focused-Ion-Beam--Electron-Microscopy--and-Autonomous-Characterization_R14431",
-      "clearance": false
-    },
-    {
-      "title": "Graduate (Year-Round) Intern: Geospatial Data Science Modeling and Analysis",
-      "company": "nrel",
-      "location": "2 Locations",
-      "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate--Year-Round--Intern--Geospatial-Data-Science-Modeling-and-Analysis_R14510",
-      "clearance": false
-    },
-    {
-      "title": "Graduate Intern – Connected Vehicle (V2X) Communications Modeling and Traffic Simulation",
-      "company": "nrel",
-      "location": "Golden, CO",
-      "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate-Intern---Connected-Vehicle--V2X--Communications-Modeling-and-Traffic-Simulation_R14564",
-      "clearance": false
-    },
-    {
-      "title": "Undergraduate/Graduate (3-12 Month, Remote) Intern - Power System/Power Electronics Modeling",
-      "company": "nrel",
-      "location": "2 Locations",
-      "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Undergraduate-Graduate--3-12-Month--Remote--Intern---Power-System-Power-Electronics-Modeling_R14513",
-      "clearance": false
-    },
-    {
-      "title": "Graduate Internship - Power Grid Operation & Optimization (3-12 months)",
-      "company": "nrel",
-      "location": "Golden, CO",
-      "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate-Internship---Power-Grid-Operation---Optimization--3-12-months-_R14560",
-      "clearance": false
-    },
-    {
-      "title": "Graduate Internship (Year-Round) - AI/Machine Learning Time Series Modeling",
-      "company": "nrel",
-      "location": "Remote Site",
-      "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Remote-Site/Year-Round-Graduate-Internship---AI-Machine-Learning-Time-Series-Modeling_R14589",
-      "clearance": false
-    },
-    {
-      "title": "Graduate Intern  – Agentic AI-Driven Computational Synthesis of PGM-free Fuel Cell Catalysts",
-      "company": "nrel",
-      "location": "Golden, CO",
-      "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate-Intern----Agentic-AI-Driven-Computational-Synthesis-of-PGM-free-Fuel-Cell-Catalysts_R14571",
-      "clearance": false
-    },
-    {
-      "title": "Graduate (Year-Round) Intern – Modeling, Real-Time Simulation and Hardware in the Loop (HIL) Testing of Distribution Systems",
-      "company": "nrel",
-      "location": "Golden, CO",
-      "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate--Year-Round--Intern---Modeling--Real-Time-Simulation-and-Hardware-in-the-Loop--HIL--Testing-of-Distribution-Systems_R14483",
-      "clearance": false
-    }
-  ],
   "greenhouse:idme": [],
   "workday:cambridgeassociates.wd5.myworkdayjobs.com": [],
   "greenhouse:carta": [],
@@ -2863,15 +2708,6 @@
   "lever:azul": [],
   "greenhouse:verainstituteofjustice": [],
   "ashby:alphalifesci": [],
-  "greenhouse:hivefinancialsystems": [
-    {
-      "title": "Software Internship-2027 ",
-      "company": "hivefinancialsystems",
-      "location": "Atlanta, Georgia",
-      "url": "https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274887007",
-      "clearance": false
-    }
-  ],
   "lever:demiurgestudios": [],
   "lever:gravie": [],
   "ashby:zuru": [],
@@ -2940,7 +2776,6 @@
   "workable:texas-sports-academy-main": [],
   "workable:getbits": [],
   "workday:shawinc.wd1.myworkdayjobs.com": [],
-  "workable:anatomage": [],
   "ashby:parasail": [],
   "workday:msd.wd5.myworkdayjobs.com": [
     {
@@ -3847,15 +3682,6 @@
   "workable:continuum-resource-network": [],
   "workday:athene.wd5.myworkdayjobs.com": [],
   "workable:ripjar": [],
-  "lever:futo-org": [
-    {
-      "title": "Software Engineer - Internship 2027",
-      "company": "futo-org",
-      "location": "Austin, TX",
-      "url": "https://jobs.lever.co/futo-org/7dd9877a-9009-408d-aa50-623cd5153f70",
-      "clearance": false
-    }
-  ],
   "greenhouse:acog": [],
   "ashby:clasp-group": [],
   "ashby:phonic": [],
@@ -4791,15 +4617,6 @@
   ],
   "workday:agilitas.wd503.myworkdayjobs.com": [],
   "workable:elevation-autism-center": [],
-  "greenhouse:hearst": [
-    {
-      "title": "Software Engineering Intern",
-      "company": "hearst",
-      "location": "Carmel, IN, United States",
-      "url": "https://job-boards.greenhouse.io/hearst/jobs/4466334009",
-      "clearance": false
-    }
-  ],
   "lever:arcteryx.com": [],
   "greenhouse:archer56": [],
   "workday:bupa.wd3.myworkdayjobs.com": [],
@@ -5114,29 +4931,6 @@
     }
   ],
   "workday:fhlbtopeka.wd1.myworkdayjobs.com": [],
-  "smartrecruiters:solidigm": [
-    {
-      "title": "AI Software Engineer Intern",
-      "company": "Solidigm",
-      "location": "Longmont, CO, us",
-      "url": "https://jobs.smartrecruiters.com/Solidigm/744000165085689",
-      "clearance": false
-    },
-    {
-      "title": "Global Intern Program Manager",
-      "company": "Solidigm",
-      "location": "Rancho Cordova, CA, us",
-      "url": "https://jobs.smartrecruiters.com/Solidigm/744000164604549",
-      "clearance": false
-    },
-    {
-      "title": "AI Software Engineer Intern",
-      "company": "Solidigm",
-      "location": "San Jose, CA, us",
-      "url": "https://jobs.smartrecruiters.com/Solidigm/744000164417609",
-      "clearance": false
-    }
-  ],
   "greenhouse:aircapture": [],
   "workday:fermilab.wd5.myworkdayjobs.com": [],
   "workday:mvphealthcare.wd5.myworkdayjobs.com": [],
@@ -5242,13 +5036,6 @@
       "company": "fhlbi",
       "location": "Indianapolis",
       "url": "https://fhlbi.wd1.myworkdayjobs.com/en-US/FHLBI_Careers/job/Indianapolis/Model-Risk-Intern_R636",
-      "clearance": false
-    },
-    {
-      "title": "Long-Term Model Risk Intern",
-      "company": "fhlbi",
-      "location": "Indianapolis",
-      "url": "https://fhlbi.wd1.myworkdayjobs.com/en-US/FHLBI_Careers/job/Indianapolis/Long-Term-Model-Risk-Intern_R623",
       "clearance": false
     }
   ],
@@ -7091,22 +6878,6 @@
   ],
   "greenhouse:rfsmart": [],
   "workday:nisource.wd1.myworkdayjobs.com": [],
-  "greenhouse:usafacts": [
-    {
-      "title": "AI Product Intern",
-      "company": "usafacts",
-      "location": "Bellevue, WA",
-      "url": "https://job-boards.greenhouse.io/usafacts/jobs/4478239009",
-      "clearance": false
-    },
-    {
-      "title": "Technical Product Manager Intern",
-      "company": "usafacts",
-      "location": "Bellevue, WA",
-      "url": "https://job-boards.greenhouse.io/usafacts/jobs/4478253009",
-      "clearance": false
-    }
-  ],
   "ashby:swarmaero": [],
   "workday:floridatech.wd5.myworkdayjobs.com": [],
   "workday:sarahbush.wd1.myworkdayjobs.com": [],
@@ -7563,36 +7334,6 @@
   "ashby:multiplyai": [],
   "greenhouse:hrwallingford": [],
   "workable:arondite": [],
-  "workday:fireflyspace.wd115.myworkdayjobs.com": [
-    {
-      "title": "Internship - Software Engineering - Summer 2027",
-      "company": "fireflyspace",
-      "location": "Cedar Park, TX",
-      "url": "https://fireflyspace.wd115.myworkdayjobs.com/en-US/firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491",
-      "clearance": false
-    },
-    {
-      "title": "Internship - Systems Engineering - Summer 2027",
-      "company": "fireflyspace",
-      "location": "2 Locations",
-      "url": "https://fireflyspace.wd115.myworkdayjobs.com/en-US/firefly/job/Briggs-TX/Internship---Systems-Engineering---Summer-2027_JR100494",
-      "clearance": false
-    },
-    {
-      "title": "Internship - Launch Site Development - Summer 2027",
-      "company": "fireflyspace",
-      "location": "Cedar Park, TX",
-      "url": "https://fireflyspace.wd115.myworkdayjobs.com/en-US/firefly/job/Cedar-Park-TX/Internship---Launch-Site-Development---Summer-2027_JR100486",
-      "clearance": false
-    },
-    {
-      "title": "Internship - Guidance, Navigation, & Controls (GNC) - Summer 2027",
-      "company": "fireflyspace",
-      "location": "Cedar Park, TX",
-      "url": "https://fireflyspace.wd115.myworkdayjobs.com/en-US/firefly/job/Cedar-Park-TX/Internship---Guidance--Navigation----Controls--GNC----Summer-2027_JR100492",
-      "clearance": false
-    }
-  ],
   "greenhouse:vertexservicepartners": [],
   "greenhouse:appian": [
     {
@@ -8411,15 +8152,6 @@
   ],
   "ashby:spaice-tech": [],
   "greenhouse:gcmgrosvenor": [],
-  "ashby:winklevosscapital": [
-    {
-      "title": "Software Engineering Intern",
-      "company": "winklevosscapital",
-      "location": "New York City",
-      "url": "https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28",
-      "clearance": false
-    }
-  ],
   "lever:clearedge": [],
   "ashby:topline-pro": [],
   "ashby:redlygames": [],
@@ -9019,5 +8751,7 @@
   "smartrecruiters:derextechnologiesinc": [],
   "workday:plmarketing.wd12.myworkdayjobs.com": [],
   "workday:cornerstonenetwork.wd107.myworkdayjobs.com": [],
-  "workday:lbwl.wd12.myworkdayjobs.com": []
+  "workday:lbwl.wd12.myworkdayjobs.com": [],
+  "workable:chekhub": [],
+  "ashby:kognitos": []
 }
