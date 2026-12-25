@@ -2845,15 +2845,7 @@
   "workday:morganlewis.wd5.myworkdayjobs.com": [],
   "workable:drug-hunter": [],
   "workday:madixinc.wd12.myworkdayjobs.com": [],
-  "smartrecruiters:redbull": [
-    {
-      "title": "Internship AI Product Engineering",
-      "company": "RedBull",
-      "location": "Elsbethen, Salzburg, at",
-      "url": "https://jobs.smartrecruiters.com/RedBull/744000168171900",
-      "clearance": false
-    }
-  ],
+  "smartrecruiters:redbull": [],
   "workday:alkegen.wd5.myworkdayjobs.com": [],
   "greenhouse:offerup": [],
   "greenhouse:laskoproducts": [],
@@ -4624,6 +4616,13 @@
       "location": "Holland 16th St",
       "url": "https://gentex.wd5.myworkdayjobs.com/en-US/Gentex/job/Holland-16th-St/Business-Systems-Summer-Intern-2027_REQ026812",
       "clearance": false
+    },
+    {
+      "title": "UI/UX Design Summer Intern 2027",
+      "company": "gentex",
+      "location": "Zeeland, MI",
+      "url": "https://gentex.wd5.myworkdayjobs.com/en-US/Gentex/job/Zeeland-MI/UI-UX-Design-Summer-Intern-2027_REQ026809",
+      "clearance": false
     }
   ],
   "greenhouse:clear": [],
@@ -6259,7 +6258,6 @@
   "ashby:artificial.agency": [],
   "ashby:constellationspace": [],
   "ashby:makai-labs": [],
-  "workable:tokamak-energy": [],
   "workday:nrf.wd3.myworkdayjobs.com": [],
   "workday:bdc.wd10.myworkdayjobs.com": [],
   "smartrecruiters:iptglobal": [],
@@ -8735,20 +8733,6 @@
   "ashby:ria-money-transfer": [],
   "workday:crowe.wd12.myworkdayjobs.com": [
     {
-      "title": "AI Engineering Intern",
-      "company": "crowe",
-      "location": "Chicago IL USA",
-      "url": "https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/Chicago-IL-USA/AI-Engineering-Intern_R-51782",
-      "clearance": false
-    },
-    {
-      "title": "Accounting Advisory Intern",
-      "company": "crowe",
-      "location": "3 Locations",
-      "url": "https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/Chicago-IL-USA/Accounting-Advisory-Intern_R-71000",
-      "clearance": false
-    },
-    {
       "title": "MSFT AI Business Solutions Implementation Intern",
       "company": "crowe",
       "location": "4 Locations",
@@ -8990,5 +8974,50 @@
       "clearance": false
     }
   ],
-  "workday:nsu.wd501.myworkdayjobs.com": []
+  "workday:nsu.wd501.myworkdayjobs.com": [],
+  "workday:ancestry.wd501.myworkdayjobs.com": [
+    {
+      "title": "AI Discovery Co-Op - Agentic Personalization",
+      "company": "ancestry",
+      "location": "Remote",
+      "url": "https://ancestry.wd501.myworkdayjobs.com/en-US/Careers/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511",
+      "clearance": false
+    },
+    {
+      "title": "Product Manager Co-op – DNA to Family History (Bridges)",
+      "company": "ancestry",
+      "location": "Remote",
+      "url": "https://ancestry.wd501.myworkdayjobs.com/en-US/Careers/job/Remote/Product-Manager-Co-op---DNA-to-Family-History--Bridges-_R003505",
+      "clearance": false
+    }
+  ],
+  "lever:newwesterncorporate": [],
+  "workday:nmhs.wd108.myworkdayjobs.com": [],
+  "workday:brooklynpubliclibrary.wd12.myworkdayjobs.com": [
+    {
+      "title": "SUNY Summer Intern (IT Cybersecurity)",
+      "company": "brooklynpubliclibrary",
+      "location": "Central Library",
+      "url": "https://brooklynpubliclibrary.wd12.myworkdayjobs.com/en-US/BPL/job/Central-Library/SUNY-Summer-Intern--IT-Cybersecurity-_JR2026-439",
+      "clearance": false
+    },
+    {
+      "title": "SUNY Summer Intern (HR Learning & Development)",
+      "company": "brooklynpubliclibrary",
+      "location": "Central Library",
+      "url": "https://brooklynpubliclibrary.wd12.myworkdayjobs.com/en-US/BPL/job/Central-Library/SUNY-Summer-Intern--HR-Learning---Development-_JR2026-437",
+      "clearance": false
+    },
+    {
+      "title": "SUNY Summer Intern (Development - Individual Giving)",
+      "company": "brooklynpubliclibrary",
+      "location": "Central Library",
+      "url": "https://brooklynpubliclibrary.wd12.myworkdayjobs.com/en-US/BPL/job/Central-Library/SUNY-Summer-Intern--Development---Individual-Giving-_JR2026-448",
+      "clearance": false
+    }
+  ],
+  "smartrecruiters:derextechnologiesinc": [],
+  "workday:plmarketing.wd12.myworkdayjobs.com": [],
+  "workday:cornerstonenetwork.wd107.myworkdayjobs.com": [],
+  "workday:lbwl.wd12.myworkdayjobs.com": []
 }
