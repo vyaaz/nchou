@@ -8558,6 +8558,20 @@
   "lever:world-view-enterprises-inc.": [],
   "workday:takeda.wd502.myworkdayjobs.com": [
     {
+      "title": "2027 Summer Internship Program: Manufacturing Science AI/ML Intern",
+      "company": "takeda",
+      "location": "USA - IL - Round Lake - Drug Delivery",
+      "url": "https://takeda.wd502.myworkdayjobs.com/en-US/external/job/USA---IL---Round-Lake---Drug-Delivery/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Science-AI-ML-Intern_R0193740",
+      "clearance": false
+    },
+    {
+      "title": "2027 Summer Internship Program: Device Development Intern",
+      "company": "takeda",
+      "location": "Lexington, MA",
+      "url": "https://takeda.wd502.myworkdayjobs.com/en-US/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Device-Development-Intern_R0193499",
+      "clearance": false
+    },
+    {
       "title": "2027 Summer Internship Program: Operational Technology and Computerized Systems Engineering Validation Intern",
       "company": "takeda",
       "location": "Brooklyn Park, MN",
@@ -8569,13 +8583,6 @@
       "company": "takeda",
       "location": "Brooklyn Park, MN",
       "url": "https://takeda.wd502.myworkdayjobs.com/en-US/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Training-and-Development-Intern_R0193706",
-      "clearance": false
-    },
-    {
-      "title": "2027 Summer Internship Program: R&D Strategic Planning & Enablement AI, Analytic & Operational Excellence Intern",
-      "company": "takeda",
-      "location": "Boston, MA",
-      "url": "https://takeda.wd502.myworkdayjobs.com/en-US/external/job/Boston-MA/XMLNAME-2027-Summer-Internship-Program--R-D-Strategic-Planning---Enablement-AI--Analytic---Operational-Excellence-Intern_R0193683",
       "clearance": false
     }
   ],
@@ -8896,15 +8903,7 @@
   "lever:spineandsportsmed": [],
   "workday:puma.wd502.myworkdayjobs.com": [],
   "lever:mindy": [],
-  "greenhouse:tapestryenergy": [
-    {
-      "title": "2027 Intern, Software Engineering (Backend)",
-      "company": "tapestryenergy",
-      "location": "New York, NY",
-      "url": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002",
-      "clearance": false
-    }
-  ],
+  "greenhouse:tapestryenergy": [],
   "workday:keyera.wd10.myworkdayjobs.com": [],
   "workable:alloy-partners": [],
   "smartrecruiters:techo-bloc": [
@@ -8981,5 +8980,15 @@
   "workday:lithiumamericas.wd108.myworkdayjobs.com": [],
   "workday:onni.wd10.myworkdayjobs.com": [],
   "greenhouse:mrbeastyoutube": [],
-  "ashby:heron-power": []
+  "ashby:heron-power": [],
+  "workday:vibrantz.wd503.myworkdayjobs.com": [
+    {
+      "title": "Applied AI & Automation Intern",
+      "company": "vibrantz",
+      "location": "Houston, TX",
+      "url": "https://vibrantz.wd503.myworkdayjobs.com/en-US/vibrantzcareers/job/Houston-TX/Applied-AI---Automation-Intern_REQ269123",
+      "clearance": false
+    }
+  ],
+  "workday:nsu.wd501.myworkdayjobs.com": []
 }
