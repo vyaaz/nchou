@@ -5294,7 +5294,6 @@
   "workday:clr.wd5.myworkdayjobs.com": [],
   "ashby:kalshi": [],
   "ashby:bland": [],
-  "lever:robust-ai": [],
   "greenhouse:faire": [],
   "lever:significanceinc": [],
   "greenhouse:hp": [],
@@ -8753,5 +8752,8 @@
   "workday:cornerstonenetwork.wd107.myworkdayjobs.com": [],
   "workday:lbwl.wd12.myworkdayjobs.com": [],
   "workable:chekhub": [],
-  "ashby:kognitos": []
+  "ashby:kognitos": [],
+  "greenhouse:dept": [],
+  "ashby:sideshift": [],
+  "greenhouse:topsteptrader": []
 }
