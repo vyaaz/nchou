@@ -1453,7 +1453,6 @@
   "workday:restauranttechnologies.wd5.myworkdayjobs.com": [],
   "workday:fccfac.wd3.myworkdayjobs.com": [],
   "workday:academy.wd1.myworkdayjobs.com": [],
-  "workday:denverhealth.wd1.myworkdayjobs.com": [],
   "ashby:terminal": [],
   "workday:onto.wd1.myworkdayjobs.com": [],
   "workday:materion.wd5.myworkdayjobs.com": [],
@@ -5652,7 +5651,6 @@
       "clearance": false
     }
   ],
-  "workday:stoneridge.wd5.myworkdayjobs.com": [],
   "ashby:lilt-production": [],
   "workday:thinkbrg.wd5.myworkdayjobs.com": [
     {
@@ -8755,5 +8753,40 @@
   "ashby:kognitos": [],
   "greenhouse:dept": [],
   "ashby:sideshift": [],
-  "greenhouse:topsteptrader": []
+  "greenhouse:topsteptrader": [],
+  "ashby:zeromatter": [
+    {
+      "title": "Physics Simulation Research Engineering Intern",
+      "company": "zeromatter",
+      "location": "Zeromatter Technologies HQ",
+      "url": "https://jobs.ashbyhq.com/zeromatter/332ad3bc-66e9-414d-8f39-d7ac31282380",
+      "clearance": false
+    }
+  ],
+  "workday:selective.wd504.myworkdayjobs.com": [
+    {
+      "title": "IT Data Engineering Summer Internship – Charlotte, NC (Hybrid)",
+      "company": "selective",
+      "location": "Charlotte, NC",
+      "url": "https://selective.wd504.myworkdayjobs.com/en-US/selective_insurance_careers/job/Charlotte-NC/IT-Information-Management-Summer-Internship---Charlotte--NC--Hybrid-_JR100029",
+      "clearance": false
+    }
+  ],
+  "workable:altrenai": [
+    {
+      "title": "AI Data Science Intern (MAQR) - Summer 2027",
+      "company": "altrenai",
+      "location": "Santa Monica, California, United States",
+      "url": "https://apply.workable.com/j/AC536E5EE2",
+      "clearance": false
+    },
+    {
+      "title": "AI Data Science Intern (SOLT) - Summer 2027",
+      "company": "altrenai",
+      "location": "Santa Monica, California, United States",
+      "url": "https://apply.workable.com/j/263B34D737",
+      "clearance": false
+    }
+  ],
+  "lever:clovirtualfashion": []
 }
