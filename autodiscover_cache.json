@@ -2310,13 +2310,6 @@
       "clearance": false
     },
     {
-      "title": "Mechanical Solutions Architect Intern",
-      "company": "asteraearlycareer2027",
-      "location": "Seattle, WA",
-      "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4746898005",
-      "clearance": false
-    },
-    {
       "title": "Platform Software Diagnostics Intern",
       "company": "asteraearlycareer2027",
       "location": "San Jose, California",
@@ -6969,7 +6962,15 @@
   "smartrecruiters:nationalsoftwaremanagement1": [],
   "ashby:color-health": [],
   "lever:sprypointservices": [],
-  "greenhouse:clear": [],
+  "greenhouse:clear": [
+    {
+      "title": "Brand Protection & Security Intelligence Intern",
+      "company": "clear",
+      "location": "New York, New York, United States",
+      "url": "https://job-boards.greenhouse.io/clear/jobs/8506274",
+      "clearance": false
+    }
+  ],
   "greenhouse:silvus": [],
   "workday:acushnetgolf.wd12.myworkdayjobs.com": [],
   "lever:verisinsights": [],
@@ -7575,7 +7576,6 @@
   "lever:olo": [],
   "smartrecruiters:alto-shaam": [],
   "workday:repligen.wd108.myworkdayjobs.com": [],
-  "greenhouse:metron": [],
   "ashby:sauna.ai": [],
   "workday:williammary.wd12.myworkdayjobs.com": [],
   "lever:teamsnap": [],
@@ -8279,5 +8279,15 @@
   "ashby:castle": [],
   "greenhouse:i360technologiesinc": [],
   "ashby:chalk": [],
-  "greenhouse:darkwolfsolutions": []
+  "greenhouse:darkwolfsolutions": [],
+  "workday:amfam.wd1.myworkdayjobs.com": [
+    {
+      "title": "Summer 2027 Intern- Enterprise Platform Functions",
+      "company": "amfam",
+      "location": "2 Locations",
+      "url": "https://amfam.wd1.myworkdayjobs.com/en-US/AmFamGroupInternCareers/job/MA-Boston/Summer-2027-Intern--Enterprise-Platform-Functions_R39434",
+      "clearance": false
+    }
+  ],
+  "workday:tricorbraun.wd115.myworkdayjobs.com": []
 }
