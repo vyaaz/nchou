@@ -497,15 +497,6 @@
   "ashby:verne": [],
   "lever:gomaterials": [],
   "ashby:quadric": [],
-  "workday:spscommerce.wd108.myworkdayjobs.com": [
-    {
-      "title": "Software Engineer Intern",
-      "company": "spscommerce",
-      "location": "US MN Minneapolis Office",
-      "url": "https://spscommerce.wd108.myworkdayjobs.com/en-US/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1",
-      "clearance": false
-    }
-  ],
   "greenhouse:fairlife": [],
   "workday:sensata.wd1.myworkdayjobs.com": [],
   "workday:regions.wd5.myworkdayjobs.com": [],
@@ -1100,15 +1091,6 @@
   "ashby:terminal": [],
   "workday:onto.wd1.myworkdayjobs.com": [],
   "workday:hcad.wd5.myworkdayjobs.com": [],
-  "greenhouse:voyagertechnologiesinc": [
-    {
-      "title": "2027 Systems Engineering Intern ",
-      "company": "voyagertechnologiesinc",
-      "location": "Long Beach",
-      "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4423335009",
-      "clearance": false
-    }
-  ],
   "greenhouse:kasa": [],
   "workday:bcbsla.wd1.myworkdayjobs.com": [],
   "workday:jm.wd103.myworkdayjobs.com": [
@@ -3377,29 +3359,6 @@
   ],
   "workday:massgeneralbrigham.wd1.myworkdayjobs.com": [],
   "workday:ccf.wd1.myworkdayjobs.com": [],
-  "workday:rollsroyce.wd3.myworkdayjobs.com": [
-    {
-      "title": "Security Operations Intern",
-      "company": "rollsroyce",
-      "location": "Indianapolis",
-      "url": "https://rollsroyce.wd3.myworkdayjobs.com/en-US/Intern_Graduate/job/Indianapolis/Security-Operations-Intern_JR6163223",
-      "clearance": false
-    },
-    {
-      "title": "Enterprise AI & Automation – Summer Intern",
-      "company": "rollsroyce",
-      "location": "Novi",
-      "url": "https://rollsroyce.wd3.myworkdayjobs.com/en-US/Intern_Graduate/job/Novi/Enterprise-AI---Automation---Summer-Intern_JR6162881",
-      "clearance": false
-    },
-    {
-      "title": "Information System Security Officer (ISSO) Intern",
-      "company": "rollsroyce",
-      "location": "Indianapolis",
-      "url": "https://rollsroyce.wd3.myworkdayjobs.com/en-US/Intern_Graduate/job/Indianapolis/Information-System-Security-Officer--ISSO--Intern_JR6163225",
-      "clearance": false
-    }
-  ],
   "workday:cgm.wd3.myworkdayjobs.com": [],
   "workday:evergreenix.wd1.myworkdayjobs.com": [],
   "workday:snyk.wd103.myworkdayjobs.com": [],
@@ -3631,15 +3590,6 @@
     }
   ],
   "workday:assetmark.wd5.myworkdayjobs.com": [],
-  "greenhouse:sitimecorporation": [
-    {
-      "title": "Intern, Validation and Software | 1805   ",
-      "company": "sitimecorporation",
-      "location": "Arizona, Tempe",
-      "url": "https://job-boards.greenhouse.io/sitimecorporation/jobs/4452953009",
-      "clearance": false
-    }
-  ],
   "workday:cc.wd3.myworkdayjobs.com": [
     {
       "title": "Cyber Security Intern",
@@ -4315,15 +4265,6 @@
   "workday:dallascollege.wd1.myworkdayjobs.com": [],
   "workday:millerknoll.wd1.myworkdayjobs.com": [],
   "workday:jeffersonhealth.wd5.myworkdayjobs.com": [],
-  "ashby:qumulo": [
-    {
-      "title": "Software Development Engineer (Seattle) - Internship 2027",
-      "company": "qumulo",
-      "location": "Seattle (hybrid)",
-      "url": "https://jobs.ashbyhq.com/qumulo/43855947-3a85-4d1c-8b8e-e0c0ddcaf183",
-      "clearance": true
-    }
-  ],
   "workday:fifththird.wd5.myworkdayjobs.com": [],
   "workable:red-rabbit-robotics": [
     {
@@ -4825,7 +4766,15 @@
     }
   ],
   "workable:cogna": [],
-  "ashby:clera": [],
+  "ashby:clera": [
+    {
+      "title": "Product Engineer Intern, Mobile",
+      "company": "clera",
+      "location": "United States",
+      "url": "https://jobs.ashbyhq.com/Clera/07b5eb62-a8b8-418e-87a3-b18a9201b20a",
+      "clearance": false
+    }
+  ],
   "lever:evr": [
     {
       "title": "May 2027 Geographic Information Systems (GIS) Co-op",
@@ -5375,14 +5324,12 @@
   "workday:plusgrade.wd10.myworkdayjobs.com": [],
   "greenhouse:cariadinc": [],
   "ashby:conveo": [],
-  "workday:itw.wd5.myworkdayjobs.com": [],
   "workday:wiley.wd1.myworkdayjobs.com": [],
   "workday:multicare.wd1.myworkdayjobs.com": [],
   "workday:capitalpower.wd10.myworkdayjobs.com": [],
   "ashby:zetta2": [],
   "workday:vertexinc.wd1.myworkdayjobs.com": [],
   "workday:osc.wd3.myworkdayjobs.com": [],
-  "workday:greyco.wd108.myworkdayjobs.com": [],
   "workday:martinmarietta.wd5.myworkdayjobs.com": [
     {
       "title": "Intern, Data Scientist",
