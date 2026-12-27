@@ -3429,7 +3429,6 @@
   "ashby:seqholdings": [],
   "greenhouse:oldcastlebuildingenvelope": [],
   "ashby:ande": [],
-  "greenhouse:cobaltio": [],
   "smartrecruiters:loram1": [],
   "greenhouse:tpcengineeringholdingsllc": [],
   "greenhouse:thealleninstitute": [],
@@ -3863,7 +3862,6 @@
   "workable:luminance-1": [],
   "greenhouse:riversidenaturalfoodsltd": [],
   "workday:cambiumlearning.wd1.myworkdayjobs.com": [],
-  "workday:resolvetech.wd1.myworkdayjobs.com": [],
   "ashby:mossrobotics": [],
   "ashby:pika": [
     {
@@ -4896,7 +4894,6 @@
   "workday:itron.wd5.myworkdayjobs.com": [],
   "ashby:assorthealth": [],
   "greenhouse:haven": [],
-  "greenhouse:axiomaticai": [],
   "workday:bmo.wd3.myworkdayjobs.com": [],
   "workday:newbalance.wd1.myworkdayjobs.com": [],
   "ashby:ibotta": [
@@ -7528,7 +7525,6 @@
   "workday:newbraunfels.wd12.myworkdayjobs.com": [],
   "greenhouse:mergeworld": [],
   "ashby:fundingcircle": [],
-  "greenhouse:speechify": [],
   "ashby:hinge-health": [],
   "ashby:allica-bank": [],
   "lever:schmidt-entities": [],
@@ -7916,7 +7912,6 @@
   "smartrecruiters:krgtechnologyinc": [],
   "smartrecruiters:accenturefederalservices": [],
   "lever:dutch": [],
-  "greenhouse:taketwo": [],
   "ashby:tracebit": [],
   "ashby:usul": [],
   "smartrecruiters:achieve1": [],
@@ -8289,5 +8284,11 @@
       "clearance": false
     }
   ],
-  "workday:tricorbraun.wd115.myworkdayjobs.com": []
+  "workday:tricorbraun.wd115.myworkdayjobs.com": [],
+  "lever:promiserobotics": [],
+  "greenhouse:fedwritersinc": [],
+  "lever:wachter": [],
+  "lever:bellese": [],
+  "lever:nextech": [],
+  "workday:rocket.wd5.myworkdayjobs.com": []
 }
