@@ -8261,5 +8261,7 @@
       "clearance": false
     }
   ],
-  "workday:datarobot.wd1.myworkdayjobs.com": []
+  "workday:datarobot.wd1.myworkdayjobs.com": [],
+  "workday:newday.wd3.myworkdayjobs.com": [],
+  "workday:capitalauto.wd3.myworkdayjobs.com": []
 }
