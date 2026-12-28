@@ -3947,7 +3947,6 @@
   ],
   "greenhouse:alarmcom": [],
   "workday:risepoint.wd503.myworkdayjobs.com": [],
-  "workday:yai.wd5.myworkdayjobs.com": [],
   "workday:mcgill.wd3.myworkdayjobs.com": [],
   "workday:rochester.wd5.myworkdayjobs.com": [],
   "ashby:f40d14d9-07f4-403d-802b-37453deccf0a": [],
@@ -7376,7 +7375,15 @@
   "greenhouse:trelliswaretechnologies-newgrads": [],
   "workday:triumf.wd10.myworkdayjobs.com": [],
   "lever:syntronic": [],
-  "greenhouse:vast": [],
+  "greenhouse:vast": [
+    {
+      "title": "Space Food Systems Intern",
+      "company": "vast",
+      "location": "Long Beach, California, United States",
+      "url": "https://boards.greenhouse.io/vast/jobs/4738248006?gh_jid=4738248006",
+      "clearance": false
+    }
+  ],
   "ashby:jerry.ai": [],
   "greenhouse:artefact": [],
   "greenhouse:sleepdoctor": [],
@@ -8263,5 +8270,10 @@
   ],
   "workday:datarobot.wd1.myworkdayjobs.com": [],
   "workday:newday.wd3.myworkdayjobs.com": [],
-  "workday:capitalauto.wd3.myworkdayjobs.com": []
+  "workday:capitalauto.wd3.myworkdayjobs.com": [],
+  "workday:clark.wd503.myworkdayjobs.com": [],
+  "ashby:newtson": [],
+  "workday:gunvor.wd3.myworkdayjobs.com": [],
+  "workday:tucsonaz.wd1.myworkdayjobs.com": [],
+  "workday:rbfcu.wd503.myworkdayjobs.com": []
 }
