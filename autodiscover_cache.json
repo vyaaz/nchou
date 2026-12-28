@@ -2095,7 +2095,6 @@
     }
   ],
   "lever:azul": [],
-  "greenhouse:verainstituteofjustice": [],
   "ashby:zuru": [],
   "greenhouse:baidu": [
     {
@@ -2127,7 +2126,6 @@
       "clearance": false
     }
   ],
-  "ashby:mubi": [],
   "lever:kpler": [],
   "lever:great-gray-group": [],
   "workday:vanguard.wd5.myworkdayjobs.com": [],
@@ -2707,7 +2705,15 @@
   "workday:mars.wd3.myworkdayjobs.com": [],
   "workable:cornerstone-research-group-inc": [],
   "greenhouse:aperaaiinc": [],
-  "workday:acehardware.wd1.myworkdayjobs.com": [],
+  "workday:acehardware.wd1.myworkdayjobs.com": [
+    {
+      "title": "Retail Training Curriculum Development Internship - Summer 2027, Full Time (Paid/12 Weeks)",
+      "company": "acehardware",
+      "location": "IL - Oak Brook",
+      "url": "https://acehardware.wd1.myworkdayjobs.com/en-US/External/job/IL---Oak-Brook/Retail-Training-Curriculum-Development-Internship---Summer-2027--Full-Time--Paid-12-Weeks-_REQ-35336",
+      "clearance": false
+    }
+  ],
   "lever:spotify": [],
   "smartrecruiters:tbd20261012crowninnovationsinc": [],
   "workday:kokosing.wd5.myworkdayjobs.com": [],
@@ -3665,15 +3671,6 @@
     }
   ],
   "smartrecruiters:fortunebrands": [],
-  "greenhouse:labelbox": [
-    {
-      "title": "Cyber Security Intern (contract) ",
-      "company": "labelbox",
-      "location": "Remote, United States",
-      "url": "https://job-boards.greenhouse.io/labelbox/jobs/5177341007",
-      "clearance": false
-    }
-  ],
   "workable:responsiveads-inc": [],
   "smartrecruiters:springventuregroup1": [],
   "workday:elementfleet.wd3.myworkdayjobs.com": [],
@@ -8237,5 +8234,32 @@
   "lever:wachter": [],
   "lever:bellese": [],
   "lever:nextech": [],
-  "workday:rocket.wd5.myworkdayjobs.com": []
+  "workday:rocket.wd5.myworkdayjobs.com": [],
+  "workday:rakuten.wd1.myworkdayjobs.com": [],
+  "workday:tmnas.wd5.myworkdayjobs.com": [
+    {
+      "title": "Organizational Development and Training Internship/Summer Full-time - Hybrid, Bala Cynwyd, PA",
+      "company": "tmnas",
+      "location": "Bala Cynwyd, PA",
+      "url": "https://tmnas.wd5.myworkdayjobs.com/en-US/externalcareerstmnas/job/Bala-Cynwyd-PA/Organizational-Development-and-Training-Internship-Summer-Full-time---Hybrid--Bala-Cynwyd--PA_10001224",
+      "clearance": false
+    },
+    {
+      "title": "Business Analyst Intern - Hybrid, Bala Cynwyd, PA",
+      "company": "tmnas",
+      "location": "Bala Cynwyd, PA",
+      "url": "https://tmnas.wd5.myworkdayjobs.com/en-US/externalcareerstmnas/job/Bala-Cynwyd-PA/Business-Analyst-Intern---Hybrid--Bala-Cynwyd--PA_10001170",
+      "clearance": false
+    }
+  ],
+  "workday:alliancedata.wd5.myworkdayjobs.com": [
+    {
+      "title": "Intern - Rewards Development & Delivery",
+      "company": "alliancedata",
+      "location": "Columbus, OH",
+      "url": "https://alliancedata.wd5.myworkdayjobs.com/en-US/breadfinancial_us/job/Columbus-OH/Intern---Rewards-Development---Delivery_R1013392",
+      "clearance": false
+    }
+  ],
+  "workday:datarobot.wd1.myworkdayjobs.com": []
 }
