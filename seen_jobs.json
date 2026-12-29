@@ -7124,7 +7124,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10491603/2027-mba-leadership-development-program-mldp-intern"
   },
   "https://www.amazon.jobs/en/jobs/10492198/2027-mba-finance-leadership-development-program-fldp-internship": {
-    "title": "2027 MBA Finance Leadership Development Program (FLDP) Internship ",
+    "title": "2027 MBA Finance Leadership Development Program (FLDP) Internship",
     "url": "https://www.amazon.jobs/en/jobs/10492198/2027-mba-finance-leadership-development-program-fldp-internship"
   },
   "https://www.amazon.jobs/en/jobs/3139827/software-development-engineer-internship-vaga-para-mulheres-ies-latech": {
@@ -16976,8 +16976,8 @@
     "url": "https://go.vansh.nyc/1c7"
   },
   "https://go.vansh.nyc/1c9": {
-    "title": "Software Engineering Intern, Technology",
-    "url": "https://go.vansh.nyc/1c9"
+    "title": "Information Security Intern",
+    "url": "https://go.vansh.nyc/1C9"
   },
   "https://go.vansh.nyc/1ca": {
     "title": "AI Engineering Intern, Technology",
@@ -17036,8 +17036,8 @@
     "url": "https://go.vansh.nyc/1cQ"
   },
   "https://go.vansh.nyc/1cr": {
-    "title": "Software Engineering Intern",
-    "url": "https://go.vansh.nyc/1cr"
+    "title": "Cyber Research Intern",
+    "url": "https://go.vansh.nyc/1cR"
   },
   "https://go.vansh.nyc/1cs": {
     "title": "Software Security Intern",
@@ -39848,7 +39848,7 @@
     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4528230"
   },
   "https://recruiting.paylocity.com/recruiting/jobs/details/4507357": {
-    "title": "Software Design Engineer Intern - Onsite: Shakopee - MN",
+    "title": "Software Design Engineer Intern",
     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4507357"
   },
   "https://jobs.ashbyhq.com/clera/07b5eb62-a8b8-418e-87a3-b18a9201b20a": {
@@ -39986,5 +39986,165 @@
   "https://boards.greenhouse.io/vast/jobs/4738248006?gh_jid=4738248006": {
     "title": "Space Food Systems Intern",
     "url": "https://boards.greenhouse.io/vast/jobs/4738248006?gh_jid=4738248006"
+  },
+  "https://go.vansh.nyc/2br": {
+    "title": "Data Scientist Intern",
+    "url": "https://go.vansh.nyc/2bR"
+  },
+  "https://go.vansh.nyc/2bs": {
+    "title": "IT Software Engineer Intern",
+    "url": "https://go.vansh.nyc/2bS"
+  },
+  "https://go.vansh.nyc/2c2": {
+    "title": "Data Engineering Intern",
+    "url": "https://go.vansh.nyc/2c2"
+  },
+  "https://go.vansh.nyc/2c3": {
+    "title": "Agentic AI Developer Intern",
+    "url": "https://go.vansh.nyc/2c3"
+  },
+  "https://go.vansh.nyc/2c4": {
+    "title": "Full Stack Software Engineer Intern",
+    "url": "https://go.vansh.nyc/2c4"
+  },
+  "https://go.vansh.nyc/2c5": {
+    "title": "AI Engineering Intern",
+    "url": "https://go.vansh.nyc/2c5"
+  },
+  "https://go.vansh.nyc/2c6": {
+    "title": "Security Engineer Intern",
+    "url": "https://go.vansh.nyc/2c6"
+  },
+  "https://go.vansh.nyc/2c7": {
+    "title": "DevOps Engineer Intern",
+    "url": "https://go.vansh.nyc/2c7"
+  },
+  "https://go.vansh.nyc/2c8": {
+    "title": "Computational Research & Autonomous Systems Intern",
+    "url": "https://go.vansh.nyc/2c8"
+  },
+  "https://go.vansh.nyc/2ca": {
+    "title": "Analytics and AI Intern",
+    "url": "https://go.vansh.nyc/2ca"
+  },
+  "https://go.vansh.nyc/2cb": {
+    "title": "Test Engineering Software Development Intern",
+    "url": "https://go.vansh.nyc/2cb"
+  },
+  "https://go.vansh.nyc/2cd": {
+    "title": "Research Engineer Intern, Model Efficiency",
+    "url": "https://go.vansh.nyc/2cd"
+  },
+  "https://go.vansh.nyc/2ce": {
+    "title": "Software Development Intern, Data Center AI",
+    "url": "https://go.vansh.nyc/2ce"
+  },
+  "https://go.vansh.nyc/2ch": {
+    "title": "Software Engineer Intern",
+    "url": "https://go.vansh.nyc/2ch"
+  },
+  "https://go.vansh.nyc/2ci": {
+    "title": "Implementation Software Engineer Intern",
+    "url": "https://go.vansh.nyc/2ci"
+  },
+  "https://go.vansh.nyc/2cj": {
+    "title": "Implementation Software Engineer Intern",
+    "url": "https://go.vansh.nyc/2cj"
+  },
+  "https://go.vansh.nyc/2ck": {
+    "title": "Digital Technology Intern, Application Development",
+    "url": "https://go.vansh.nyc/2ck"
+  },
+  "https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292/application?embed=true": {
+    "title": "Embedded Software Engineer Intern",
+    "url": "https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292/application?embed=true"
+  },
+  "https://jobs.ashbyhq.com/cypherpunk/79b9582a-87bb-4540-86b9-06d2b4f30df5/application?embed=true": {
+    "title": "Software Engineer Intern",
+    "url": "https://jobs.ashbyhq.com/cypherpunk/79b9582a-87bb-4540-86b9-06d2b4f30df5/application?embed=true"
+  },
+  "https://careers.ibm.com/en_us/careers/jobdetail?jobid=130928": {
+    "title": "Hardware Developer Intern",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130928"
+  },
+  "https://jobs.ashbyhq.com/beli/25876312-d48f-4464-bf22-3080b0ed9187/application?embed=true": {
+    "title": "Data Science Intern",
+    "url": "https://jobs.ashbyhq.com/beli/25876312-d48f-4464-bf22-3080b0ed9187/application?embed=true"
+  },
+  "https://jobs.ashbyhq.com/beli/6650a9e5-30e8-4742-979c-7bc3efe0845b/application?embed=true": {
+    "title": "Software Engineer Intern",
+    "url": "https://jobs.ashbyhq.com/beli/6650a9e5-30e8-4742-979c-7bc3efe0845b/application?embed=true"
+  },
+  "https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=368&siteid=5839&pagetype=jobdetails&jobid=3767854": {
+    "title": "AI + Healthcare Intern - COACH College Program",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767854"
+  },
+  "https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=368&siteid=5839&pagetype=jobdetails&jobid=3767774": {
+    "title": "Machine Learning in Brain Image Analysis Intern - COACH College",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767774"
+  },
+  "https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=368&siteid=5839&pagetype=jobdetails&jobid=3777762": {
+    "title": "Software Engineer Intern",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777762"
+  },
+  "https://recruiting.paylocity.com/recruiting/jobs/details/4755845": {
+    "title": "Computational Research & Autonomous Systems Intern",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755845"
+  },
+  "https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=25307&siteid=5238&pagetype=jobdetails&jobid=3393474": {
+    "title": "IT / Software Intern",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3393474"
+  },
+  "https://2000recruiting.paylocity.com/recruiting/jobs/details/48121": {
+    "title": "Software Engineer Intern - AI Labs",
+    "url": "https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/48121"
+  },
+  "https://apply.workable.com/altrenai/j/ac536e5ee2/apply": {
+    "title": "AI Data Science Intern",
+    "url": "https://apply.workable.com/altrenai/j/AC536E5EE2/apply"
+  },
+  "https://apply.workable.com/altrenai/j/263b34d737/apply": {
+    "title": "AI Data Science Intern - Simulation Optimization and Reinforcement Learning",
+    "url": "https://apply.workable.com/altrenai/j/263B34D737/apply"
+  },
+  "https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=25771&siteid=5403&pagetype=jobdetails&jobid=302042": {
+    "title": "Software Intern 2",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302042"
+  },
+  "https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=25771&siteid=5403&pagetype=jobdetails&jobid=305469": {
+    "title": "Software Engineer 2 Intern",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305469"
+  },
+  "https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=25771&siteid=5403&pagetype=jobdetails&jobid=308347": {
+    "title": "Software Engineer 1 Intern",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308347"
+  },
+  "https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=25416&siteid=6007&pagetype=jobdetails&jobid=3397238": {
+    "title": "Power BI & Database Management Intern",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3397238"
+  },
+  "https://icims.pinpointhq.com/en/postings/6b95849e-bb5b-4920-9abd-0cd96da3e24f?ats=pinpointhq": {
+    "title": "Product Management Intern - Summer 2027",
+    "url": "https://icims.pinpointhq.com/en/postings/6b95849e-bb5b-4920-9abd-0cd96da3e24f?ats=pinpointhq"
+  },
+  "https://icims.pinpointhq.com/en/postings/e4ed33cf-6838-4be4-89e5-03c32a81f34b?ats=pinpointhq": {
+    "title": "Software Engineer Intern",
+    "url": "https://icims.pinpointhq.com/en/postings/e4ed33cf-6838-4be4-89e5-03c32a81f34b?ats=pinpointhq"
+  },
+  "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/product-management-mba-intern--gaming--content-creation--and-pc-ai---summer-2027_jr2028420": {
+    "title": "Product Management MBA Intern - Gaming, Content Creation, And PC AI",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420"
+  },
+  "https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9/apply": {
+    "title": "Data Center AI and Software Development Intern",
+    "url": "https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9/apply"
+  },
+  "https://racetrac.wd5.myworkdayjobs.com/en-us/ssc/job/200-galleria-parkway-se-suite-900-atlanta-ga-30339/software-development-intern_r10021044": {
+    "title": "Software Development Intern",
+    "url": "https://racetrac.wd5.myworkdayjobs.com/en-US/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044"
+  },
+  "https://energytransfer.wd503.myworkdayjobs.com/en-us/sunoco/job/newtown-square-pennsylvania/co-op-commercial-systems_jr_2610003274-1": {
+    "title": "Co-Op Commercial Systems",
+    "url": "https://energytransfer.wd503.myworkdayjobs.com/en-US/sunoco/job/Newtown-Square-Pennsylvania/Co-Op-Commercial-Systems_JR_2610003274-1"
   }
 }

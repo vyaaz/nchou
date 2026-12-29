@@ -1929,15 +1929,6 @@
   "workday:integralads.wd1.myworkdayjobs.com": [],
   "workday:vsp.wd1.myworkdayjobs.com": [],
   "lever:spawglass": [],
-  "ashby:leland": [
-    {
-      "title": "AI Education Intern",
-      "company": "leland",
-      "location": "Leland HQ - Lehi, UT",
-      "url": "https://jobs.ashbyhq.com/leland/94347c0b-273b-4c17-9987-563912629633",
-      "clearance": false
-    }
-  ],
   "workday:pfizer.wd1.myworkdayjobs.com": [
     {
       "title": "Data Analytics & AI Innovation Intern",
@@ -4104,15 +4095,15 @@
     {
       "title": "Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern",
       "company": "celonis",
-      "location": "New York, US, New York",
-      "url": "https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003",
+      "location": "Raleigh, US, North Carolina",
+      "url": "https://job-boards.greenhouse.io/celonis/jobs/8198760003?gh_jid=8198760003",
       "clearance": false
     },
     {
       "title": "Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern",
       "company": "celonis",
-      "location": "Raleigh, US, North Carolina",
-      "url": "https://job-boards.greenhouse.io/celonis/jobs/8198760003?gh_jid=8198760003",
+      "location": "New York, US, New York",
+      "url": "https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003",
       "clearance": false
     }
   ],
@@ -4839,7 +4830,6 @@
   "workday:itron.wd5.myworkdayjobs.com": [],
   "ashby:assorthealth": [],
   "greenhouse:haven": [],
-  "workday:bmo.wd3.myworkdayjobs.com": [],
   "workday:newbalance.wd1.myworkdayjobs.com": [],
   "ashby:ibotta": [
     {
@@ -6544,15 +6534,6 @@
   "lever:diamondfoundry": [],
   "ashby:january": [],
   "greenhouse:clockworksystems": [],
-  "ashby:bestow": [
-    {
-      "title": "Business Operations and AI Intern",
-      "company": "bestow",
-      "location": "Dallas, TX",
-      "url": "https://jobs.ashbyhq.com/bestow/df5ebc0c-435d-430b-b0e3-23f36cb0389d",
-      "clearance": false
-    }
-  ],
   "ashby:philolabs": [],
   "greenhouse:nisc": [],
   "greenhouse:keyfactorinccampusrecruiting": [
@@ -6580,7 +6561,6 @@
   "greenhouse:engelhart": [],
   "workday:velco.wd12.myworkdayjobs.com": [],
   "greenhouse:knowbe4": [],
-  "ashby:anrok": [],
   "ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": [],
   "workable:waggoner-financial": [
     {
@@ -7460,7 +7440,6 @@
   "greenhouse:waymark": [],
   "greenhouse:commerceiq": [],
   "lever:pointclickcare": [],
-  "smartrecruiters:experian": [],
   "workable:esgusa": [],
   "greenhouse:pharomanagement": [],
   "ashby:motorway": [],
@@ -8275,5 +8254,30 @@
   "ashby:newtson": [],
   "workday:gunvor.wd3.myworkdayjobs.com": [],
   "workday:tucsonaz.wd1.myworkdayjobs.com": [],
-  "workday:rbfcu.wd503.myworkdayjobs.com": []
+  "workday:rbfcu.wd503.myworkdayjobs.com": [],
+  "greenhouse:unlimitedtechnology": [],
+  "ashby:etched": [
+    {
+      "title": "Infrastructure Engineering & Projects Intern",
+      "company": "Etched",
+      "location": "San Jose",
+      "url": "https://jobs.ashbyhq.com/Etched/1a92048c-60e0-445b-a84e-8f008f1cf47b",
+      "clearance": true
+    }
+  ],
+  "workday:energytransfer.wd503.myworkdayjobs.com": [
+    {
+      "title": "Co-Op Commercial Systems",
+      "company": "energytransfer",
+      "location": "Newtown Square, Pennsylvania",
+      "url": "https://energytransfer.wd503.myworkdayjobs.com/en-US/sunoco/job/Newtown-Square-Pennsylvania/Co-Op-Commercial-Systems_JR_2610003274-1",
+      "clearance": false
+    }
+  ],
+  "smartrecruiters:bertelsmann-jobs": [],
+  "ashby:zable": [],
+  "ashby:npx": [],
+  "ashby:1five": [],
+  "workday:econicpartners.wd501.myworkdayjobs.com": [],
+  "ashby:allpurpose": []
 }
