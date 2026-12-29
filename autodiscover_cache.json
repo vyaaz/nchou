@@ -442,7 +442,7 @@
       "title": "Intern, FFBA Analytical Development",
       "company": "legendcareers",
       "location": "Somerset, New Jersey, United States",
-      "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4745147005",
+      "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4745128005",
       "clearance": false
     },
     {
@@ -945,13 +945,6 @@
       "location": "Sunnyvale, CA",
       "url": "https://jobs.ashbyhq.com/scout-ai/3b639e39-abd7-4a0c-9bea-e1cd0a72db99",
       "clearance": true
-    },
-    {
-      "title": "Embedded Software Engineer Intern (Summer 2027)",
-      "company": "scout-ai",
-      "location": "Sunnyvale, CA",
-      "url": "https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292",
-      "clearance": true
     }
   ],
   "workday:omers.wd3.myworkdayjobs.com": [],
@@ -1345,6 +1338,13 @@
       "company": "ifm-us",
       "location": "Abu Dhabi",
       "url": "https://jobs.lever.co/ifm-us/08930bb0-7ea7-4ace-a453-2e4cff4a11dc",
+      "clearance": false
+    },
+    {
+      "title": "AI Research Intern - Product",
+      "company": "ifm-us",
+      "location": "Sunnyvale, CA",
+      "url": "https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8",
       "clearance": false
     },
     {
@@ -8279,5 +8279,51 @@
   "ashby:npx": [],
   "ashby:1five": [],
   "workday:econicpartners.wd501.myworkdayjobs.com": [],
-  "ashby:allpurpose": []
+  "ashby:allpurpose": [],
+  "ashby:concept": [],
+  "ashby:base-power": [
+    {
+      "title": "Hardware Technical Program Management Intern",
+      "company": "base-power",
+      "location": "Austin, TX",
+      "url": "https://jobs.ashbyhq.com/base-power/c6228333-5f84-4363-9a3a-fd1dfb8ad1a2",
+      "clearance": false
+    },
+    {
+      "title": "Quantitative Developer Intern",
+      "company": "base-power",
+      "location": "Austin, TX",
+      "url": "https://jobs.ashbyhq.com/base-power/b6b2332e-1226-4575-b2c9-9e5258f2540e",
+      "clearance": false
+    },
+    {
+      "title": "Embedded Software Engineering Intern",
+      "company": "base-power",
+      "location": "Austin, TX",
+      "url": "https://jobs.ashbyhq.com/base-power/a8ee9a66-e90b-42c2-a4a2-28d997c3e8c7",
+      "clearance": false
+    },
+    {
+      "title": "Software Engineering Intern",
+      "company": "base-power",
+      "location": "Austin, TX",
+      "url": "https://jobs.ashbyhq.com/base-power/5353ea33-57d4-46fa-9a96-e392a3f841bc",
+      "clearance": false
+    },
+    {
+      "title": "Manufacturing Controls Engineering Intern",
+      "company": "base-power",
+      "location": "Austin, TX",
+      "url": "https://jobs.ashbyhq.com/base-power/6c56e236-888e-423d-9f68-764bd9a4742d",
+      "clearance": false
+    },
+    {
+      "title": "Power Systems Engineering Intern",
+      "company": "base-power",
+      "location": "Austin, TX",
+      "url": "https://jobs.ashbyhq.com/base-power/8397f115-7806-4911-a12b-6231852c3443",
+      "clearance": false
+    }
+  ],
+  "workday:wellsky.wd1.myworkdayjobs.com": []
 }
