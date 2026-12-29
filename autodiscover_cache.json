@@ -2495,15 +2495,7 @@
   "ashby:ema": [],
   "workable:raydar": [],
   "greenhouse:drivewealth": [],
-  "lever:allegiantair": [
-    {
-      "title": "Intern, Safety and Security - Summer 2027",
-      "company": "allegiantair",
-      "location": "Las Vegas, NV",
-      "url": "https://jobs.lever.co/allegiantair/e3de3667-7288-46b2-b004-f4777f75f6de",
-      "clearance": false
-    }
-  ],
+  "lever:allegiantair": [],
   "workday:faithtechnologies.wd1.myworkdayjobs.com": [],
   "greenhouse:sparksoftcorporation": [],
   "ashby:aurelian": [],
@@ -2786,10 +2778,10 @@
   "ashby:category-labs": [],
   "workday:elevancehealth.wd1.myworkdayjobs.com": [
     {
-      "title": "Behavioral Health Product Management Intern- Summer 2027",
+      "title": "Commercial Product Development Intern- Summer 2027",
       "company": "elevancehealth",
       "location": "GA-ATLANTA, 740 W PEACHTREE ST NW",
-      "url": "https://elevancehealth.wd1.myworkdayjobs.com/en-US/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Behavioral-Health-Product-Management-Intern--Summer-2027_JR211600-1",
+      "url": "https://elevancehealth.wd1.myworkdayjobs.com/en-US/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Commercial-Product-Development-Intern--Summer-2027_JR214994",
       "clearance": false
     }
   ],
@@ -3572,7 +3564,22 @@
   "workday:bdx.wd1.myworkdayjobs.com": [],
   "greenhouse:audaxgroup": [],
   "greenhouse:worldsurfleague": [],
-  "smartrecruiters:cityofphiladelphia": [],
+  "smartrecruiters:cityofphiladelphia": [
+    {
+      "title": "Planning and Development - Archival Intern",
+      "company": "CityofPhiladelphia",
+      "location": "Philadelphia, PA, us",
+      "url": "https://jobs.smartrecruiters.com/CityofPhiladelphia/744000169271349",
+      "clearance": false
+    },
+    {
+      "title": "H.O.M.E Optimization Intern",
+      "company": "CityofPhiladelphia",
+      "location": "Philadelphia, PA, us",
+      "url": "https://jobs.smartrecruiters.com/CityofPhiladelphia/744000169261919",
+      "clearance": false
+    }
+  ],
   "greenhouse:assuredguaranty": [],
   "workable:trycaddi": [],
   "greenhouse:eudia": [],
@@ -7048,6 +7055,13 @@
   "ashby:beamery": [],
   "greenhouse:sharpelectronics": [
     {
+      "title": "AI & Automation Summer Intern",
+      "company": "sharpelectronics",
+      "location": "Montvale, New Jersey, United States",
+      "url": "https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009",
+      "clearance": false
+    },
+    {
       "title": "Summer IT AI Intern",
       "company": "sharpelectronics",
       "location": "Montvale, New Jersey, United States",
@@ -7104,7 +7118,22 @@
   "greenhouse:9thwayinsignia": [],
   "greenhouse:bridgewater89": [],
   "lever:wintermute-trading": [],
-  "lever:cologix": [],
+  "lever:cologix": [
+    {
+      "title": "Summer Internship - Billing Financial Systems",
+      "company": "cologix",
+      "location": "Denver,  CO",
+      "url": "https://jobs.lever.co/cologix/696d61e4-09d0-4d9b-9c95-61728d477b50",
+      "clearance": false
+    },
+    {
+      "title": "Summer Internship: Solutions Engineering",
+      "company": "cologix",
+      "location": "Denver,  CO",
+      "url": "https://jobs.lever.co/cologix/7b42871a-5a97-45da-997e-b42f4e3f1545",
+      "clearance": false
+    }
+  ],
   "ashby:flock": [],
   "ashby:baba": [],
   "greenhouse:beyondtrust": [],
@@ -8325,5 +8354,33 @@
       "clearance": false
     }
   ],
-  "workday:wellsky.wd1.myworkdayjobs.com": []
+  "workday:wellsky.wd1.myworkdayjobs.com": [],
+  "ashby:beli": [
+    {
+      "title": "Software Engineer Intern - Summer 2027",
+      "company": "beli",
+      "location": "New York City",
+      "url": "https://jobs.ashbyhq.com/Beli/6650a9e5-30e8-4742-979c-7bc3efe0845b",
+      "clearance": false
+    },
+    {
+      "title": "Data Science Intern - Summer 2027",
+      "company": "beli",
+      "location": "New York City",
+      "url": "https://jobs.ashbyhq.com/Beli/25876312-d48f-4464-bf22-3080b0ed9187",
+      "clearance": false
+    }
+  ],
+  "workday:aamc.wd5.myworkdayjobs.com": [],
+  "smartrecruiters:ournationalconversation": [
+    {
+      "title": "Software Development Intern",
+      "company": "OurNationalConversation",
+      "location": "Los Angeles, CA, us",
+      "url": "https://jobs.smartrecruiters.com/OurNationalConversation/744000169149440",
+      "clearance": false
+    }
+  ],
+  "workday:irhythmtech.wd5.myworkdayjobs.com": [],
+  "greenhouse:techary": []
 }
