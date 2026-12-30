@@ -2541,7 +2541,6 @@
   "greenhouse:headlandstechnologiesllc": [],
   "workday:munters.wd3.myworkdayjobs.com": [],
   "greenhouse:aisi": [],
-  "ashby:relayfi": [],
   "ashby:valstad": [],
   "greenhouse:evolver": [],
   "workday:waystar.wd1.myworkdayjobs.com": [],
@@ -2772,7 +2771,6 @@
     }
   ],
   "ashby:epianeuro": [],
-  "workday:musc.wd1.myworkdayjobs.com": [],
   "workday:wonder.wd1.myworkdayjobs.com": [],
   "greenhouse:stateaffairs": [],
   "ashby:category-labs": [],
@@ -3639,7 +3637,22 @@
   "lever:sunsrce": [],
   "lever:make-rain": [],
   "smartrecruiters:knobelsdorffenterprises": [],
-  "workday:msigna.wd5.myworkdayjobs.com": [],
+  "workday:msigna.wd5.myworkdayjobs.com": [
+    {
+      "title": "Partnerships Development Intern",
+      "company": "msigna",
+      "location": "NY-NYC (Ave of Americas)",
+      "url": "https://msigna.wd5.myworkdayjobs.com/en-US/MSTC/job/NY-NYC-Ave-of-Americas/Marketing---Partnerships-Intern_JR-001008",
+      "clearance": false
+    },
+    {
+      "title": "Data Engineering Intern",
+      "company": "msigna",
+      "location": "NY-NYC (Ave of Americas)",
+      "url": "https://msigna.wd5.myworkdayjobs.com/en-US/MSTC/job/NY-NYC-Ave-of-Americas/Data-Engineering-Intern_JR-001089",
+      "clearance": false
+    }
+  ],
   "workday:alliedsolutions.wd501.myworkdayjobs.com": [
     {
       "title": "Product Management Intern - Risk Management",
@@ -3891,7 +3904,6 @@
       "clearance": false
     }
   ],
-  "greenhouse:oura": [],
   "lever:camstex": [
     {
       "title": "APM Predictive Analytics Engineer Intern",
@@ -4497,15 +4509,6 @@
       "company": "marmon",
       "location": "Chicago, IL",
       "url": "https://marmon.wd501.myworkdayjobs.com/en-US/Marmon_Careers/job/Chicago-IL/Business-Analyst-Intern_JR0000047446-1",
-      "clearance": false
-    }
-  ],
-  "workday:envista.wd1.myworkdayjobs.com": [
-    {
-      "title": "Research and Development Intern",
-      "company": "envista",
-      "location": "United States of America,  Texas,  Lubbock",
-      "url": "https://envista.wd1.myworkdayjobs.com/en-US/envistacareers/job/United-States-of-America--Texas--Lubbock/Research-and-Development-Intern_R5027451",
       "clearance": false
     }
   ],
@@ -5279,7 +5282,6 @@
       "clearance": false
     }
   ],
-  "workday:intelogix.wd108.myworkdayjobs.com": [],
   "greenhouse:nasdaq": [],
   "ashby:walrusfi": [],
   "lever:hive": [],
@@ -5639,6 +5641,13 @@
       "company": "greenheckgroup",
       "location": "Schofield Facility 19 - MDC",
       "url": "https://greenheckgroup.wd504.myworkdayjobs.com/en-US/external/job/Schofield-Facility-19---MDC/Controls-Engineer-Co-op_JR104678",
+      "clearance": false
+    },
+    {
+      "title": "Sourcing Data Systems Co-op",
+      "company": "greenheckgroup",
+      "location": "Schofield, WI",
+      "url": "https://greenheckgroup.wd504.myworkdayjobs.com/en-US/external/job/Schofield-WI/Sourcing-Data-Systems-Co-op_JR104688",
       "clearance": false
     },
     {
@@ -7241,7 +7250,6 @@
   "greenhouse:northmarq": [],
   "smartrecruiters:msxinternational": [],
   "smartrecruiters:papercutsoftware": [],
-  "workday:recar.wd108.myworkdayjobs.com": [],
   "ashby:blissway": [],
   "workable:ubds": [],
   "workable:drug-hunter": [],
@@ -7484,7 +7492,6 @@
   "workable:seeq": [],
   "greenhouse:blend": [],
   "ashby:bagsfm": [],
-  "ashby:klue": [],
   "smartrecruiters:culinagroup1": [],
   "smartrecruiters:genomicsengland": [],
   "ashby:relationrx": [],
@@ -7597,15 +7604,6 @@
   "smartrecruiters:stefanini1": [],
   "greenhouse:verifone": [],
   "greenhouse:nimblerobotics": [],
-  "greenhouse:glydways": [
-    {
-      "title": "Autonomy Software Engineering Intern",
-      "company": "glydways",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/glydways/jobs/5340331007",
-      "clearance": false
-    }
-  ],
   "greenhouse:atomicobject": [],
   "greenhouse:blockchain": [],
   "workday:kencogroup.wd12.myworkdayjobs.com": [],
@@ -7904,7 +7902,6 @@
   "greenhouse:cognitiv": [],
   "greenhouse:dillards": [],
   "smartrecruiters:eataly": [],
-  "ashby:eliseai": [],
   "ashby:authorium": [],
   "ashby:longitudelabs": [],
   "lever:bloomon": [],
@@ -8360,7 +8357,6 @@
       "clearance": false
     }
   ],
-  "workday:aamc.wd5.myworkdayjobs.com": [],
   "smartrecruiters:ournationalconversation": [
     {
       "title": "Software Development Intern",
@@ -8390,5 +8386,9 @@
   "workday:giro.wd10.myworkdayjobs.com": [],
   "ashby:altis": [],
   "workday:theclaremontcolleges.wd1.myworkdayjobs.com": [],
-  "workday:jdgroupnam.wd1.myworkdayjobs.com": []
+  "workday:jdgroupnam.wd1.myworkdayjobs.com": [],
+  "workday:alation.wd503.myworkdayjobs.com": [],
+  "workday:equinor.wd3.myworkdayjobs.com": [],
+  "workday:nasdaq.wd1.myworkdayjobs.com": [],
+  "workday:cni.wd503.myworkdayjobs.com": []
 }
