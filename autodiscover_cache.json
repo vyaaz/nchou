@@ -3375,7 +3375,6 @@
     }
   ],
   "ashby:seqholdings": [],
-  "greenhouse:oldcastlebuildingenvelope": [],
   "ashby:ande": [],
   "smartrecruiters:loram1": [],
   "greenhouse:tpcengineeringholdingsllc": [],
@@ -8390,5 +8389,6 @@
   "ashby:kepora": [],
   "workday:giro.wd10.myworkdayjobs.com": [],
   "ashby:altis": [],
-  "workday:theclaremontcolleges.wd1.myworkdayjobs.com": []
+  "workday:theclaremontcolleges.wd1.myworkdayjobs.com": [],
+  "workday:jdgroupnam.wd1.myworkdayjobs.com": []
 }
