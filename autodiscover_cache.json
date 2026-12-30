@@ -5750,13 +5750,6 @@
       "location": "Austin, TX",
       "url": "https://jobs.ashbyhq.com/allen-control-systems/9945f76d-6d03-45f0-b431-fc69d31f5476",
       "clearance": true
-    },
-    {
-      "title": "Computer Vision/Machine Learning Intern, 2027",
-      "company": "allen-control-systems",
-      "location": "Austin, TX",
-      "url": "https://jobs.ashbyhq.com/allen-control-systems/a7831fef-7125-4c03-b828-5f0472989037",
-      "clearance": true
     }
   ],
   "greenhouse:ecjobb": [
@@ -7605,7 +7598,15 @@
   "smartrecruiters:stefanini1": [],
   "greenhouse:verifone": [],
   "greenhouse:nimblerobotics": [],
-  "greenhouse:glydways": [],
+  "greenhouse:glydways": [
+    {
+      "title": "Autonomy Software Engineering Intern",
+      "company": "glydways",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/glydways/jobs/5340331007",
+      "clearance": false
+    }
+  ],
   "greenhouse:atomicobject": [],
   "greenhouse:blockchain": [],
   "workday:kencogroup.wd12.myworkdayjobs.com": [],
@@ -8383,5 +8384,11 @@
       "url": "https://job-boards.greenhouse.io/hpiq/jobs/6230959004",
       "clearance": false
     }
-  ]
+  ],
+  "workday:bcbsri.wd1.myworkdayjobs.com": [],
+  "workday:alfa.wd3.myworkdayjobs.com": [],
+  "ashby:kepora": [],
+  "workday:giro.wd10.myworkdayjobs.com": [],
+  "ashby:altis": [],
+  "workday:theclaremontcolleges.wd1.myworkdayjobs.com": []
 }
