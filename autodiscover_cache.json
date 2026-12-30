@@ -3730,13 +3730,6 @@
       "location": "Seattle, WA, US",
       "url": "https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29",
       "clearance": true
-    },
-    {
-      "title": "June 2027 Co-Op Software Engineer - Hardware Test - 6381",
-      "company": "shield",
-      "location": "Seattle, WA, US",
-      "url": "https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333",
-      "clearance": false
     }
   ],
   "ashby:formulary": [],
@@ -4142,7 +4135,6 @@
       "clearance": false
     }
   ],
-  "workable:rockstar-3": [],
   "greenhouse:themjcos": [
     {
       "title": "Pharmacy Consultant Internship",
@@ -4524,7 +4516,6 @@
   "workday:venerable.wd5.myworkdayjobs.com": [],
   "workday:fanniemae.wd1.myworkdayjobs.com": [],
   "greenhouse:eqtcorporation": [],
-  "workday:coloradomesa.wd501.myworkdayjobs.com": [],
   "ashby:inductive-automation-llc": [],
   "workday:ameresco.wd5.myworkdayjobs.com": [],
   "ashby:machinacognita": [],
@@ -6948,15 +6939,7 @@
   "ashby:radiant-industries": [],
   "greenhouse:assystinc": [],
   "greenhouse:soci": [],
-  "workday:united.wd108.myworkdayjobs.com": [
-    {
-      "title": "Intern - Global Network Planning, Alliances & United Express (Summer 2027)",
-      "company": "united",
-      "location": "WHQ - Corporate Support Center Willis Tower",
-      "url": "https://united.wd108.myworkdayjobs.com/en-US/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Intern---Global-Network-Planning--Alliances---United-Express--Summer-2027-_WHQ00026411",
-      "clearance": false
-    }
-  ],
+  "workday:united.wd108.myworkdayjobs.com": [],
   "workday:worldpac.wd108.myworkdayjobs.com": [],
   "ashby:inclined": [],
   "greenhouse:greenhouse": [],
@@ -7071,7 +7054,6 @@
   ],
   "ashby:voyant-photonics": [],
   "smartrecruiters:blend360": [],
-  "greenhouse:testlio": [],
   "greenhouse:acog": [],
   "ashby:redlygames": [],
   "smartrecruiters:entain": [],
@@ -7124,6 +7106,13 @@
       "company": "cologix",
       "location": "Denver,  CO",
       "url": "https://jobs.lever.co/cologix/696d61e4-09d0-4d9b-9c95-61728d477b50",
+      "clearance": false
+    },
+    {
+      "title": "Summer Internship - Data Center AI and Software Development",
+      "company": "cologix",
+      "location": "Columbus, OH",
+      "url": "https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9",
       "clearance": false
     },
     {
@@ -8382,5 +8371,17 @@
     }
   ],
   "workday:irhythmtech.wd5.myworkdayjobs.com": [],
-  "greenhouse:techary": []
+  "greenhouse:techary": [],
+  "workday:one10llc.wd108.myworkdayjobs.com": [],
+  "workday:daveandbusters.wd1.myworkdayjobs.com": [],
+  "workday:bonterra.wd1.myworkdayjobs.com": [],
+  "greenhouse:hpiq": [
+    {
+      "title": "Experience Design Intern (Summer 2027)",
+      "company": "hpiq",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/hpiq/jobs/6230959004",
+      "clearance": false
+    }
+  ]
 }
