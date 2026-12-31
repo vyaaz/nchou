@@ -1730,13 +1730,6 @@
   "workday:imh.wd108.myworkdayjobs.com": [],
   "workday:situsamc.wd1.myworkdayjobs.com": [
     {
-      "title": "Intern, Appraisal & Consulting (Part-Time)",
-      "company": "situsamc",
-      "location": "West Des Moines, IA",
-      "url": "https://situsamc.wd1.myworkdayjobs.com/en-US/SitusAMC/job/West-Des-Moines-IA/Intern--Appraisal---Consulting--Part-Time-_JR03126",
-      "clearance": false
-    },
-    {
       "title": "Intern, Appraisal & Consulting",
       "company": "situsamc",
       "location": "West Des Moines, IA",
@@ -8442,5 +8435,26 @@
   "workday:oxford.wd5.myworkdayjobs.com": [],
   "ashby:terac": [],
   "workday:pinerest.wd5.myworkdayjobs.com": [],
-  "workday:pjm.wd5.myworkdayjobs.com": []
+  "workday:pjm.wd5.myworkdayjobs.com": [],
+  "lever:acds": [
+    {
+      "title": "Part-Time AI Operations Intern",
+      "company": "acds",
+      "location": "Lowell, AR",
+      "url": "https://jobs.lever.co/acds/b0349ef4-15e9-4a0f-873f-b6a10fac1e59",
+      "clearance": false
+    }
+  ],
+  "workday:ccc.wd5.myworkdayjobs.com": [],
+  "greenhouse:karmanspacedefense": [],
+  "workday:franklintempleton.wd5.myworkdayjobs.com": [],
+  "smartrecruiters:sia": [
+    {
+      "title": "Final Year Internship - Consultant - CIO, Data & AI Advisory",
+      "company": "Sia",
+      "location": "Lyon, Auvergne-Rhône-Alpes, fr",
+      "url": "https://jobs.smartrecruiters.com/Sia/744000167473989",
+      "clearance": false
+    }
+  ]
 }
