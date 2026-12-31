@@ -3242,17 +3242,10 @@
   "workday:maersk.wd3.myworkdayjobs.com": [],
   "workday:graco.wd501.myworkdayjobs.com": [
     {
-      "title": "AI Intern",
+      "title": "AI intern",
       "company": "graco",
       "location": "Dayton, Minnesota, USA (French Lake)",
-      "url": "https://graco.wd501.myworkdayjobs.com/en-US/Graco_Careers/job/Dayton-Minnesota-USA-French-Lake/AI-Intern_R0023511-1",
-      "clearance": false
-    },
-    {
-      "title": "Cybersecurity Intern",
-      "company": "graco",
-      "location": "Dayton, Minnesota, USA (French Lake)",
-      "url": "https://graco.wd501.myworkdayjobs.com/en-US/Graco_Careers/job/Dayton-Minnesota-USA-French-Lake/Cybersecurity-Intern_R0023516",
+      "url": "https://graco.wd501.myworkdayjobs.com/en-US/Graco_Careers/job/Dayton-Minnesota-USA-French-Lake/AI-intern_R0023512",
       "clearance": false
     }
   ],
@@ -3678,6 +3671,13 @@
   "workday:elementfleet.wd3.myworkdayjobs.com": [],
   "lever:rosaiclabs": [
     {
+      "title": "Platforms - Intern",
+      "company": "rosaiclabs",
+      "location": "Santa Clara, CA",
+      "url": "https://jobs.lever.co/rosaiclabs/ee22c3b4-9a3d-433d-adb2-6bb0affb126c",
+      "clearance": false
+    },
+    {
       "title": "Software Engineering - Intern",
       "company": "rosaiclabs",
       "location": "Santa Clara, CA",
@@ -3685,15 +3685,7 @@
       "clearance": false
     }
   ],
-  "workday:dtna.wd5.myworkdayjobs.com": [
-    {
-      "title": "IT Developer Analyst Intern",
-      "company": "dtna",
-      "location": "Mount Holly, NC US",
-      "url": "https://dtna.wd5.myworkdayjobs.com/en-US/dtna_affiliate/job/Mount-Holly-NC-US/IT-Developer-Analyst-Intern_DT-20681-1",
-      "clearance": false
-    }
-  ],
+  "workday:dtna.wd5.myworkdayjobs.com": [],
   "workday:colpipe.wd1.myworkdayjobs.com": [],
   "ashby:espa": [],
   "workable:thorlabs": [],
@@ -6614,29 +6606,7 @@
   ],
   "ashby:podium-automation": [],
   "workable:commonai": [],
-  "workday:crowe.wd12.myworkdayjobs.com": [
-    {
-      "title": "MSFT AI Business Solutions Implementation Intern",
-      "company": "crowe",
-      "location": "4 Locations",
-      "url": "https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/Chicago-IL-USA/D365-ERP-Implementation-Intern_R-71037",
-      "clearance": false
-    },
-    {
-      "title": "Data Analytics Developer Intern",
-      "company": "crowe",
-      "location": "Chicago IL USA",
-      "url": "https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/Chicago-IL-USA/Data-Analytics-Developer-Intern_R-71041",
-      "clearance": false
-    },
-    {
-      "title": "Machine Learning Intern",
-      "company": "crowe",
-      "location": "36 Locations",
-      "url": "https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/Chicago-IL-USA/Machine-Learning-Intern_R-71005",
-      "clearance": false
-    }
-  ],
+  "workday:crowe.wd12.myworkdayjobs.com": [],
   "workday:veteransunited.wd1.myworkdayjobs.com": [],
   "workday:lifefitness.wd1.myworkdayjobs.com": [],
   "workable:burford-capital": [],
@@ -8244,15 +8214,7 @@
   "greenhouse:i360technologiesinc": [],
   "ashby:chalk": [],
   "greenhouse:darkwolfsolutions": [],
-  "workday:amfam.wd1.myworkdayjobs.com": [
-    {
-      "title": "Summer 2027 Intern- Enterprise Platform Functions",
-      "company": "amfam",
-      "location": "2 Locations",
-      "url": "https://amfam.wd1.myworkdayjobs.com/en-US/AmFamGroupInternCareers/job/MA-Boston/Summer-2027-Intern--Enterprise-Platform-Functions_R39434",
-      "clearance": false
-    }
-  ],
+  "workday:amfam.wd1.myworkdayjobs.com": [],
   "workday:tricorbraun.wd115.myworkdayjobs.com": [],
   "lever:promiserobotics": [],
   "greenhouse:fedwritersinc": [],
@@ -8456,5 +8418,45 @@
       "url": "https://jobs.smartrecruiters.com/Sia/744000167473989",
       "clearance": false
     }
-  ]
+  ],
+  "greenhouse:onyxodds": [],
+  "workday:tplink.wd503.myworkdayjobs.com": [],
+  "workday:rxo.wd501.myworkdayjobs.com": [],
+  "workday:varsitybrands.wd503.myworkdayjobs.com": [],
+  "workday:resurgent.wd1.myworkdayjobs.com": [],
+  "workday:gnw.wd1.myworkdayjobs.com": [],
+  "workday:agilitas.wd503.myworkdayjobs.com": [],
+  "workday:sglottery.wd5.myworkdayjobs.com": [],
+  "workday:lyten.wd503.myworkdayjobs.com": [],
+  "workday:kauffman.wd1.myworkdayjobs.com": [
+    {
+      "title": "Business Analyst Intern",
+      "company": "kauffman",
+      "location": "Headquarters",
+      "url": "https://kauffman.wd1.myworkdayjobs.com/en-US/External/job/Headquarters/Business-Analyst-Intern_R216",
+      "clearance": false
+    },
+    {
+      "title": "Data & AI Analyst Intern",
+      "company": "kauffman",
+      "location": "Headquarters",
+      "url": "https://kauffman.wd1.myworkdayjobs.com/en-US/External/job/Headquarters/Data---AI-Analyst-Intern_R215",
+      "clearance": false
+    },
+    {
+      "title": "Workforce & Career Development Intern",
+      "company": "kauffman",
+      "location": "Headquarters",
+      "url": "https://kauffman.wd1.myworkdayjobs.com/en-US/External/job/Headquarters/Workforce---Career-Development-Intern_R213",
+      "clearance": false
+    },
+    {
+      "title": "Business Systems Training Analyst Intern",
+      "company": "kauffman",
+      "location": "Headquarters",
+      "url": "https://kauffman.wd1.myworkdayjobs.com/en-US/External/job/Headquarters/Business-Systems-Training-Analyst-Intern_R220",
+      "clearance": false
+    }
+  ],
+  "workday:medable.wd503.myworkdayjobs.com": []
 }
