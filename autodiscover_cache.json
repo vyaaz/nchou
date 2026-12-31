@@ -607,7 +607,6 @@
   "ashby:preference-model": [],
   "smartrecruiters:redwingshoecompany": [],
   "lever:saviynt": [],
-  "greenhouse:xebiausa": [],
   "lever:economicmodeling": [],
   "workday:zoetis.wd5.myworkdayjobs.com": [
     {
@@ -4106,15 +4105,15 @@
     {
       "title": "Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern",
       "company": "celonis",
-      "location": "Raleigh, US, North Carolina",
-      "url": "https://job-boards.greenhouse.io/celonis/jobs/8198760003?gh_jid=8198760003",
+      "location": "New York, US, New York",
+      "url": "https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003",
       "clearance": false
     },
     {
       "title": "Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern",
       "company": "celonis",
-      "location": "New York, US, New York",
-      "url": "https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003",
+      "location": "Raleigh, US, North Carolina",
+      "url": "https://job-boards.greenhouse.io/celonis/jobs/8198760003?gh_jid=8198760003",
       "clearance": false
     }
   ],
@@ -4571,9 +4570,60 @@
       "clearance": false
     }
   ],
-  "workday:mii.wd5.myworkdayjobs.com": [],
+  "workday:mii.wd5.myworkdayjobs.com": [
+    {
+      "title": "AI Intern",
+      "company": "mii",
+      "location": "Greenwood Village, CO, USA",
+      "url": "https://mii.wd5.myworkdayjobs.com/en-US/MiTekInterns/job/Greenwood-Village-CO-USA/AI-Intern_R06667-6",
+      "clearance": false
+    },
+    {
+      "title": "SAP ERP Implementation Intern — Data Migration",
+      "company": "mii",
+      "location": "Chesterfield, MO, USA",
+      "url": "https://mii.wd5.myworkdayjobs.com/en-US/MiTekInterns/job/Chesterfield-MO-USA/SAP-ERP-Implementation-Intern---Data-Migration_R06662-6",
+      "clearance": false
+    },
+    {
+      "title": "Data Scientist Intern",
+      "company": "mii",
+      "location": "Earth City, Missouri, USA",
+      "url": "https://mii.wd5.myworkdayjobs.com/en-US/MiTekInterns/job/Earth-City-Missouri-USA/Data-Scientist-Intern_R06666-6",
+      "clearance": false
+    },
+    {
+      "title": "Software Engineering Intern (MiTek Production)",
+      "company": "mii",
+      "location": "Chesterfield, MO, USA",
+      "url": "https://mii.wd5.myworkdayjobs.com/en-US/MiTekInterns/job/Chesterfield-MO-USA/Software-Engineering-Intern--MiTek-Production-_R06669-6",
+      "clearance": false
+    },
+    {
+      "title": "Software Engineering Intern (MiTek Structure)",
+      "company": "mii",
+      "location": "Greenwood Village, CO, USA",
+      "url": "https://mii.wd5.myworkdayjobs.com/en-US/MiTekInterns/job/Greenwood-Village-CO-USA/Software-Engineering-Intern--MiTek-Structure-_R06668-1",
+      "clearance": false
+    },
+    {
+      "title": "IT Systems Management Intern",
+      "company": "mii",
+      "location": "Chesterfield, MO, USA",
+      "url": "https://mii.wd5.myworkdayjobs.com/en-US/MiTekInterns/job/Chesterfield-MO-USA/IT-Systems-Management-Intern_R06661-6",
+      "clearance": false
+    }
+  ],
   "greenhouse:gsacapital": [],
-  "workday:freight.wd108.myworkdayjobs.com": [],
+  "workday:freight.wd108.myworkdayjobs.com": [
+    {
+      "title": "Intern-Data Scientist",
+      "company": "freight",
+      "location": "FXF-US/USA/FXFMHQ/Memphis Headquarters",
+      "url": "https://freight.wd108.myworkdayjobs.com/en-US/FXF_External_Career_Site/job/FXF-USUSAFXFMHQMemphis-Headquarters/Intern-Data-Scientist_RC5660",
+      "clearance": false
+    }
+  ],
   "workday:aaaie.wd1.myworkdayjobs.com": [
     {
       "title": "Product Strategy & Development Intern",
@@ -4773,7 +4823,6 @@
   ],
   "workday:slu.wd5.myworkdayjobs.com": [],
   "workday:crowdstrike.wd5.myworkdayjobs.com": [],
-  "ashby:compa": [],
   "workday:ia.wd3.myworkdayjobs.com": [],
   "workday:uva.wd1.myworkdayjobs.com": [],
   "workday:exclusivenetworks.wd103.myworkdayjobs.com": [],
@@ -6652,15 +6701,7 @@
     }
   ],
   "ashby:hedge": [],
-  "smartrecruiters:veolia": [
-    {
-      "title": "Manufacturing Software Engineer Intern",
-      "company": "Veolia",
-      "location": "Boulder, CO, us",
-      "url": "https://jobs.smartrecruiters.com/Veolia/744000168774989",
-      "clearance": false
-    }
-  ],
+  "smartrecruiters:veolia": [],
   "ashby:phoebe-work": [],
   "greenhouse:densityai": [],
   "smartrecruiters:acumatica": [],
@@ -7933,15 +7974,7 @@
   "ashby:aureliussystems": [],
   "ashby:quanta": [],
   "greenhouse:momentumcompany3": [],
-  "greenhouse:blueskyinnovators": [
-    {
-      "title": "DevSecOps and Cybersecurity Intern CCI, Secret Clearance Eligible",
-      "company": "blueskyinnovators",
-      "location": "Reston, VA",
-      "url": "https://job-boards.greenhouse.io/blueskyinnovators/jobs/5509134008",
-      "clearance": true
-    }
-  ],
+  "greenhouse:blueskyinnovators": [],
   "greenhouse:zscaler": [],
   "lever:nexuse-group": [
     {
@@ -8007,7 +8040,6 @@
   "lever:infraservices": [],
   "greenhouse:applovin": [],
   "greenhouse:mcadams": [],
-  "ashby:plaid": [],
   "greenhouse:proton": [],
   "greenhouse:dunnhumby": [],
   "workable:alloy-partners": [],
@@ -8128,7 +8160,6 @@
   "lever:farcast": [],
   "greenhouse:energysolutions": [],
   "workable:nogigiddy": [],
-  "ashby:thumbtack": [],
   "greenhouse:justworks": [],
   "smartrecruiters:seniorplc1": [],
   "ashby:people-culture-talent": [],
@@ -8390,5 +8421,26 @@
   "workday:alation.wd503.myworkdayjobs.com": [],
   "workday:equinor.wd3.myworkdayjobs.com": [],
   "workday:nasdaq.wd1.myworkdayjobs.com": [],
-  "workday:cni.wd503.myworkdayjobs.com": []
+  "workday:cni.wd503.myworkdayjobs.com": [],
+  "workday:intuitive.wd1.myworkdayjobs.com": [],
+  "ashby:karman": [],
+  "workday:patientfirst.wd5.myworkdayjobs.com": [],
+  "workday:gundersenhealth.wd5.myworkdayjobs.com": [],
+  "greenhouse:twosixtechnologies": [
+    {
+      "title": "Security Operations Intern",
+      "company": "twosixtechnologies",
+      "location": "Arlington, Virginia",
+      "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6142957004",
+      "clearance": true
+    }
+  ],
+  "workday:pewtrusts.wd5.myworkdayjobs.com": [],
+  "greenhouse:marinomanagementllc": [],
+  "workday:pacelabs.wd108.myworkdayjobs.com": [],
+  "workday:pros.wd5.myworkdayjobs.com": [],
+  "workday:oxford.wd5.myworkdayjobs.com": [],
+  "ashby:terac": [],
+  "workday:pinerest.wd5.myworkdayjobs.com": [],
+  "workday:pjm.wd5.myworkdayjobs.com": []
 }
