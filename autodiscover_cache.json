@@ -2147,7 +2147,6 @@
   "ashby:qualified-health-pbc": [],
   "workday:goodrx.wd1.myworkdayjobs.com": [],
   "greenhouse:spaceium": [],
-  "greenhouse:tubitv": [],
   "workday:ivytech.wd1.myworkdayjobs.com": [
     {
       "title": "Federal Work Study - Website Development Intern",
@@ -3988,15 +3987,15 @@
     {
       "title": "Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern",
       "company": "celonis",
-      "location": "New York, US, New York",
-      "url": "https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003",
+      "location": "Raleigh, US, North Carolina",
+      "url": "https://job-boards.greenhouse.io/celonis/jobs/8198760003?gh_jid=8198760003",
       "clearance": false
     },
     {
       "title": "Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern",
       "company": "celonis",
-      "location": "Raleigh, US, North Carolina",
-      "url": "https://job-boards.greenhouse.io/celonis/jobs/8198760003?gh_jid=8198760003",
+      "location": "New York, US, New York",
+      "url": "https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003",
       "clearance": false
     }
   ],
@@ -4632,15 +4631,7 @@
     }
   ],
   "workable:cogna": [],
-  "ashby:clera": [
-    {
-      "title": "Product Engineer Intern, Mobile",
-      "company": "clera",
-      "location": "United States",
-      "url": "https://jobs.ashbyhq.com/Clera/07b5eb62-a8b8-418e-87a3-b18a9201b20a",
-      "clearance": false
-    }
-  ],
+  "ashby:clera": [],
   "lever:evr": [
     {
       "title": "May 2027 Geographic Information Systems (GIS) Co-op",
@@ -4695,7 +4686,6 @@
   ],
   "greenhouse:goldenpetbrands": [],
   "greenhouse:arcboatcompany": [],
-  "greenhouse:skhynixamerica": [],
   "workday:airproducts.wd5.myworkdayjobs.com": [
     {
       "title": "Summer Intern- IT & Cyber Audit (2027)",
@@ -6386,15 +6376,15 @@
     {
       "title": "Software Engineer Intern ",
       "company": "sezzle",
-      "location": "Colombia, Remote",
-      "url": "https://job-boards.greenhouse.io/sezzle/jobs/6233081003",
+      "location": "Peru",
+      "url": "https://job-boards.greenhouse.io/sezzle/jobs/7906408003",
       "clearance": false
     },
     {
       "title": "Software Engineer Intern ",
       "company": "sezzle",
-      "location": "Peru",
-      "url": "https://job-boards.greenhouse.io/sezzle/jobs/7906408003",
+      "location": "Colombia, Remote",
+      "url": "https://job-boards.greenhouse.io/sezzle/jobs/6233081003",
       "clearance": false
     }
   ],
@@ -8146,5 +8136,10 @@
   "ashby:zerohomes": [],
   "workday:pureinsurance.wd5.myworkdayjobs.com": [],
   "workday:kantar.wd3.myworkdayjobs.com": [],
-  "workday:lloyds.wd3.myworkdayjobs.com": []
+  "workday:lloyds.wd3.myworkdayjobs.com": [],
+  "greenhouse:rushdownstudios": [],
+  "greenhouse:ennoblecare": [],
+  "smartrecruiters:cityofnewyork": [],
+  "greenhouse:bettyjobboard": [],
+  "workday:insitu.wd1.myworkdayjobs.com": []
 }
