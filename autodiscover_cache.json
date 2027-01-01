@@ -172,7 +172,6 @@
   "workday:bci.wd10.myworkdayjobs.com": [],
   "ashby:fable": [],
   "lever:nuvacore": [],
-  "ashby:blackbird-labs-inc": [],
   "ashby:forus": [],
   "workday:zekelman.wd12.myworkdayjobs.com": [
     {
@@ -402,29 +401,6 @@
   ],
   "greenhouse:tenon": [],
   "greenhouse:advancedspace": [],
-  "greenhouse:fspco-op012325": [
-    {
-      "title": "Flagship Labs 117: Generative Chemistry Co-Op",
-      "company": "fspco-op012325",
-      "location": "Cambridge, MA USA",
-      "url": "https://job-boards.greenhouse.io/fspco-op012325/jobs/8845062002",
-      "clearance": false
-    },
-    {
-      "title": "Pioneering Intelligence: Data Science Co-Op (Embedded Science Team)",
-      "company": "fspco-op012325",
-      "location": "Cambridge, MA USA",
-      "url": "https://job-boards.greenhouse.io/fspco-op012325/jobs/8783960002",
-      "clearance": false
-    },
-    {
-      "title": "Pioneering Medicines: Drug Substance (Process Modeling) Co-Op",
-      "company": "fspco-op012325",
-      "location": "Cambridge, MA USA",
-      "url": "https://job-boards.greenhouse.io/fspco-op012325/jobs/8948840002",
-      "clearance": false
-    }
-  ],
   "workday:bloomberg.wd1.myworkdayjobs.com": [],
   "lever:bhvr": [],
   "greenhouse:gallup": [],
@@ -770,43 +746,6 @@
   "workday:gi.wd1.myworkdayjobs.com": [],
   "workday:hmhw.wd12.myworkdayjobs.com": [],
   "greenhouse:plscareers": [],
-  "ashby:fab2": [
-    {
-      "title": "Automation Software Engineering Intern - Summer",
-      "company": "fab2",
-      "location": "Austin",
-      "url": "https://jobs.ashbyhq.com/Fab2/602d73a8-d190-4fc1-97e9-99b7f5fa7475",
-      "clearance": false
-    },
-    {
-      "title": "Embedded Software Engineering Intern - Summer",
-      "company": "fab2",
-      "location": "San Francisco Office",
-      "url": "https://jobs.ashbyhq.com/Fab2/15020e6e-be1c-4455-95a3-aa798474cec4",
-      "clearance": false
-    },
-    {
-      "title": "Fab Software Engineering Intern - Summer",
-      "company": "fab2",
-      "location": "Austin",
-      "url": "https://jobs.ashbyhq.com/Fab2/36ab33ab-82e7-4cc4-8137-f451fd6036a0",
-      "clearance": false
-    },
-    {
-      "title": "Rust Software Engineering Intern, Chip Design Tools - Summer",
-      "company": "fab2",
-      "location": "Austin",
-      "url": "https://jobs.ashbyhq.com/Fab2/2b0ab443-c7d8-4547-9766-111747f0b361",
-      "clearance": false
-    },
-    {
-      "title": "Infrastructure Software Engineering Intern - Summer",
-      "company": "fab2",
-      "location": "Austin",
-      "url": "https://jobs.ashbyhq.com/Fab2/53f3fe23-9d2d-4eef-bd28-968d011f86c7",
-      "clearance": false
-    }
-  ],
   "ashby:varick-agents": [],
   "workday:transamerica.wd5.myworkdayjobs.com": [],
   "workday:osu.wd1.myworkdayjobs.com": [],
@@ -931,7 +870,6 @@
   "ashby:logiqal": [],
   "ashby:dmodel": [],
   "ashby:clasp": [],
-  "smartrecruiters:abbvie": [],
   "workday:biibhr.wd3.myworkdayjobs.com": [],
   "greenhouse:genscript": [],
   "workday:ncsecu.wd1.myworkdayjobs.com": [],
@@ -1935,7 +1873,6 @@
   "workable:eurostar": [],
   "workday:axiscapital.wd1.myworkdayjobs.com": [],
   "ashby:ntt-data-aivista": [],
-  "smartrecruiters:accellearning": [],
   "workday:riotinto.wd3.myworkdayjobs.com": [],
   "ashby:maxinsights": [],
   "workday:cswg.wd1.myworkdayjobs.com": [],
@@ -2902,15 +2839,6 @@
   "workday:cnoinc.wd5.myworkdayjobs.com": [],
   "smartrecruiters:socotecukireland": [],
   "ashby:westmag": [],
-  "ashby:chartahealth": [
-    {
-      "title": "Software Engineer (FDE / Platform) - Intern",
-      "company": "chartahealth",
-      "location": "San Francisco",
-      "url": "https://jobs.ashbyhq.com/chartahealth/0c76d54d-0ca8-4ab6-b360-c2dbae7b17cf",
-      "clearance": false
-    }
-  ],
   "greenhouse:sesco": [],
   "workday:baltimorecity.wd1.myworkdayjobs.com": [],
   "greenhouse:geocgi": [],
@@ -3698,36 +3626,6 @@
   "lever:standtogether": [],
   "workable:onlogic-inc": [],
   "greenhouse:guidepointsecurity": [],
-  "ashby:shield": [
-    {
-      "title": "Summer 2027 - Software Engineer Intern",
-      "company": "shield",
-      "location": "San Diego, CA, US",
-      "url": "https://jobs.ashbyhq.com/shield/db04c516-d21a-449c-8bfd-1cf830eafb5a",
-      "clearance": false
-    },
-    {
-      "title": "2027 Summer Intern - Supplier Development Engineer - 6463",
-      "company": "shield",
-      "location": "Dallas, TX, US",
-      "url": "https://jobs.ashbyhq.com/shield/463966b6-fd51-47ef-b9b1-cb53c47cc275",
-      "clearance": false
-    },
-    {
-      "title": "2027 Summer Intern - Solution Systems Engineer (6537, 6540, 6541)",
-      "company": "shield",
-      "location": "San Diego, CA, US",
-      "url": "https://jobs.ashbyhq.com/shield/354d464d-ca91-4ce3-bd3f-d811b13755be",
-      "clearance": false
-    },
-    {
-      "title": "2027 Summer Intern - Hardware Test, Software Engineering #6342",
-      "company": "shield",
-      "location": "Seattle, WA, US",
-      "url": "https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29",
-      "clearance": true
-    }
-  ],
   "ashby:formulary": [],
   "greenhouse:cc": [],
   "lever:quandri": [],
@@ -4108,18 +4006,8 @@
   "ashby:phonely": [],
   "greenhouse:ada18": [],
   "workday:firstam.wd1.myworkdayjobs.com": [],
-  "ashby:integrate": [
-    {
-      "title": "Software Engineering Intern (Summer 2027)",
-      "company": "integrate",
-      "location": "Seattle, WA",
-      "url": "https://jobs.ashbyhq.com/integrate/7681f59b-70c0-414b-96d9-ae8925cc2ed3",
-      "clearance": true
-    }
-  ],
   "ashby:build-ai": [],
   "greenhouse:fgsglobal": [],
-  "ashby:veeda-ai": [],
   "ashby:blockhouse": [],
   "greenhouse:foundenergy": [
     {
@@ -4552,50 +4440,6 @@
       "company": "cssmerge",
       "location": "Pittsburgh, PA",
       "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8695475002",
-      "clearance": false
-    }
-  ],
-  "workday:mii.wd5.myworkdayjobs.com": [
-    {
-      "title": "AI Intern",
-      "company": "mii",
-      "location": "Greenwood Village, CO, USA",
-      "url": "https://mii.wd5.myworkdayjobs.com/en-US/MiTekInterns/job/Greenwood-Village-CO-USA/AI-Intern_R06667-6",
-      "clearance": false
-    },
-    {
-      "title": "SAP ERP Implementation Intern — Data Migration",
-      "company": "mii",
-      "location": "Chesterfield, MO, USA",
-      "url": "https://mii.wd5.myworkdayjobs.com/en-US/MiTekInterns/job/Chesterfield-MO-USA/SAP-ERP-Implementation-Intern---Data-Migration_R06662-6",
-      "clearance": false
-    },
-    {
-      "title": "Data Scientist Intern",
-      "company": "mii",
-      "location": "Earth City, Missouri, USA",
-      "url": "https://mii.wd5.myworkdayjobs.com/en-US/MiTekInterns/job/Earth-City-Missouri-USA/Data-Scientist-Intern_R06666-6",
-      "clearance": false
-    },
-    {
-      "title": "Software Engineering Intern (MiTek Production)",
-      "company": "mii",
-      "location": "Chesterfield, MO, USA",
-      "url": "https://mii.wd5.myworkdayjobs.com/en-US/MiTekInterns/job/Chesterfield-MO-USA/Software-Engineering-Intern--MiTek-Production-_R06669-6",
-      "clearance": false
-    },
-    {
-      "title": "Software Engineering Intern (MiTek Structure)",
-      "company": "mii",
-      "location": "Greenwood Village, CO, USA",
-      "url": "https://mii.wd5.myworkdayjobs.com/en-US/MiTekInterns/job/Greenwood-Village-CO-USA/Software-Engineering-Intern--MiTek-Structure-_R06668-1",
-      "clearance": false
-    },
-    {
-      "title": "IT Systems Management Intern",
-      "company": "mii",
-      "location": "Chesterfield, MO, USA",
-      "url": "https://mii.wd5.myworkdayjobs.com/en-US/MiTekInterns/job/Chesterfield-MO-USA/IT-Systems-Management-Intern_R06661-6",
       "clearance": false
     }
   ],
@@ -5349,36 +5193,6 @@
   "ashby:zetta2": [],
   "workday:vertexinc.wd1.myworkdayjobs.com": [],
   "workday:osc.wd3.myworkdayjobs.com": [],
-  "workday:martinmarietta.wd5.myworkdayjobs.com": [
-    {
-      "title": "Intern, Data Scientist",
-      "company": "martinmarietta",
-      "location": "Raleigh, NC",
-      "url": "https://martinmarietta.wd5.myworkdayjobs.com/en-US/Martin_Marietta_Careers/job/Raleigh-NC/Intern--Data-Scientist_JR024144-1",
-      "clearance": false
-    },
-    {
-      "title": "Intern, Software Data Integration Engineer",
-      "company": "martinmarietta",
-      "location": "Raleigh, NC",
-      "url": "https://martinmarietta.wd5.myworkdayjobs.com/en-US/Martin_Marietta_Careers/job/Raleigh-NC/Intern--Software-Data-Integration-Engineer_JR024146",
-      "clearance": false
-    },
-    {
-      "title": "Intern, IS Infrastructure (Summer 2027)",
-      "company": "martinmarietta",
-      "location": "Raleigh, NC",
-      "url": "https://martinmarietta.wd5.myworkdayjobs.com/en-US/Martin_Marietta_Careers/job/Raleigh-NC/Intern--IS-Infrastructure_JR023723",
-      "clearance": false
-    },
-    {
-      "title": "Intern, Geographic Information Systems (Summer 2027)",
-      "company": "martinmarietta",
-      "location": "Raleigh, NC",
-      "url": "https://martinmarietta.wd5.myworkdayjobs.com/en-US/Martin_Marietta_Careers/job/Raleigh-NC/Intern--Geographic-Information-Systems--Summer-2027-_JR023605",
-      "clearance": false
-    }
-  ],
   "workday:tcbrands.wd1.myworkdayjobs.com": [],
   "workday:dover.wd103.myworkdayjobs.com": [],
   "workday:omya.wd3.myworkdayjobs.com": [],
@@ -5620,7 +5434,6 @@
   ],
   "greenhouse:method": [],
   "ashby:trener-robotics": [],
-  "greenhouse:aon3d": [],
   "lever:epwealth": [
     {
       "title": "Cybersecurity Intern",
@@ -5792,22 +5605,6 @@
       "location": "Austin, TX",
       "url": "https://jobs.ashbyhq.com/allen-control-systems/9945f76d-6d03-45f0-b431-fc69d31f5476",
       "clearance": true
-    }
-  ],
-  "greenhouse:ecjobb": [
-    {
-      "title": "Software Development Engineer Intern",
-      "company": "ecjobb",
-      "location": "Boston, Massachusetts, United States",
-      "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8231504",
-      "clearance": false
-    },
-    {
-      "title": "Software Development Engineer Intern (Full Stack)",
-      "company": "ecjobb",
-      "location": "Boston, Massachusetts, United States",
-      "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230763",
-      "clearance": false
     }
   ],
   "greenhouse:5364856uhdfnvbkldfnbhrpkdfgbdvtyhro": [],
@@ -6047,22 +5844,6 @@
       "company": "trinzic",
       "location": "11 Locations",
       "url": "https://trinzic.wd115.myworkdayjobs.com/en-US/Trinzic_Careers/job/Chantilly-Virginia/Defense---Intel--D-I----Electrical-or-Computer-Engineering-Internship_R3001233",
-      "clearance": false
-    }
-  ],
-  "greenhouse:tactilemedical": [
-    {
-      "title": "Product Engineer Intern",
-      "company": "tactilemedical",
-      "location": "New Brighton, Minnesota",
-      "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4520765009",
-      "clearance": false
-    },
-    {
-      "title": "Quality Systems Intern",
-      "company": "tactilemedical",
-      "location": "New Brighton, Minnesota",
-      "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4520756009",
       "clearance": false
     }
   ],
@@ -6540,15 +6321,6 @@
     }
   ],
   "greenhouse:drsquatch": [],
-  "greenhouse:farmcreditbankoftexas": [
-    {
-      "title": "Data Engineer Intern - Cloud Data Platform, ML & AI ",
-      "company": "farmcreditbankoftexas",
-      "location": "Austin, TX",
-      "url": "https://job-boards.greenhouse.io/farmcreditbankoftexas/jobs/4551802009",
-      "clearance": false
-    }
-  ],
   "greenhouse:axontalentcommunity": [],
   "ashby:persona.ai": [],
   "ashby:angi": [
@@ -6610,43 +6382,6 @@
   "workday:veteransunited.wd1.myworkdayjobs.com": [],
   "workday:lifefitness.wd1.myworkdayjobs.com": [],
   "workable:burford-capital": [],
-  "workable:infleqtion": [
-    {
-      "title": "Summer 2027 Embedded Systems Intern - Distributed Online Decoders",
-      "company": "infleqtion",
-      "location": "Louisville, Colorado, United States",
-      "url": "https://apply.workable.com/j/27D1E1EC6A",
-      "clearance": false
-    },
-    {
-      "title": "Summer 2027 Embedded Systems Intern - Hardware Acceleration for QEC",
-      "company": "infleqtion",
-      "location": "Louisville, Colorado, United States",
-      "url": "https://apply.workable.com/j/588EF5FDD7",
-      "clearance": false
-    },
-    {
-      "title": "Summer 2027 Embedded Systems Intern - Time-Sensitive Networks",
-      "company": "infleqtion",
-      "location": "Louisville, Colorado, United States",
-      "url": "https://apply.workable.com/j/08C5925B21",
-      "clearance": false
-    },
-    {
-      "title": "Summer 2027 Internship - Quantum Software (QSW)",
-      "company": "infleqtion",
-      "location": "Chicago, Illinois, United States",
-      "url": "https://apply.workable.com/j/EB77DE8198",
-      "clearance": false
-    },
-    {
-      "title": "Summer 2027 Software Engineering Intern",
-      "company": "infleqtion",
-      "location": "Boulder, Colorado, United States",
-      "url": "https://apply.workable.com/j/C9C9A6A200",
-      "clearance": false
-    }
-  ],
   "greenhouse:sezzle": [
     {
       "title": "Software Engineer Intern ",
@@ -6664,7 +6399,6 @@
     }
   ],
   "ashby:hedge": [],
-  "smartrecruiters:veolia": [],
   "ashby:phoebe-work": [],
   "greenhouse:densityai": [],
   "smartrecruiters:acumatica": [],
@@ -6765,22 +6499,6 @@
   "workday:panduit.wd1.myworkdayjobs.com": [],
   "workable:sophinea": [],
   "greenhouse:stokespacetechnologies": [],
-  "ashby:primordiant": [
-    {
-      "title": "Intern, Robot Hardware",
-      "company": "primordiant",
-      "location": "Menlo Park",
-      "url": "https://jobs.ashbyhq.com/primordiant/3c8e2384-c723-4706-9b17-b990ba87402f",
-      "clearance": false
-    },
-    {
-      "title": "Intern, Robot Software",
-      "company": "primordiant",
-      "location": "Menlo Park",
-      "url": "https://jobs.ashbyhq.com/primordiant/947178f1-64d1-461c-a494-92557c7e3538",
-      "clearance": false
-    }
-  ],
   "ashby:austinsensing": [],
   "workday:lithiumamericas.wd108.myworkdayjobs.com": [],
   "greenhouse:mrbeastyoutube": [],
@@ -6876,7 +6594,6 @@
     }
   ],
   "lever:clovirtualfashion": [],
-  "greenhouse:eginterns": [],
   "ashby:arq": [],
   "ashby:trading212": [],
   "greenhouse:skildai-careers": [],
@@ -7105,29 +6822,6 @@
   "greenhouse:9thwayinsignia": [],
   "greenhouse:bridgewater89": [],
   "lever:wintermute-trading": [],
-  "lever:cologix": [
-    {
-      "title": "Summer Internship - Billing Financial Systems",
-      "company": "cologix",
-      "location": "Denver,  CO",
-      "url": "https://jobs.lever.co/cologix/696d61e4-09d0-4d9b-9c95-61728d477b50",
-      "clearance": false
-    },
-    {
-      "title": "Summer Internship - Data Center AI and Software Development",
-      "company": "cologix",
-      "location": "Columbus, OH",
-      "url": "https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9",
-      "clearance": false
-    },
-    {
-      "title": "Summer Internship: Solutions Engineering",
-      "company": "cologix",
-      "location": "Denver,  CO",
-      "url": "https://jobs.lever.co/cologix/7b42871a-5a97-45da-997e-b42f4e3f1545",
-      "clearance": false
-    }
-  ],
   "ashby:flock": [],
   "ashby:baba": [],
   "greenhouse:beyondtrust": [],
@@ -7163,15 +6857,6 @@
   "greenhouse:tripadvisor": [],
   "ashby:concourse": [],
   "greenhouse:heraldapi": [],
-  "greenhouse:machindustries": [
-    {
-      "title": "Summer 2027 Engineering Internship, Software/GNC",
-      "company": "machindustries",
-      "location": "Huntington Beach, California, United States; San Francisco, California, United States",
-      "url": "https://job-boards.greenhouse.io/machindustries/jobs/4420626009",
-      "clearance": false
-    }
-  ],
   "lever:prizeout": [],
   "workday:castandcrew.wd503.myworkdayjobs.com": [],
   "greenhouse:imbueunlisted": [],
@@ -7243,7 +6928,6 @@
   "ashby:quantexa": [],
   "workable:cwill-us": [],
   "greenhouse:claudecorps": [],
-  "ashby:imprint": [],
   "lever:level99": [],
   "greenhouse:cision": [],
   "ashby:secureframe": [],
@@ -7937,7 +7621,6 @@
   "ashby:aureliussystems": [],
   "ashby:quanta": [],
   "greenhouse:momentumcompany3": [],
-  "greenhouse:blueskyinnovators": [],
   "greenhouse:zscaler": [],
   "lever:nexuse-group": [
     {
@@ -7991,7 +7674,6 @@
   "ashby:alta-ares": [],
   "greenhouse:thirdbridge": [],
   "ashby:circuithub": [],
-  "ashby:liveflow": [],
   "greenhouse:morsecorp": [],
   "ashby:faros-ai": [],
   "ashby:joinpogo": [],
@@ -8327,22 +8009,6 @@
     }
   ],
   "workday:wellsky.wd1.myworkdayjobs.com": [],
-  "ashby:beli": [
-    {
-      "title": "Software Engineer Intern - Summer 2027",
-      "company": "beli",
-      "location": "New York City",
-      "url": "https://jobs.ashbyhq.com/Beli/6650a9e5-30e8-4742-979c-7bc3efe0845b",
-      "clearance": false
-    },
-    {
-      "title": "Data Science Intern - Summer 2027",
-      "company": "beli",
-      "location": "New York City",
-      "url": "https://jobs.ashbyhq.com/Beli/25876312-d48f-4464-bf22-3080b0ed9187",
-      "clearance": false
-    }
-  ],
   "smartrecruiters:ournationalconversation": [
     {
       "title": "Software Development Intern",
@@ -8458,5 +8124,27 @@
       "clearance": false
     }
   ],
-  "workday:medable.wd503.myworkdayjobs.com": []
+  "workday:medable.wd503.myworkdayjobs.com": [],
+  "ashby:telus-digital": [],
+  "greenhouse:cybermediatechnologies": [],
+  "greenhouse:veritiongroupllcinternships": [
+    {
+      "title": "2027 Internship - AI Associate: Equity Long/Short",
+      "company": "veritiongroupllcinternships",
+      "location": "New York, NY; Miami, FL; Greenwich, CT; Norwalk, CT; San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/veritiongroupllcinternships/jobs/5275320007",
+      "clearance": false
+    },
+    {
+      "title": "2027 Platform Internship, Non-Investment (US)",
+      "company": "veritiongroupllcinternships",
+      "location": "Chicago, Illinois, United States, Greenwich, Connecticut, United States, Houston, Texas, United States, Miami, Florida, United States, New York, NY, USA, Norwalk, CT",
+      "url": "https://job-boards.greenhouse.io/veritiongroupllcinternships/jobs/5260466007",
+      "clearance": false
+    }
+  ],
+  "ashby:zerohomes": [],
+  "workday:pureinsurance.wd5.myworkdayjobs.com": [],
+  "workday:kantar.wd3.myworkdayjobs.com": [],
+  "workday:lloyds.wd3.myworkdayjobs.com": []
 }
