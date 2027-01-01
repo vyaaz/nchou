@@ -259,15 +259,7 @@
     }
   ],
   "ashby:binance.us": [],
-  "smartrecruiters:hirevue": [
-    {
-      "title": "Integrations Consultant Intern | Fully Remote USA",
-      "company": "HireVue",
-      "location": "Sandy, UT, us",
-      "url": "https://jobs.smartrecruiters.com/HireVue/744000163544902",
-      "clearance": false
-    }
-  ],
+  "smartrecruiters:hirevue": [],
   "workday:shell.wd3.myworkdayjobs.com": [],
   "ashby:ixianrobotics": [],
   "greenhouse:lexingtonmedical": [],
@@ -418,7 +410,7 @@
       "title": "Intern, FFBA Analytical Development",
       "company": "legendcareers",
       "location": "Somerset, New Jersey, United States",
-      "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4745128005",
+      "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4745147005",
       "clearance": false
     },
     {
@@ -798,15 +790,7 @@
       "clearance": false
     }
   ],
-  "workday:interdigital.wd5.myworkdayjobs.com": [
-    {
-      "title": "Intern, Corporate Development",
-      "company": "interdigital",
-      "location": "Conshohocken, PA",
-      "url": "https://interdigital.wd5.myworkdayjobs.com/en-US/InterDigital_Intern/job/Conshohocken-PA/Intern--Corporate-Development_REQ26-1168",
-      "clearance": false
-    }
-  ],
+  "workday:interdigital.wd5.myworkdayjobs.com": [],
   "workday:hl.wd1.myworkdayjobs.com": [],
   "ashby:hex": [
     {
@@ -5204,13 +5188,6 @@
       "location": "Houston, Texas, United States of America",
       "url": "https://chevron.wd5.myworkdayjobs.com/en-US/University/job/Houston-Texas-United-States-of-America/XMLNAME-2026-2027-Finance---Commercial-MBA-Development-Program--FCMP--Intern_R000071052",
       "clearance": false
-    },
-    {
-      "title": "2026-2027 Information Technology - Software Engineer - Intern",
-      "company": "chevron",
-      "location": "Houston, Texas, United States of America",
-      "url": "https://chevron.wd5.myworkdayjobs.com/en-US/University/job/Houston-Texas-United-States-of-America/XMLNAME-2026-2027-Information-Technology---Software-Engineer---Intern_R000072398-1",
-      "clearance": false
     }
   ],
   "ashby:claylabs": [],
@@ -5424,22 +5401,7 @@
   ],
   "greenhouse:method": [],
   "ashby:trener-robotics": [],
-  "lever:epwealth": [
-    {
-      "title": "Cybersecurity Intern",
-      "company": "epwealth",
-      "location": "Torrance CA",
-      "url": "https://jobs.lever.co/epwealth/6f92e3ad-ab55-44bf-b2d6-395cdd4dc7a9",
-      "clearance": false
-    },
-    {
-      "title": "Data AI Engineering Intern",
-      "company": "epwealth",
-      "location": "Torrance CA",
-      "url": "https://jobs.lever.co/epwealth/b9b8ce36-70e5-495e-8ec2-f06456b5851b",
-      "clearance": false
-    }
-  ],
+  "lever:epwealth": [],
   "greenhouse:biohub": [],
   "ashby:anthelioncap": [
     {
@@ -6887,7 +6849,6 @@
       "clearance": false
     }
   ],
-  "ashby:apron": [],
   "greenhouse:missiononemedia": [],
   "lever:hatchit": [],
   "ashby:reflexrobotics": [],
@@ -8141,5 +8102,107 @@
   "greenhouse:ennoblecare": [],
   "smartrecruiters:cityofnewyork": [],
   "greenhouse:bettyjobboard": [],
-  "workday:insitu.wd1.myworkdayjobs.com": []
+  "workday:insitu.wd1.myworkdayjobs.com": [],
+  "workday:symbotic.wd504.myworkdayjobs.com": [
+    {
+      "title": "Intern- Robot Perception",
+      "company": "symbotic",
+      "location": "USA Wilmington,  MA - HQ",
+      "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Robot-Perception_R7964",
+      "clearance": false
+    }
+  ],
+  "workday:eisneramper.wd1.myworkdayjobs.com": [
+    {
+      "title": "2027 Risk and Compliance Services Summer Intern - Cyber Risk",
+      "company": "eisneramper",
+      "location": "Philadelphia",
+      "url": "https://eisneramper.wd1.myworkdayjobs.com/en-US/EisnerAmperEarlyCareers/job/Philadelphia/XMLNAME-2027-Risk-and-Compliance-Services-Summer-Intern---Cyber-Risk_Req-9795",
+      "clearance": false
+    }
+  ],
+  "workday:nxp.myworkdayjobs.com": [
+    {
+      "title": "Software Intern - Linux/Yocto",
+      "company": "nxp",
+      "location": "2 Locations",
+      "url": "https://nxp.myworkdayjobs.com/en-US/careers/job/Shanghai-Pudong/Software-Intern---Linux-Yocto_R-10066605-1",
+      "clearance": false
+    },
+    {
+      "title": "UWB Radar Signal Processing & Algorithms Intern - Summer 2027",
+      "company": "nxp",
+      "location": "Irvine",
+      "url": "https://nxp.myworkdayjobs.com/en-US/careers/job/Irvine/UWB-Radar-Signal-Processing---Algorithms-Intern---Summer-2027_R-10065402",
+      "clearance": false
+    },
+    {
+      "title": "Internship: Secure Firmware Development (m/f/d)",
+      "company": "nxp",
+      "location": "Gratkorn",
+      "url": "https://nxp.myworkdayjobs.com/en-US/careers/job/Gratkorn/Internship--Secure-Firmware-Development--m-f-d-_R-10066772",
+      "clearance": false
+    },
+    {
+      "title": "Internship/Thesis – Signal Processing and AI for autonomous driving ",
+      "company": "nxp",
+      "location": "Eindhoven",
+      "url": "https://nxp.myworkdayjobs.com/en-US/careers/job/Eindhoven/Internship-Thesis---Signal-Processing-and-AI-for-autonomous-driving-_R-10064090",
+      "clearance": false
+    },
+    {
+      "title": "Internship: NFC/RFID tag IC validation using AI (f/m/d))",
+      "company": "nxp",
+      "location": "Gratkorn",
+      "url": "https://nxp.myworkdayjobs.com/en-US/careers/job/Gratkorn/Internship--NFC-RFID-tag-IC-validation-using-AI--f-m-d--_R-10068155",
+      "clearance": false
+    }
+  ],
+  "greenhouse:eulerity": [
+    {
+      "title": "AI-First Product Manager Intern",
+      "company": "eulerity",
+      "location": "New York, New York",
+      "url": "https://job-boards.greenhouse.io/eulerity/jobs/4737530006",
+      "clearance": false
+    },
+    {
+      "title": "AI Intern - Office of CEO & Head of Product",
+      "company": "eulerity",
+      "location": "New York, NY",
+      "url": "https://job-boards.greenhouse.io/eulerity/jobs/4722871006",
+      "clearance": false
+    },
+    {
+      "title": "Forward Deployed Engineer Intern",
+      "company": "eulerity",
+      "location": "New York, New York",
+      "url": "https://job-boards.greenhouse.io/eulerity/jobs/4737533006",
+      "clearance": false
+    },
+    {
+      "title": "Recruiting Intern - AI & Automation ",
+      "company": "eulerity",
+      "location": "New York, NY",
+      "url": "https://job-boards.greenhouse.io/eulerity/jobs/4728431006",
+      "clearance": false
+    },
+    {
+      "title": "Web Development Engineer Intern",
+      "company": "eulerity",
+      "location": "New York, New York",
+      "url": "https://job-boards.greenhouse.io/eulerity/jobs/4735861006",
+      "clearance": false
+    }
+  ],
+  "ashby:noda-ai": [
+    {
+      "title": "2027 Summer Internship - NODA AI",
+      "company": "noda-ai",
+      "location": "Austin",
+      "url": "https://jobs.ashbyhq.com/noda-ai/22ec91cc-ce2a-4967-ab55-46ccbb712be1",
+      "clearance": false
+    }
+  ],
+  "smartrecruiters:syncreonconsulting": []
 }
