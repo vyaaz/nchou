@@ -376,7 +376,6 @@
   "smartrecruiters:m3usa": [],
   "greenhouse:riotgamesup": [],
   "lever:espace": [],
-  "workday:copeland.wd5.myworkdayjobs.com": [],
   "workday:ovintiv.wd3.myworkdayjobs.com": [],
   "greenhouse:generalatlantic": [],
   "workday:seic.wd1.myworkdayjobs.com": [],
@@ -410,7 +409,7 @@
       "title": "Intern, FFBA Analytical Development",
       "company": "legendcareers",
       "location": "Somerset, New Jersey, United States",
-      "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4745147005",
+      "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4745128005",
       "clearance": false
     },
     {
@@ -1130,7 +1129,6 @@
   "workday:aba.wd1.myworkdayjobs.com": [],
   "greenhouse:aevexaerospace": [],
   "greenhouse:vikingglobalinvestors": [],
-  "lever:zushealth": [],
   "ashby:fluency": [],
   "greenhouse:nyisocoops": [
     {
@@ -1295,7 +1293,6 @@
       "clearance": false
     }
   ],
-  "workday:lumeris.wd1.myworkdayjobs.com": [],
   "workday:mastercard.wd1.myworkdayjobs.com": [],
   "lever:tri": [
     {
@@ -1840,7 +1837,6 @@
   "workday:connect.wd1.myworkdayjobs.com": [],
   "greenhouse:didi": [],
   "workday:williams.wd5.myworkdayjobs.com": [],
-  "workday:integralads.wd1.myworkdayjobs.com": [],
   "workday:vsp.wd1.myworkdayjobs.com": [],
   "lever:spawglass": [],
   "workday:pfizer.wd1.myworkdayjobs.com": [
@@ -2839,29 +2835,6 @@
     }
   ],
   "smartrecruiters:skyward1": [],
-  "workday:monolithicpower.wd12.myworkdayjobs.com": [
-    {
-      "title": "Security Analyst Intern",
-      "company": "monolithicpower",
-      "location": "San Jose, CA",
-      "url": "https://monolithicpower.wd12.myworkdayjobs.com/en-US/MPS_Careers/job/San-Jose-CA/Security-Analyst-Intern_R-982-1",
-      "clearance": false
-    },
-    {
-      "title": "iOS / iPadOS Engineering Intern",
-      "company": "monolithicpower",
-      "location": "San Jose - California",
-      "url": "https://monolithicpower.wd12.myworkdayjobs.com/en-US/MPS_Careers/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190",
-      "clearance": false
-    },
-    {
-      "title": "Corporate Development & Venture Capital (Intern)",
-      "company": "monolithicpower",
-      "location": "2 Locations",
-      "url": "https://monolithicpower.wd12.myworkdayjobs.com/en-US/MPS_Careers/job/Shanghai---China/Corporate-Development---Venture-Capital--Intern-_R-1024",
-      "clearance": false
-    }
-  ],
   "greenhouse:oneethos": [],
   "lever:aifund": [],
   "greenhouse:hometapjobs": [],
@@ -8121,43 +8094,7 @@
       "clearance": false
     }
   ],
-  "workday:nxp.myworkdayjobs.com": [
-    {
-      "title": "Software Intern - Linux/Yocto",
-      "company": "nxp",
-      "location": "2 Locations",
-      "url": "https://nxp.myworkdayjobs.com/en-US/careers/job/Shanghai-Pudong/Software-Intern---Linux-Yocto_R-10066605-1",
-      "clearance": false
-    },
-    {
-      "title": "UWB Radar Signal Processing & Algorithms Intern - Summer 2027",
-      "company": "nxp",
-      "location": "Irvine",
-      "url": "https://nxp.myworkdayjobs.com/en-US/careers/job/Irvine/UWB-Radar-Signal-Processing---Algorithms-Intern---Summer-2027_R-10065402",
-      "clearance": false
-    },
-    {
-      "title": "Internship: Secure Firmware Development (m/f/d)",
-      "company": "nxp",
-      "location": "Gratkorn",
-      "url": "https://nxp.myworkdayjobs.com/en-US/careers/job/Gratkorn/Internship--Secure-Firmware-Development--m-f-d-_R-10066772",
-      "clearance": false
-    },
-    {
-      "title": "Internship/Thesis – Signal Processing and AI for autonomous driving ",
-      "company": "nxp",
-      "location": "Eindhoven",
-      "url": "https://nxp.myworkdayjobs.com/en-US/careers/job/Eindhoven/Internship-Thesis---Signal-Processing-and-AI-for-autonomous-driving-_R-10064090",
-      "clearance": false
-    },
-    {
-      "title": "Internship: NFC/RFID tag IC validation using AI (f/m/d))",
-      "company": "nxp",
-      "location": "Gratkorn",
-      "url": "https://nxp.myworkdayjobs.com/en-US/careers/job/Gratkorn/Internship--NFC-RFID-tag-IC-validation-using-AI--f-m-d--_R-10068155",
-      "clearance": false
-    }
-  ],
+  "workday:nxp.myworkdayjobs.com": [],
   "greenhouse:eulerity": [
     {
       "title": "AI-First Product Manager Intern",
@@ -8204,5 +8141,50 @@
       "clearance": false
     }
   ],
-  "smartrecruiters:syncreonconsulting": []
+  "smartrecruiters:syncreonconsulting": [],
+  "ashby:hadrian-automation": [
+    {
+      "title": "Software Engineer Intern",
+      "company": "hadrian-automation",
+      "location": "Los Angeles, CA",
+      "url": "https://jobs.ashbyhq.com/hadrian-automation/2b0423c6-947d-4226-8d23-90743bd5e63e",
+      "clearance": true
+    },
+    {
+      "title": "Robotics Engineer Intern",
+      "company": "hadrian-automation",
+      "location": "Los Angeles, CA",
+      "url": "https://jobs.ashbyhq.com/hadrian-automation/02e33109-08c5-4db7-8881-67294c172584",
+      "clearance": true
+    },
+    {
+      "title": "Data Science/ Data Engineer Intern",
+      "company": "hadrian-automation",
+      "location": "Los Angeles, CA",
+      "url": "https://jobs.ashbyhq.com/hadrian-automation/f718bcfe-3f5b-4682-a294-697499caf813",
+      "clearance": true
+    }
+  ],
+  "workday:mtmus.wd5.myworkdayjobs.com": [
+    {
+      "title": "Intern, Body Weld Digital Systems",
+      "company": "mtmus",
+      "location": "Huntsville",
+      "url": "https://mtmus.wd5.myworkdayjobs.com/en-US/MTM-Internships/job/Huntsville/Intern--Body-Weld-Digital-Systems_REQ003410",
+      "clearance": false
+    }
+  ],
+  "workday:spscommerce.wd108.myworkdayjobs.com": [],
+  "workday:vareximaging.wd103.myworkdayjobs.com": [],
+  "workday:campaignmonitor.wd5.myworkdayjobs.com": [],
+  "lever:dynamiccatholic": [
+    {
+      "title": "Internship - Software Developer - Commerce Cloud",
+      "company": "dynamiccatholic",
+      "location": "Erlanger, Kentucky",
+      "url": "https://jobs.lever.co/dynamiccatholic/e94fa581-892c-4958-9515-0221f862ce57",
+      "clearance": false
+    }
+  ],
+  "workday:slrconsulting.wd103.myworkdayjobs.com": []
 }
