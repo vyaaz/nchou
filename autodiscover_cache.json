@@ -3450,15 +3450,7 @@
   "workable:trycaddi": [],
   "greenhouse:eudia": [],
   "greenhouse:compeerfinancial": [],
-  "workday:davidyurman.wd1.myworkdayjobs.com": [
-    {
-      "title": "Product Development Intern",
-      "company": "davidyurman",
-      "location": "New York, NY",
-      "url": "https://davidyurman.wd1.myworkdayjobs.com/en-US/DavidYurmanCareers/job/New-York-NY/Product-Development-Intern_R-101161",
-      "clearance": false
-    }
-  ],
+  "workday:davidyurman.wd1.myworkdayjobs.com": [],
   "workday:assetmark.wd5.myworkdayjobs.com": [],
   "workday:cc.wd3.myworkdayjobs.com": [
     {
@@ -8186,5 +8178,16 @@
       "clearance": false
     }
   ],
-  "workday:slrconsulting.wd103.myworkdayjobs.com": []
+  "workday:slrconsulting.wd103.myworkdayjobs.com": [],
+  "smartrecruiters:infinitequant": [
+    {
+      "title": "Quantitative Developer - Internship - Summer 2027",
+      "company": "InfiniteQuant",
+      "location": "New York, New York, us",
+      "url": "https://jobs.smartrecruiters.com/InfiniteQuant/744000147163879",
+      "clearance": false
+    }
+  ],
+  "greenhouse:pyramidhealthcare": [],
+  "greenhouse:robinhood": []
 }
