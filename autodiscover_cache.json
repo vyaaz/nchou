@@ -3843,7 +3843,6 @@
     }
   ],
   "workday:sandvik.wd3.myworkdayjobs.com": [],
-  "workday:pattersoncompanies.wd501.myworkdayjobs.com": [],
   "workday:american.wd1.myworkdayjobs.com": [],
   "greenhouse:stackav": [],
   "ashby:faculty": [],
@@ -7699,9 +7698,7 @@
   "lever:leantaas": [],
   "greenhouse:2k": [],
   "workable:eagle-seven": [],
-  "smartrecruiters:schrder": [],
   "lever:easystreetcap": [],
-  "greenhouse:optoinvest": [],
   "greenhouse:networkbio": [],
   "workable:alexander-dennis": [],
   "workable:matternet": [],
@@ -7825,7 +7822,6 @@
   "lever:wachter": [],
   "lever:bellese": [],
   "lever:nextech": [],
-  "workday:rocket.wd5.myworkdayjobs.com": [],
   "workday:rakuten.wd1.myworkdayjobs.com": [],
   "workday:tmnas.wd5.myworkdayjobs.com": [
     {
@@ -8195,5 +8191,9 @@
     }
   ],
   "greenhouse:pyramidhealthcare": [],
-  "greenhouse:robinhood": []
+  "greenhouse:robinhood": [],
+  "workday:restauranttechnologies.wd5.myworkdayjobs.com": [],
+  "workday:chaucergroup.wd3.myworkdayjobs.com": [],
+  "workday:reliaquest.wd5.myworkdayjobs.com": [],
+  "workday:abcsupply.wd1.myworkdayjobs.com": []
 }
